@@ -107,7 +107,7 @@ export const DIALOGHI: Record<string, Battuta[]> = {
     V('Allora almeno una cosa, tra tutte quelle che ha perso, gli verrà restituita.'),
   ],
   sabbione: [
-    D('Mi ha preso per il lembo della veste. L’ho riconosciuto dalla voce, più che dal viso.'),
+    D('Mi ha preso per il lembo della veste. Aveva il viso bruciato, e l’ho riconosciuto lo stesso.'),
     V('Camminavi con la testa bassa.'),
     D('Era il mio maestro. Non potevo scendere accanto a lui, bruciava. È tutto quello che ho saputo fare.'),
     V('Che cosa ti ha chiesto?'),
@@ -374,12 +374,10 @@ export const DIALOGHI: Record<string, Battuta[]> = {
     V('Quello che ti sembra giusto. Non aspettare più un mio cenno. È la frase che aspettavo di dirti dal primo giorno.'),
   ],
   eden: [
-    D('È un bosco. Come il primo.'),
-    V('Guarda meglio.'),
-    D('Qui gli uccelli cantano, e il vento piega i rami tutti dalla stessa parte. E non ho paura.'),
-    V('Allora non è il bosco, che era diverso.'),
-    D('Quella donna dice che gli antichi, sognando l’età dell’oro, forse sognavano questo posto.'),
-    V('Ho sentito. Mi sono voltato verso Stazio, e abbiamo sorriso tutti e due.'),
+    D('È un bosco, come il primo. Ma qui gli uccelli cantano e il vento piega i rami tutti dalla stessa parte. E non ho paura.'),
+    D('Cammino davanti io, stavolta. Tu vieni dietro, e non dici niente.'),
+    D('Quella donna dice che gli antichi, sognando l’età dell’oro, forse sognavano questo posto. Mi sono voltato: tu e Stazio sorridevate.'),
+    D('Poi sono passate le sette luci, e ti ho cercato con gli occhi per sapere che cosa pensare. Avevi il mio stesso stupore. È la prima volta che non ne sai più di me.'),
   ],
   beatrice: [
     D('Mi sono girato per dirgli una cosa, e non c’era più.'),
@@ -409,7 +407,7 @@ export const DIALOGHI: Record<string, Battuta[]> = {
   ],
   mercurio: [
     D('Ha parlato lui solo, dall’inizio alla fine. Non l’ho interrotto.'),
-    B('Aveva mille anni di storia da raccontare. È stato perfino breve.'),
+    B('Aveva quasi duemila anni di storia da raccontare. È stato perfino breve.'),
     D('Ha finito con un uomo che nessuno ricorda. Un ministro che rese ricco il suo signore e se ne andò vecchio e povero, chiedendo il pane.'),
     B('Perché ti è rimasto in mente proprio lui?'),
     D('Non so. Mi è sembrato che lo dicesse a me.'),

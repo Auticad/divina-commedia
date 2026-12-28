@@ -60,6 +60,7 @@ a:hover { color: var(--inchiostro); }
 .etichetta.visibile { visibility: visible; }
 .etichetta.sopra { background: var(--inchiostro); color: #f6ecd2; }
 .etichetta.attiva { background: var(--carminio); color: #fbf3df; font-size: 1.1rem; }
+.etichetta.tema:not(.punto) { background: #fbf4df; outline: 1px solid var(--inchiostro); }
 .etichetta.punto { width: 11px; height: 11px; padding: 0; border: 1px solid var(--inchiostro); border-radius: 50%; background: #f6ecd2; color: transparent; font-size: 0; }
 .etichetta.punto.sopra { z-index: 2; width: auto; height: auto; padding: 0 .4rem; border-radius: 0; background: var(--inchiostro); color: #f6ecd2; font-size: 1rem; }
 .fumetto { --becco: 50%; position: absolute; left: 0; top: 0; z-index: 3; visibility: hidden; width: max-content; max-width: min(300px, calc(100% - 76px)); padding: .45rem .75rem .55rem; background: #fbf4df; border: 1px solid var(--inchiostro); font-size: 1.05rem; line-height: 1.32; }
@@ -146,6 +147,14 @@ a:hover { color: var(--inchiostro); }
 .versi .numero { position: absolute; left: 0; text-indent: 0; width: 1.6rem; text-align: right; font-size: .85em; color: var(--seppia); }
 .versi li.scelto { background: linear-gradient(90deg, transparent 1.75rem, rgb(201 160 60 / .28) 1.75rem); }
 
+.filo { display: flex; justify-content: space-between; align-items: center; margin: -.5rem 0 .5rem; padding-bottom: .3rem; border-bottom: 1px solid var(--tblr-border-color); }
+.filo strong { font: 400 1.15rem/1.3 'IM Fell English', Georgia, serif; }
+.filo a { display: grid; place-items: center; width: 40px; height: 36px; margin-right: -.6rem; color: var(--seppia); }
+.nodo-testo { padding: .7rem .9rem; background: var(--carta); font-size: 1.15rem; line-height: 1.4; }
+.rimandi { list-style: none; margin: 0 0 .5rem; padding: 0; }
+.rimandi li { padding: .2rem 0; }
+a.avanti { text-decoration: none; }
+
 /* --- scala grafica */
 .scala { grid-column: 1 / -1; display: flex; align-items: center; gap: .5rem; padding: .55rem 1rem; padding-bottom: max(.55rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--seppia); background: var(--carta); }
 .tasto { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid transparent; background: none; color: var(--inchiostro); }
@@ -158,6 +167,8 @@ a:hover { color: var(--inchiostro); }
 .segmenti span.fatto { background: var(--cantica); }
 .segmenti span.fatto:nth-child(even) { background: color-mix(in srgb, var(--cantica) 72%, #000); }
 .segmenti span.qui::after { content: ''; position: absolute; left: 50%; top: -7px; width: 0; height: 25px; border-left: 3px solid var(--inchiostro); transform: translateX(-50%); }
+.segmenti span.nodo::before { content: ''; position: absolute; left: 50%; bottom: calc(100% + 3px); width: 7px; height: 7px; background: var(--inchiostro); transform: translateX(-50%) rotate(45deg); }
+.segmenti span.nodo.qui::before { display: none; }
 .regolo input { position: absolute; inset: -12px 0 auto; width: 100%; height: 40px; margin: 0; opacity: 0; cursor: pointer; }
 .regolo:has(input:focus-visible) .segmenti { outline: 2px solid var(--azzurro); outline-offset: 4px; }
 .nomi { display: flex; font-size: .95rem; line-height: 1.2; color: var(--seppia); padding-top: 3px; }
@@ -199,6 +210,32 @@ a:hover { color: var(--inchiostro); }
 .stato dt { font-weight: 400; color: var(--seppia); }
 .stato dd { margin: 0; }
 
+.percorsi { list-style: none; margin: 0 0 1rem; padding: 0; }
+.percorsi li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .2rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid #cbb88c; }
+.percorsi h3 { margin: 0; font-size: 1.45rem; }
+.percorsi p { margin: 0; }
+.percorsi .btn { grid-column: 2; grid-row: 1 / span 2; min-height: 42px; }
+.ripassi { list-style: none; margin: 0 0 1.4rem; padding: 0; }
+.ripassi li { display: grid; grid-template-columns: 9rem minmax(0, 1fr) auto; align-items: center; gap: .3rem 1.2rem; padding: .7rem 0; border-bottom: 1px solid #cbb88c; }
+.ripassi strong { font: 400 1.35rem/1.3 'IM Fell English', Georgia, serif; color: var(--cantica); }
+.ripassi .tutto { --cantica: var(--inchiostro); }
+.misura { height: 10px; border: 1px solid var(--inchiostro); background: #f6eed6; }
+.misura span { display: block; height: 100%; background: var(--cantica); }
+.quesito { font-size: 1.35rem; line-height: 1.4; margin: 1rem 0; }
+.quesito .versi { font-size: 1.3rem; }
+.quesito-pena { border: 0; }
+.opzioni { display: grid; gap: .6rem; margin: 0 0 1.2rem; }
+.opzioni button { min-height: 50px; padding: .5rem 1rem; border: 1px solid var(--seppia); background: var(--foglio); color: var(--inchiostro); font-size: 1.15rem; text-align: left; }
+.opzioni button:hover:not(:disabled) { background: #fff7e0; border-color: var(--inchiostro); }
+.opzioni button.giusta { background: var(--verderame); border-color: var(--verderame); color: #fbf3df; }
+.opzioni button.sbagliata { background: var(--carminio); border-color: var(--carminio); color: #fbf3df; }
+.opzioni button:disabled:not(.giusta, .sbagliata) { opacity: .6; }
+.esito { padding: 1rem 1.1rem; background: var(--foglio); border-left: 4px solid var(--verderame); }
+.esito.no { border-color: var(--carminio); }
+.esito h2 { margin: 0 0 .3rem; font-size: 1.4rem; }
+.esito .azioni { margin-bottom: 0; }
+.avanzamento { display: flex; justify-content: space-between; gap: 1rem; color: var(--seppia); }
+
 @media (max-width: 860px) {
   .testata { padding-inline: 1rem; }
   .marchio { font-size: 1.3rem; }
@@ -221,7 +258,17 @@ a:hover { color: var(--inchiostro); }
   .pagina.lettura .versi { font-size: 1.15rem; }
   .stato > div { grid-template-columns: 1fr; gap: 0; }
 }
-@media (max-width: 460px) { .marchio span { display: none; } }
+@media (max-width: 560px) {
+  .ripassi li { grid-template-columns: minmax(0, 1fr) auto; }
+  .ripassi .barra { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 460px) {
+  .marchio { font-size: 1.15rem; }
+  .marchio span { display: none; }
+  .testata { gap: .6rem; padding-inline: .75rem; }
+  .testata nav { gap: .7rem; font-size: 1rem; }
+}
+@media (max-width: 374px) { .marchio { display: none; } .testata nav { flex: 1; justify-content: space-between; } }
 @media print {
   .testata, .scala, .tavola, .giro, .schede, .avanti { display: none; }
   body, .pannello, .mappa > aside { background: #fff; }

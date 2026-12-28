@@ -36,6 +36,7 @@ export class Scena {
   private tutta: Line2
   private etichette: Etichetta[]
   private corrente: number | null = null
+  private tema: Set<number> | null = null
   private s = 0
   private giro = 0
   private viaggio: Viaggio | null = null
@@ -121,6 +122,12 @@ export class Scena {
       this.viaggio = { da, a, s0: this.s, s1, segue: vicino, t: 0, durata: vicino ? MathUtils.clamp(1.1 + strada * 0.32, 1.4, 5.5) : MathUtils.clamp(1.2 + lungo * 0.05, 1.4, 3.2), colmo: vicino ? 0 : lungo * 0.35 }
       this.comandi.enabled = false
     }
+    this.sporca = true
+  }
+
+  /** Un percorso tematico: le sue tappe hanno sempre il nome, le altre restano punti. */
+  percorso(tappe: number[] | null) {
+    this.tema = tappe ? new Set(tappe) : null
     this.sporca = true
   }
 
@@ -300,7 +307,7 @@ export class Scena {
 
     // da lontano, senza una tappa scelta, i nomi principali stanno ai lati; da vicino ogni tappa ha il suo nome o un punto
     const insieme = c === null && this.camera.position.distanceTo(this.comandi.target) > RIPOSO.d * this.fattore * 0.6
-    const ordine = c === null ? this.etichette : [...this.etichette].sort((a, b) => Math.abs(a.i - c) - Math.abs(b.i - c))
+    const ordine = c === null ? this.etichette : [...this.etichette].sort((a, b) => (this.tema && a.i !== c && b.i !== c ? Number(this.tema.has(b.i)) - Number(this.tema.has(a.i)) : 0) || Math.abs(a.i - c) - Math.abs(b.i - c))
     const inViaggio = this.viaggio !== null && !this.viaggio.breve
     let n = 0
     let margini: [number, number] | null = null
@@ -326,7 +333,8 @@ export class Scena {
         }
         const r: Riquadro = [px - w / 2, py + su - alto / 2, px + w / 2, py + su + alto / 2]
         const q: Riquadro = [px - 7, py - 7, px + 7, py + 7]
-        if (p.z < 1 && n < 14 && dentro(r) && libero(r)) { modo = 'nome'; n++; messe.push(r); this.zone.push({ i, r }) }
+        const nome = insieme || !this.tema || this.tema.has(i) || i === c
+        if (nome && p.z < 1 && n < 14 && dentro(r) && libero(r)) { modo = 'nome'; n++; messe.push(r); this.zone.push({ i, r }) }
         else if (p.z < 1 && !insieme && i !== c && dentro(q) && libero(q)) { modo = 'punto'; messe.push(q); this.zone.push({ i, r: q }) }
         if (modo && i === c) messe.push([px - 34, py - 70, px + 34, py + 8])      // spazio per le due figure
         if (modo) el.style.transform = `translate(-50%, -50%) translate(${px.toFixed(1)}px, ${(py + (modo === 'nome' ? su : 0)).toFixed(1)}px)`
@@ -335,6 +343,7 @@ export class Scena {
       el.classList.toggle('visibile', modo !== '')
       el.classList.toggle('punto', modo === 'punto')
       el.classList.toggle('attiva', i === c)
+      el.classList.toggle('tema', !!this.tema?.has(i) && i !== c)
     }
   }
 

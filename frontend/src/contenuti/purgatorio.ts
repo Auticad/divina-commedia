@@ -38,7 +38,7 @@ export const PURGATORIO: Tappa[] = [
     brano: { canto: 5, da: 130, a: 136 },
     parafrasi: '“Quando sarai tornato nel mondo e ti sarai riposato del lungo viaggio”, disse il terzo spirito dopo il secondo, “ricordati di me, che sono la Pia. Siena mi fece, la Maremma mi disfece: lo sa colui che prima mi aveva sposata, mettendomi al dito il suo anello”.',
     essenziale: 'Tre persone uccise con violenza raccontano la propria fine. L’ultima è la Pia: sette versi in tutto, senza un’accusa esplicita. Chiede solo di essere ricordata, e solo dopo che Dante si sarà riposato.',
-    approfondimento: 'È l’unica anima del poema che si preoccupa della stanchezza di Dante. L’identificazione tradizionale con Pia dei Tolomei, fatta uccidere dal marito Nello Pannocchieschi, non è certa. Prima di lei parla Buonconte da Montefeltro, morto a Campaldino, battaglia a cui Dante aveva partecipato sul fronte opposto: una lacrima lo salvò, mentre il padre Guido è nell’inferno malgrado l’assoluzione di un papa.',
+    approfondimento: 'Tra tante anime che chiedono, è lei a preoccuparsi della stanchezza di Dante. La tradizione la chiama Pia dei Tolomei, uccisa dal marito Nello Pannocchieschi, ma i documenti non confermano né la famiglia né il matrimonio. Prima di lei parla Buonconte da Montefeltro, morto a Campaldino, battaglia a cui Dante aveva partecipato sul fronte opposto: una lacrima lo salvò, mentre il padre Guido è nell’inferno malgrado l’assoluzione di un papa.',
     pena: 'Attendono nell’antipurgatorio, cantando il Miserere.',
     personaggi: [{ nome: 'La Pia', chi: 'gentildonna senese' }, { nome: 'Buonconte da Montefeltro', chi: 'capo ghibellino, morto nel 1289; il corpo non fu ritrovato' }],
   }),
@@ -112,7 +112,7 @@ export const PURGATORIO: Tappa[] = [
     brano: { canto: 19, da: 115, a: 123 },
     parafrasi: 'Ciò che fa l’avarizia si vede qui, nella pena delle anime rivolte a terra; e il monte non ne ha una più amara. Come i nostri occhi non si alzarono verso l’alto, fissi sulle cose terrene, così la giustizia qui li ha abbassati al suolo. Come l’avarizia spense il nostro amore per ogni bene, così la giustizia ci tiene qui stretti.',
     essenziale: 'Bocconi, legati mani e piedi, gli avari piangono a terra: tra loro un papa e un re di Francia. Un terremoto scuote il monte: un’anima ha finito la sua pena. È il poeta latino Stazio, che si unisce ai due viaggiatori.',
-    approfondimento: 'Stazio racconta di essere diventato poeta grazie all’Eneide e cristiano grazie a un verso delle Bucoliche, senza sapere che Virgilio è lì davanti. Dante sorride, la verità viene fuori e Stazio cerca di abbracciargli i piedi. È uno dei momenti più teneri e più amari del poema: Virgilio ha fatto luce a chi lo seguiva, ma non a sé stesso. La conversione di Stazio è un’invenzione di Dante.',
+    approfondimento: 'Stazio racconta di essere diventato poeta grazie all’Eneide e cristiano grazie a un verso delle Bucoliche, senza sapere che Virgilio è lì davanti. Dante sorride, la verità viene fuori e Stazio cerca di abbracciargli i piedi. È uno dei momenti più teneri e più amari del poema: Virgilio ha fatto luce a chi lo seguiva, ma non a sé stesso. Della conversione di Stazio non ci sono prove: forse è un’invenzione di Dante, forse una tradizione oggi perduta.',
     pena: 'Stanno distesi a faccia in giù, legati.',
     contrappasso: 'Guardarono solo i beni terreni: ora hanno solo la terra davanti agli occhi.',
     personaggi: [{ nome: 'Adriano V', chi: 'papa per poco più di un mese nel 1276' }, { nome: 'Ugo Capeto', chi: 'capostipite dei re di Francia, che condanna i propri discendenti' }, { nome: 'Stazio', chi: 'poeta latino del I secolo, autore della Tebaide' }],
@@ -135,7 +135,7 @@ export const PURGATORIO: Tappa[] = [
     approfondimento: 'Arnaut parla nella sua lingua, l’occitano: sono gli unici versi del poema messi in bocca a un personaggio in un volgare straniero. Guinizzelli lo indica come miglior fabbro del parlar materno: Thomas Stearns Eliot riprenderà la formula per dedicare La terra desolata a Ezra Pound. I poeti d’amore si purificano nell’elemento che avevano cantato come metafora.',
     pena: 'Camminano nel fuoco, divisi in due schiere che procedono in direzioni opposte.',
     contrappasso: 'Arsero di passione: ora un altro fuoco li affina.',
-    personaggi: [{ nome: 'Guido Guinizzelli', chi: 'poeta bolognese, iniziatore dello stilnovo, morto nel 1276' }, { nome: 'Arnaut Daniel', chi: 'trovatore provenzale del XII secolo' }],
+    personaggi: [{ nome: 'Guido Guinizzelli', chi: 'poeta bolognese, iniziatore dello stilnovo, morto nel 1276' }, { nome: 'Arnaut Daniel', chi: 'trovatore del Périgord, attivo circa tra il 1180 e il 1210' }],
   }),
   T({
     id: 'congedo', luogo: 'Muro di fuoco', titolo: 'Le ultime parole di Virgilio', canti: [27],
@@ -151,7 +151,7 @@ export const PURGATORIO: Tappa[] = [
     parafrasi: 'Desideroso ormai di esplorare dentro e intorno la foresta divina, fitta e viva, che addolciva agli occhi la luce del nuovo giorno, senza aspettare oltre lasciai il bordo, avviandomi piano piano per la pianura, sul suolo che profumava ovunque. Un’aria dolce, sempre uguale, mi toccava la fronte come un vento leggero.',
     essenziale: 'In cima al monte c’è il giardino dell’Eden. Al di là di un ruscello una donna, Matelda, coglie fiori cantando. Le acque sono due: il Letè toglie la memoria del peccato, l’Eunoè rende quella del bene compiuto.',
     approfondimento: 'La foresta «spessa e viva» è il rovescio della selva «selvaggia e aspra e forte» dell’inizio: stesso elemento, segno opposto. Il Letè viene dal mito classico; l’Eunoè è un’invenzione di Dante, che ne costruisce il nome dal greco, “buona memoria”. Segue una processione solenne con sette candelabri e un carro tirato da un grifone, figura di Cristo.',
-    personaggi: [{ nome: 'Matelda', chi: 'custode del giardino; la sua identità storica è discussa' }],
+    personaggi: [{ nome: 'Matelda', chi: 'custode del giardino; i primi commentatori vi riconobbero Matilde di Canossa, ma l’identità è discussa' }],
   }),
   T({
     id: 'beatrice', luogo: 'Beatrice', titolo: 'Un arrivo e una scomparsa', canti: [30, 31, 32, 33], guida: 'Beatrice',
@@ -159,6 +159,6 @@ export const PURGATORIO: Tappa[] = [
     parafrasi: 'In una nuvola di fiori gettati dagli angeli mi apparve una donna, con un velo bianco cinto d’ulivo, un mantello verde e una veste color fiamma. Il mio spirito, che da tanto tempo non tremava più alla sua presenza, sentì, senza ancora riconoscerla con gli occhi, la forza dell’antico amore. Mi voltai a sinistra, come il bambino corre dalla mamma quando ha paura, per dire a Virgilio: “Non mi è rimasta una goccia di sangue che non tremi: riconosco i segni dell’antica fiamma”. Ma Virgilio ci aveva lasciati, Virgilio dolcissimo padre, a cui mi affidai per salvarmi; e nemmeno l’Eden poté impedire alle mie guance di bagnarsi di lacrime.',
     essenziale: 'Arriva Beatrice, e nello stesso istante Dante si accorge che Virgilio non c’è più. Piange, ma lei lo richiama con durezza e per la prima e unica volta nel poema pronuncia il suo nome: Dante. Poi pretende una confessione.',
     approfondimento: 'Le parole che Dante vorrebbe dire a Virgilio, «conosco i segni de l’antica fiamma», traducono un verso dell’Eneide pronunciato da Didone: l’ultimo omaggio al maestro è una citazione che il maestro non può più sentire. I tre colori di Beatrice, bianco, verde e rosso, sono quelli di fede, speranza e carità. Immerso nel Letè e poi nell’Eunoè, Dante è finalmente pronto «a salire a le stelle».',
-    personaggi: [{ nome: 'Beatrice', chi: 'identificata con Bice Portinari, morta nel 1290; nel poema è anche la teologia e la grazia' }, { nome: 'Virgilio', chi: 'torna nel Limbo, senza saluto' }],
+    personaggi: [{ nome: 'Beatrice', chi: 'identificata con Bice Portinari, morta nel 1290; nel poema è anche la teologia e la grazia' }, { nome: 'Virgilio', chi: 'scompare senza un saluto; il poema non racconta il suo ritorno, ma il suo posto è nel Limbo' }],
   }),
 ]

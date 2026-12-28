@@ -26,3 +26,8 @@ export interface Tappa {
   contrappasso?: string
   personaggi: Personaggio[]
 }
+
+/** Un passo del poema che sostiene ciò che la tappa racconta. */
+export interface Passo { cantica: Cantica; canto: number; da: number; a: number; che: string }
+/** Uno studio o una voce di enciclopedia consultata per la revisione. */
+export interface Fonte { titolo: string; opera: string; url: string }

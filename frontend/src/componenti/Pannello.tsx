@@ -1,8 +1,12 @@
+import { IconX } from '@tabler/icons-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { STATICA } from '../api'
 import { nomeCantica, romano, TAPPE } from '../contenuti/indice'
 import { DIALOGHI } from '../contenuti/dialoghi'
+import { FONTI } from '../contenuti/fonti'
+import { PASSI } from '../contenuti/passi'
+import type { Percorso } from '../contenuti/percorsi'
 import type { Battuta, Tappa } from '../contenuti/tipi'
 import { useTesto } from '../testo'
 import { useLettura, versiDaDire, type Pezzo } from '../voce'
@@ -36,11 +40,12 @@ function Brano({ t }: { t: Tappa }) {
   )
 }
 
-function Racconto({ t }: { t: Tappa }) {
+function Racconto({ t, nodo }: { t: Tappa; nodo?: string }) {
   const { qui, muta, avvia, ferma } = useLettura()
-  const pezzi: Pezzo[] = [t.essenziale, t.pena, t.contrappasso].filter((x) => x !== undefined).map((testo) => ({ voce: 'Narratore', testo }))
+  const pezzi: Pezzo[] = [nodo, t.essenziale, t.pena, t.contrappasso].filter((x) => x !== undefined).map((testo) => ({ voce: 'Narratore', testo }))
   return (
     <>
+      {nodo && <p className="nodo-testo">{nodo}</p>}
       <p className="essenziale">{t.essenziale}</p>
       <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(pezzi)} ferma={ferma} />
       {t.pena && <><h3>{t.cantica === 'inferno' ? 'La pena' : 'L’espiazione'}</h3><p>{t.pena}</p></>}
@@ -57,6 +62,16 @@ function Approfondimento({ t }: { t: Tappa }) {
     <>
       <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia([{ voce: 'Narratore', testo: t.approfondimento }])} ferma={ferma} />
       <p>{t.approfondimento}</p>
+      <h3>Nel poema</h3>
+      <ul className="rimandi">{PASSI[t.id].map((p) => (
+        <li key={`${p.cantica}${p.canto}-${p.da}`}><Link to={`/canti/${p.cantica}/${p.canto}?v=${p.da}-${p.a}`}>{nomeCantica(p.cantica)} {romano(p.canto)}, {p.da === p.a ? p.da : `${p.da}-${p.a}`}</Link>: {p.che}</li>
+      ))}</ul>
+      {FONTI[t.id] && (
+        <>
+          <h3>Per saperne di più</h3>
+          <ul className="rimandi">{FONTI[t.id].map((f) => <li key={f.url}><a href={f.url} target="_blank" rel="noopener noreferrer">{f.titolo}</a>, {f.opera}</li>)}</ul>
+        </>
+      )}
     </>
   )
 }
@@ -94,15 +109,18 @@ function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void })
   )
 }
 
-export default function Pannello({ i, vai, parla }: { i: number; vai: (i: number) => void; parla: (b: Battuta | null) => void }) {
+export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: number) => void; parla: (b: Battuta | null) => void; filo: Percorso | null }) {
   const t = TAPPE[i]
   const [attiva, setScheda] = useState<Scheda>('racconto')
   const cima = useRef<HTMLDivElement>(null)
   useEffect(() => { cima.current?.scrollTo(0, 0) }, [i, attiva])
+  const n = filo ? filo.nodi.findIndex((x) => x.tappa === t.id) : -1
+  const dopo = filo ? (filo.nodi[n + 1] ? TAPPE.findIndex((x) => x.id === filo.nodi[n + 1].tappa) : null) : i < TAPPE.length - 1 ? i + 1 : null
   const canti = t.canti.length === 1 ? `Canto ${romano(t.canti[0])}` : `Canti ${romano(t.canti[0])}-${romano(t.canti.at(-1)!)}`
   return (
     <div className={`pannello ${t.cantica}`}>
       <div className="capo">
+        {filo && <div className="filo"><span><strong>{filo.nome}</strong>, {n + 1} di {filo.nodi.length}</span><Link to={`/tappa/${t.id}`} aria-label={`Lascia il percorso ${filo.nome}`} title="Lascia il percorso"><IconX size={18} /></Link></div>}
         <h1>{t.titolo}</h1>
         <p>{t.luogo}. {nomeCantica(t.cantica)}, {canti.toLowerCase().replace(/[ivxl]+/g, (m, k: number) => (k > 4 ? m.toUpperCase() : m))}</p>
         <div className="schede" role="tablist" aria-label="Contenuti della tappa">
@@ -110,11 +128,12 @@ export default function Pannello({ i, vai, parla }: { i: number; vai: (i: number
         </div>
       </div>
       <div className="foglio" id="foglio" role="tabpanel" aria-labelledby={`tab-${attiva}`} tabIndex={0} ref={cima}>
-        {attiva === 'racconto' && <Racconto key={t.id} t={t} />}
+        {attiva === 'racconto' && <Racconto key={t.id} t={t} nodo={filo?.nodi[n].testo} />}
         {attiva === 'dialogo' && <Dialogo key={t.id} t={t} parla={parla} />}
         {attiva === 'versi' && <Brano key={t.id} t={t} />}
         {attiva === 'approfondisci' && <Approfondimento key={t.id} t={t} />}
-        {i < TAPPE.length - 1 && <button type="button" className="avanti" onClick={() => vai(i + 1)}>Prosegui: {TAPPE[i + 1].luogo}</button>}
+        {dopo !== null && <button type="button" className="avanti" onClick={() => vai(dopo)}>{filo ? 'Segui il filo' : 'Prosegui'}: {TAPPE[dopo].luogo}</button>}
+        {filo && dopo === null && <Link to="/studio" className="avanti">Il percorso finisce qui. Scegline un altro</Link>}
       </div>
     </div>
   )

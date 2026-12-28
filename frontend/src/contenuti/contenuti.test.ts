@@ -2,7 +2,11 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { cerca, piana, type Testo } from '../testo'
 import { DIALOGHI } from './dialoghi'
+import { DOMANDE } from './domande'
+import { FONTI } from './fonti'
 import { pacchetto } from './pacchetto'
+import { PASSI } from './passi'
+import { PERCORSI } from './percorsi'
 import { CANTICHE, romano, TAPPE } from './indice'
 import type { Cantica } from './tipi'
 
@@ -66,10 +70,38 @@ describe('i dialoghi', () => {
     const s = DIALOGHI[id]
     expect(s.length).toBeGreaterThanOrEqual(4)
     expect(s.length).toBeLessThanOrEqual(7)
+    // nell'Eden Virgilio non parla più: risponde solo con lo sguardo (Purg. XXVIII-XXIX)
     // nella rosa Beatrice lascia il posto a Bernardo; nella visione Dante è solo
-    const attesi = t.guida === null ? ['Dante'] : ['Dante', id === 'rosa' ? 'Bernardo' : t.guida].sort()
+    const attesi = t.guida === null || id === 'eden' ? ['Dante'] : ['Dante', id === 'rosa' ? 'Bernardo' : t.guida].sort()
     expect([...new Set(s.map((b) => b.voce))].sort()).toEqual(attesi)
     for (const b of s) { expect(b.testo.length, b.testo).toBeLessThanOrEqual(190); expect(b.testo).not.toMatch(/[«»"]/); expect(b.testo).toMatch(/[.?!]$/) }
+  })
+})
+
+describe('rimandi, fonti e percorsi', () => {
+  const ids = TAPPE.map((t) => t.id)
+  it('ogni tappa rimanda ad almeno due passi, che esistono', () => {
+    expect(Object.keys(PASSI)).toEqual(ids)
+    for (const [id, l] of Object.entries(PASSI)) {
+      expect(l.length, id).toBeGreaterThanOrEqual(2)
+      for (const p of l) { expect(p.da % 3, id).toBe(1); expect(p.a, id).toBeGreaterThanOrEqual(p.da); expect(p.a, id).toBeLessThanOrEqual(testo[p.cantica][p.canto - 1].length) }
+    }
+  })
+  it('le fonti sono di tappe esistenti e hanno un indirizzo sicuro', () => {
+    for (const [id, l] of Object.entries(FONTI)) { expect(ids).toContain(id); for (const f of l) expect(f.url).toMatch(/^https:\/\/[^\s]+$/) }
+  })
+  it('i percorsi seguono l’ordine del viaggio, senza ripetizioni', () => {
+    expect(new Set(PERCORSI.map((p) => p.id)).size).toBe(PERCORSI.length)
+    for (const p of PERCORSI) {
+      const n = p.nodi.map((x) => ids.indexOf(x.tappa))
+      expect(n).not.toContain(-1)
+      expect(n, p.id).toEqual([...new Set(n)].sort((a, b) => a - b))
+      for (const x of p.nodi) expect(x.testo.length, x.testo).toBeLessThanOrEqual(220)
+    }
+  })
+  it('anche qui ogni «citazione» è nel poema', () => {
+    const prosa = [...PERCORSI.flatMap((p) => p.nodi.map((x) => x.testo)), ...Object.values(DOMANDE).flatMap((q) => [q.d, q.p])].join(' ')
+    for (const [, q] of prosa.matchAll(/«([^»]+)»/g)) expect(poema, q).toContain(` ${lettere(q)} `)
   })
 })
 

@@ -1,9 +1,10 @@
 import { IconArrowsMove, IconFocusCentered, IconMinus, IconPlus, IconRotate360, IconX, IconZoomOut } from '@tabler/icons-react'
-import { useCallback, useEffect, useRef, useState } from 'react'
-import { Link, useMatch, useNavigate } from 'react-router-dom'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Link, useMatch, useNavigate, useSearchParams } from 'react-router-dom'
 import Pannello from '../componenti/Pannello'
 import Scala from '../componenti/Scala'
 import { CANTICHE, indiceTappa, TAPPE } from '../contenuti/indice'
+import { percorso } from '../contenuti/percorsi'
 import type { Battuta } from '../contenuti/tipi'
 import { ricorda, rileggi } from '../memoria'
 import { Scena, type Gesto } from '../scena/Scena'
@@ -21,6 +22,7 @@ function Apertura({ vai }: { vai: (i: number) => void }) {
           {k > 0 && <button type="button" className="btn btn-primary" onClick={() => vai(k)}>Riprendi da: {TAPPE[k].luogo}</button>}
           <button type="button" className={k > 0 ? 'btn' : 'btn btn-primary'} onClick={() => vai(0)}>{k > 0 ? 'Ricomincia dalla selva' : 'Entra nella selva'}</button>
         </div>
+        <p>Preferisci seguire un tema, come l’amore o l’esilio, o metterti alla prova? Vai allo <Link to="/studio">Studio</Link>.</p>
         <h3>Oppure comincia da</h3>
         <ul className="cantiche">
           {CANTICHE.map((c) => <li key={c.id}><Link to={`/tappa/${TAPPE.find((t) => t.cantica === c.id)!.id}`}>{c.nome}</Link></li>)}
@@ -58,7 +60,18 @@ export default function MappaPage() {
   const id = useMatch('/tappa/:id')?.params.id
   const i = id === undefined ? null : indiceTappa(id)
   const naviga = useNavigate()
-  const vai = useCallback((k: number) => { if (TAPPE[k]) void naviga(`/tappa/${TAPPE[k].id}`) }, [naviga])
+  // il percorso resta attivo finché si va da un suo nodo all'altro; scegliere un'altra tappa lo lascia
+  const [cerca] = useSearchParams()
+  const filo = i === null ? null : percorso(cerca.get('percorso'))
+  const tema = useMemo(() => filo?.nodi.map((n) => indiceTappa(n.tappa)), [filo])
+  const attivo = tema && i !== null && tema.includes(i) ? filo : null
+  const idFilo = attivo?.id
+  const nodi = attivo ? tema : undefined
+  const vai = useCallback((k: number) => {
+    if (TAPPE[k]) void naviga(`/tappa/${TAPPE[k].id}${idFilo && nodi?.includes(k) ? `?percorso=${idFilo}` : ''}`)
+  }, [naviga, idFilo, nodi])
+  const scelta = useRef(vai)
+  useEffect(() => { scelta.current = vai })
   const casa = useRef<HTMLDivElement>(null)
   const scena = useRef<Scena | null>(null)
   const [guasto, setGuasto] = useState(false)
@@ -71,7 +84,7 @@ export default function MappaPage() {
     if (!casa.current) return
     let s: Scena
     try {
-      s = new Scena(casa.current, vai)
+      s = new Scena(casa.current, (k) => scelta.current(k))
     } catch {
       setGuasto(true)      // niente WebGL: resta tutto il testo
       return
@@ -80,7 +93,7 @@ export default function MappaPage() {
     if (iniziale.current !== null) s.vai(iniziale.current, true)
     if (import.meta.env.MODE !== 'pages') (window as unknown as { scena?: Scena }).scena = s
     return () => { s.chiudi(); scena.current = null }
-  }, [vai])
+  }, [])
 
   useEffect(() => {
     iniziale.current = i
@@ -90,16 +103,20 @@ export default function MappaPage() {
   }, [i])
 
   useEffect(() => { scena.current?.gesto(gesto) }, [gesto])
+  useEffect(() => {
+    scena.current?.percorso(nodi ?? null)
+    if (idFilo && i !== null) ricorda(`percorso-${idFilo}`, TAPPE[i].id)
+  }, [nodi, idFilo, i])
 
   useEffect(() => {
     const tasto = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLElement && e.target.closest('input, textarea, select, dialog, [role=tablist]')) return
-      if (e.key === 'ArrowRight') vai(i === null ? 0 : i + 1)
-      if (e.key === 'ArrowLeft' && i) vai(i - 1)
+      const k = e.key === 'ArrowRight' ? (nodi && i !== null ? nodi.find((x) => x > i) : i === null ? 0 : i + 1) : e.key === 'ArrowLeft' && i ? (nodi ? nodi.findLast((x) => x < i) : i - 1) : undefined
+      if (k !== undefined) vai(k)
     }
     window.addEventListener('keydown', tasto)
     return () => window.removeEventListener('keydown', tasto)
-  }, [i, vai])
+  }, [i, vai, nodi])
 
   return (
     <main className="mappa">
@@ -115,8 +132,8 @@ export default function MappaPage() {
           </div>
         )}
       </div>
-      <aside>{i === null ? <Apertura vai={vai} /> : <Pannello i={i} vai={vai} parla={parla} />}</aside>
-      <Scala i={i} vai={vai} elenco={() => setElenco(true)} />
+      <aside>{i === null ? <Apertura vai={vai} /> : <Pannello i={i} vai={vai} parla={parla} filo={attivo} />}</aside>
+      <Scala i={i} vai={vai} elenco={() => setElenco(true)} tema={nodi} />
       {elenco && <Elenco i={i} vai={vai} chiudi={() => setElenco(false)} />}
     </main>
   )

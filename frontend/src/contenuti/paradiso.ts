@@ -17,7 +17,7 @@ export const PARADISO: Tappa[] = [
     parafrasi: 'Anzi, è essenziale a questa beatitudine stare dentro la volontà di Dio, così che le nostre volontà diventano una sola. Il modo in cui siamo distribuiti di grado in grado in questo regno piace a tutto il regno, come al re che ci fa volere ciò che lui vuole. Nella sua volontà è la nostra pace: è il mare verso cui si muove tutto ciò che essa crea e che la natura produce.',
     essenziale: 'Nel cielo più basso appaiono volti pallidi come riflessi nell’acqua: sono spiriti che non mantennero i voti perché costretti. Dante chiede a Piccarda se non desideri un posto più alto. Lei sorride e risponde di no.',
     approfondimento: 'Come può esserci disuguaglianza senza invidia? La risposta di Piccarda è uno dei versi più citati della letteratura: «E ’n la sua volontade è nostra pace». Beatrice chiarisce poi un punto che regge tutta la cantica: i beati stanno tutti nell’Empireo. Si mostrano nei diversi cieli solo per farsi capire dalla mente umana, che «solo da sensato apprende».',
-    personaggi: [{ nome: 'Piccarda Donati', chi: 'sorella di Forese, rapita dal convento per volontà del fratello Corso' }, { nome: 'Costanza d’Altavilla', chi: 'madre di Federico II' }],
+    personaggi: [{ nome: 'Piccarda Donati', chi: 'sorella di Forese, rapita dal convento per volontà del fratello Corso' }, { nome: 'Costanza d’Altavilla', chi: 'madre di Federico II; che fosse stata monaca è una leggenda, a cui Dante credeva' }],
   }),
   T({
     id: 'mercurio', luogo: 'Cielo di Mercurio', titolo: 'Giustiniano e l’aquila', canti: [5, 6, 7],
@@ -25,7 +25,7 @@ export const PARADISO: Tappa[] = [
     parafrasi: 'Dopo che Costantino rivolse l’aquila contro il corso del cielo, che essa aveva seguito dietro l’antico eroe che sposò Lavinia, per più di duecento anni l’uccello di Dio rimase ai confini dell’Europa, vicino ai monti da cui era uscito; e lì, passando di mano in mano, arrivò nella mia. Fui Cesare e sono Giustiniano, che per volontà dello Spirito tolsi dalle leggi il superfluo e l’inutile.',
     essenziale: 'Un solo personaggio parla per un canto intero, caso unico nel poema: l’imperatore Giustiniano. Racconta la storia di Roma come il volo di un’aquila, da Enea a Carlo Magno.',
     approfondimento: 'È il terzo canto sesto politico: dopo Firenze e l’Italia, l’Impero. Giustiniano rimprovera sia i guelfi, che si oppongono all’aquila, sia i ghibellini, che se ne servono per una parte. «Cesare fui e son Iustinïano»: il titolo è finito con la vita, il nome resta. In questo cielo stanno le anime che fecero il bene anche per desiderio di gloria.',
-    personaggi: [{ nome: 'Giustiniano', chi: 'imperatore dal 527 al 565, promotore del Corpus iuris civilis' }, { nome: 'Romeo di Villanova', chi: 'ministro del conte di Provenza, onesto e mal ricompensato' }],
+    personaggi: [{ nome: 'Giustiniano', chi: 'imperatore dal 527 al 565, promotore del Corpus iuris civilis' }, { nome: 'Romeo di Villanova', chi: 'ministro del conte di Provenza; la cacciata e la povertà sono una leggenda accolta da Dante' }],
   }),
   T({
     id: 'venere', luogo: 'Cielo di Venere', titolo: 'Carlo Martello', canti: [8, 9],
@@ -41,7 +41,7 @@ export const PARADISO: Tappa[] = [
     parafrasi: 'Perché io non parli in modo troppo oscuro, intendi ormai per questi due amanti Francesco e la Povertà. La loro concordia e i volti lieti, l’amore, la meraviglia e lo sguardo dolce facevano nascere pensieri santi; tanto che il venerabile Bernardo si scalzò per primo, corse dietro a tanta pace e, correndo, gli sembrò di essere lento.',
     essenziale: 'Dodici luci formano una corona attorno a Dante, poi se ne aggiunge una seconda. Sono teologi, filosofi e santi. Il domenicano Tommaso d’Aquino elogia san Francesco; il francescano Bonaventura elogia san Domenico.',
     approfondimento: 'Lo scambio di cortesie è un messaggio: i due ordini, rivali sulla terra, in cielo si lodano a vicenda, mentre ciascuno critica la decadenza del proprio. Nella prima corona Tommaso sta accanto a Sigieri di Brabante, con cui aveva polemizzato aspramente: in Paradiso le dispute dei sapienti diventano una danza. La povertà di Francesco è raccontata come un matrimonio.',
-    personaggi: [{ nome: 'Tommaso d’Aquino', chi: 'teologo domenicano, morto nel 1274' }, { nome: 'Bonaventura da Bagnoregio', chi: 'teologo francescano, morto nel 1274' }, { nome: 'Salomone', chi: 'il re sapiente, la luce più bella della corona' }],
+    personaggi: [{ nome: 'Tommaso d’Aquino', chi: 'teologo domenicano, morto nel 1274' }, { nome: 'Bonaventura da Bagnoregio', chi: 'teologo francescano, morto nel 1274' }, { nome: 'Salomone', chi: 'il re sapiente, la luce più bella della corona' }, { nome: 'Bernardo di Quintavalle', chi: 'primo compagno di Francesco; non è il san Bernardo che guiderà Dante alla fine' }],
   }),
   T({
     id: 'marte', luogo: 'Cielo di Marte', titolo: 'La profezia dell’esilio', canti: [14, 15, 16, 17, 18],
@@ -70,9 +70,9 @@ export const PARADISO: Tappa[] = [
   T({
     id: 'stelle-fisse', luogo: 'Stelle fisse', titolo: 'La Terra vista dall’alto', canti: [22, 23, 24, 25, 26, 27],
     brano: { canto: 22, da: 145, a: 154 },
-    parafrasi: 'Di lì mi apparve Giove, che tempera il padre e il figlio, e mi fu chiaro come cambiano posizione. Tutti e sette i pianeti mi mostrarono quanto sono grandi, quanto veloci e quanto distanti tra loro. L’aiuola che ci rende tanto feroci, mentre giravo con gli eterni Gemelli, mi apparve tutta, dai colli alle foci. Poi rivolsi gli occhi agli occhi belli.',
+    parafrasi: 'Di lì mi apparve Giove, che tempera il padre e il figlio, e mi fu chiaro come cambiano posizione. Tutti e sette i pianeti mi mostrarono quanto sono grandi, quanto veloci e quanto distanti tra loro. La piccola aia che ci rende tanto feroci, mentre giravo con gli eterni Gemelli, mi apparve tutta, dai colli alle foci. Poi rivolsi gli occhi agli occhi belli.',
     essenziale: 'Dante entra nella costellazione dei Gemelli, il suo segno, e si volta indietro: la Terra è così piccola che ne sorride. Poi tre apostoli lo esaminano su fede, speranza e carità.',
-    approfondimento: 'La Terra diventa «L’aiuola che ci fa tanto feroci»: un pezzetto di terreno per cui ci si uccide. L’idea viene dal Sogno di Scipione di Cicerone. L’esame segue le forme universitarie del tempo, con domande, definizioni e prove. San Pietro, san Giacomo e san Giovanni lo promuovono; Adamo gli racconta quanto rimase nell’Eden, poco più di sei ore.',
+    approfondimento: 'La Terra diventa «L’aiuola che ci fa tanto feroci»: una piccola aia, un pezzetto di terreno per cui ci si uccide. L’idea viene dal Sogno di Scipione di Cicerone. L’esame segue le forme universitarie del tempo, con domande, definizioni e prove. San Pietro, san Giacomo e san Giovanni lo promuovono; Adamo gli racconta quanto rimase nell’Eden, poco più di sei ore.',
     personaggi: [{ nome: 'Pietro, Giacomo e Giovanni', chi: 'gli apostoli che interrogano Dante' }, { nome: 'Adamo', chi: 'il primo uomo' }],
   }),
   T({

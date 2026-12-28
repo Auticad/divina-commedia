@@ -36,6 +36,9 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 
 6. **Versi nelle risposte.** Il modello non scrive versi: indica il riferimento, e l'app mostra il testo del poema. Un riferimento a versi che non gli sono stati dati viene scartato; una citazione tra virgolette basse che non esiste nel poema perde le virgolette basse.
 7. **Limiti della chat.** Dante, la Commedia e ciò che serve a capirla. Se chi scrive lascia capire di essere in pericolo, il personaggio esce dal ruolo e l'app indica il 112 e Telefono Amico.
+8. **Fonti.** Ogni tappa rimanda ai versi su cui si basa; per i fatti storici, a voci consultate. Le correzioni della revisione sono in `F6-revisione-percorsi-ripasso.html`.
+9. **Virgilio tace dopo Purg. XXVII.** Nell'Eden è presente ma non parla: la scena è solo di Dante.
+10. **Ripasso.** Nessuna chiamata AI, risultati solo nel browser.
 
 ## Strade valutate
 
@@ -57,6 +60,7 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | provata da Pietro il 28 dicembre 2026 |
 | F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | provata da Pietro sull'iPhone il 28 dicembre 2026 |
 | F5 | prove finali e pubblicazione | il push è di Pietro | pubblicata e verificata il 28 dicembre 2026 |
+| F6 | revisione dei testi con le fonti, percorsi tematici, ripasso | Pietro la prova e pubblica | scritta il 28 dicembre 2026, da provare |
 
 ## Correzioni
 
