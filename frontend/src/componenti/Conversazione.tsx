@@ -3,7 +3,8 @@ import { useCallback, useEffect, useId, useRef, useState, type FormEvent } from 
 import { Link } from 'react-router-dom'
 import { ErroreApi, prendi, scrivi } from '../api'
 import { nomeCantica, romano } from '../contenuti/indice'
-import type { Battuta, Cantica, Tappa, Voce } from '../contenuti/tipi'
+import { tappaDi } from '../ricerca'
+import type { Battuta, Cantica, Voce } from '../contenuti/tipi'
 import { useDettatura } from '../dettatura'
 import { leggi, useTesto } from '../testo'
 import { useLettura, versiDaDire, type Pezzo } from '../voce'
@@ -20,12 +21,13 @@ interface Conto { usate: number; tetto: number; fornitore: 'anthropic' | 'openai
 const MAX = 500
 const NOME = { anthropic: 'Anthropic', openai: 'OpenAI' }
 
-function Citazione({ p }: { p: Passo }) {
+function Citazione({ p, dove }: { p: Passo; dove: string }) {
+  const tappa = tappaDi(p.cantica, p.canto, p.da, p.a)
   const { testo } = useTesto(p.cantica)
   return (
     <blockquote>
       {testo && <Versi versi={testo[p.canto - 1].slice(p.da - 1, p.a)} da={p.da} ancore={false} />}
-      <Link to={`/canti/${p.cantica}/${p.canto}?v=${p.da}-${p.a}`}>{nomeCantica(p.cantica)} {romano(p.canto)}, {p.da === p.a ? p.da : `${p.da}-${p.a}`}</Link>
+      <Link to={`/canti/${p.cantica}/${p.canto}?v=${p.da}-${p.a}`}>{nomeCantica(p.cantica)} {romano(p.canto)}, {p.da === p.a ? p.da : `${p.da}-${p.a}`}</Link>{tappa && tappa.id !== dove && <>, <Link to={`/tappa/${tappa.id}`}>sulla mappa: {tappa.luogo}</Link></>}
     </blockquote>
   )
 }
@@ -43,7 +45,7 @@ async function daLeggere(d: Dialogo): Promise<(Pezzo & { k: number })[]> {
   return pezzi
 }
 
-function Scambio({ d, nuovo, detta, ascolta, ferma, elimina }: { d: Dialogo; nuovo: boolean; detta: number | null; ascolta: () => void; ferma: () => void; elimina: () => void }) {
+function Scambio({ d, dove, nuovo, detta, ascolta, ferma, elimina }: { d: Dialogo; dove: string; nuovo: boolean; detta: number | null; ascolta: () => void; ferma: () => void; elimina: () => void }) {
   const [sicuro, setSicuro] = useState(false)
   const casa = useRef<HTMLElement>(null)
   const lista = useRef<HTMLUListElement>(null)
@@ -57,7 +59,7 @@ function Scambio({ d, nuovo, detta, ascolta, ferma, elimina }: { d: Dialogo; nuo
         {d.battute.map((b, k) => (
           <li key={k} className={`${b.voce.toLowerCase()}${k === detta ? ' detta' : ''}`}>
             <strong>{b.voce}</strong><p>{b.testo}</p>
-            {b.versi.map((p) => <Citazione key={`${p.cantica}${p.canto}-${p.da}`} p={p} />)}
+            {b.versi.map((p) => <Citazione key={`${p.cantica}${p.canto}-${p.da}`} p={p} dove={dove} />)}
           </li>
         ))}
       </ul>
@@ -73,10 +75,14 @@ function Scambio({ d, nuovo, detta, ascolta, ferma, elimina }: { d: Dialogo; nuo
   )
 }
 
-export default function Conversazione({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
-  const presenti: Voce[] = t.guida ? ['Dante', t.guida] : ['Dante']
-  const [con, setCon] = useState<Voce | 'tema'>(t.guida ?? 'Dante')
-  const [testo, setTesto] = useState('')
+const muto = () => { /* fuori dalla mappa non ci sono fumetti */ }
+
+/** dove: l'identificativo di una tappa, oppure "canti" per le domande su tutto il poema. L'ultimo dei presenti risponde per primo. */
+export default function Conversazione({ dove, presenti, spunti: suggerisci, parla = muto, inizio = '' }: {
+  dove: string; presenti: Voce[]; spunti: (con: Voce | 'tema') => string[]; parla?: (b: Battuta | null) => void; inizio?: string
+}) {
+  const [con, setCon] = useState<Voce | 'tema'>(presenti.at(-1)!)
+  const [testo, setTesto] = useState(inizio)
   const [dialoghi, setDialoghi] = useState<Dialogo[]>([])
   const [conto, setConto] = useState<Conto | null>(null)
   const [fuori, setFuori] = useState(false)
@@ -97,10 +103,10 @@ export default function Conversazione({ t, parla }: { t: Tappa; parla: (b: Battu
   }, [])
   const carica = useCallback(() => {
     setErrore(null)
-    prendi<{ salvati: Dialogo[]; conto: Conto }>(`dialoghi?tappa=${t.id}`).then((p) => {
+    prendi<{ salvati: Dialogo[]; conto: Conto }>(`dialoghi?tappa=${dove}`).then((p) => {
       if (vivo.current) { setDialoghi(p.salvati); setConto(p.conto); setFuori(false) }
     }, (e) => { if (vivo.current) guasto(e) })
-  }, [t.id, guasto])
+  }, [dove, guasto])
   useEffect(() => { vivo.current = true; carica(); return () => { vivo.current = false } }, [carica])
 
   const ascolta = useCallback(async (d: Dialogo) => {
@@ -119,7 +125,7 @@ export default function Conversazione({ t, parla }: { t: Tappa; parla: (b: Battu
     const voce = dettata.current
     mic.ferma(); ferma(); setAttesa(true); setErrore(null)
     try {
-      const r = await scrivi<{ dialogo: Dialogo; conto: Conto }>('POST', 'dialoghi', { tappa: t.id, tipo: con === 'tema' ? 'TEMA' : 'DOMANDA', con: con === 'tema' ? null : con, testo })
+      const r = await scrivi<{ dialogo: Dialogo; conto: Conto }>('POST', 'dialoghi', { tappa: dove, tipo: con === 'tema' ? 'TEMA' : 'DOMANDA', con: con === 'tema' ? null : con, testo })
       if (!vivo.current) return
       setConto(r.conto)
       setDialoghi((p) => [r.dialogo, ...p.filter((d) => d.id !== null)])
@@ -135,17 +141,14 @@ export default function Conversazione({ t, parla }: { t: Tappa; parla: (b: Battu
 
   if (fuori) return <Accesso fatto={carica} perche="Per parlare con i personaggi serve l’accesso: ogni risposta usa la tua chiave." />
   const restano = conto ? Math.max(0, conto.tetto - conto.usate) : null
-  const uno = t.personaggi.find((p) => !/,| e /.test(p.nome) && p.nome !== con)
-  const spunti = con === 'tema'
-    ? [t.contrappasso ? 'Questa pena è giusta?' : 'Che cosa cambia da qui in poi?', 'La paura di sbagliare strada']
-    : [uno ? `Chi è ${uno.nome}?` : 'Chi c’è qui intorno?', t.pena ? 'Perché proprio questa pena?' : 'Che cosa provi adesso?']
+  const spunti = suggerisci(con)
   return (
     <>
       <form className="domanda" onSubmit={invia}>
-        <div className="chi" role="radiogroup" aria-label="Con chi parlare">
+        {presenti.length > 1 && <div className="chi" role="radiogroup" aria-label="Con chi parlare">
           {presenti.map((p) => <label key={p}><input type="radio" name={`${id}c`} checked={con === p} onChange={() => setCon(p)} /><span>{p}</span></label>)}
-          {presenti.length > 1 && <label><input type="radio" name={`${id}c`} checked={con === 'tema'} onChange={() => setCon('tema')} /><span>Falli discutere</span></label>}
-        </div>
+          <label><input type="radio" name={`${id}c`} checked={con === 'tema'} onChange={() => setCon('tema')} /><span>Falli discutere</span></label>
+        </div>}
         <label className="form-label" htmlFor={`${id}t`}>{con === 'tema' ? 'Su quale tema?' : `La tua domanda a ${con}`}</label>
         <textarea id={`${id}t`} className="form-control" rows={3} maxLength={MAX} value={mic.parziale ? `${testo} ${mic.parziale}`.trim() : testo} readOnly={mic.attiva} required
           onChange={(e) => { dettata.current = false; setTesto(e.target.value) }} />
@@ -165,7 +168,7 @@ export default function Conversazione({ t, parla }: { t: Tappa; parla: (b: Battu
         )}
       </form>
       {dialoghi.length > 0 && <p className="nota">Risposte scritte dall’AI: possono contenere errori. Solo i versi con il riferimento vengono dal poema.</p>}
-      {dialoghi.map((d) => <Scambio key={d.id ?? `senza-${d.testo}`} d={d} nuovo={d === nuovo} detta={letto?.id === d.id ? detta : null} ascolta={() => void ascolta(d)} ferma={ferma} elimina={() => void elimina(d)} />)}
+      {dialoghi.map((d) => <Scambio key={d.id ?? `senza-${d.testo}`} d={d} dove={dove} nuovo={d === nuovo} detta={letto?.id === d.id ? detta : null} ascolta={() => void ascolta(d)} ferma={ferma} elimina={() => void elimina(d)} />)}
     </>
   )
 }

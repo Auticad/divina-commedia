@@ -51,6 +51,20 @@ public class Libro {
         }
     }
 
+    /** Chi o che cosa si trova in un canto, anche quando il poema non lo nomina. */
+    public record Voce(String nome, List<String> altri, String chi, int da, int a) {
+    }
+
+    public record Canto(String cantica, int canto, String argomento, List<String> temi, List<Voce> voci) {
+        public Versi versi(Voce v) {
+            return new Versi(cantica, canto, v.da(), v.a());
+        }
+    }
+
+    /** Una voce dell'indice con il canto in cui si trova. */
+    public record Trovata(Canto canto, Voce voce) {
+    }
+
     /** Un intervallo di versi di un canto; da e a compresi. */
     public record Versi(String cantica, int canto, int da, int a) {
         public boolean contiene(Versi v) {
@@ -64,8 +78,12 @@ public class Libro {
             "dante", "virgilio", "beatrice", "commedia", "divina", "canto", "canti", "verso", "versi", "parlami", "dimmi", "spiegami", "racconta",
             "raccontami", "secondo", "senza", "sempre", "stato", "stata", "fare", "fatto", "dire", "detto", "puoi", "vuoi", "pensi", "tuo", "tua");
 
+    private static final Set<String> CORTE = Set.of("che", "chi", "con", "per", "del", "dei", "dal", "dai", "nel", "nei", "sul", "sui", "col", "una", "uno", "gli", "tra", "fra",
+            "non", "piu", "era", "suo", "sua", "sue", "tuo", "tua", "mio", "mia", "lui", "lei", "noi", "voi", "sei", "due", "tre", "ora", "poi", "sia", "san", "qui", "cui", "ogni");
+
     private final Map<String, List<List<String>>> testo = new LinkedHashMap<>();
     private final Map<String, Tappa> tappe = new LinkedHashMap<>();
+    private final List<Canto> indice;
     private final Map<String, Set<String>> radiciNote = new HashMap<>();
     /** Tutto il poema in lettere semplici, per riconoscere una citazione vera. */
     private final String piano;
@@ -88,10 +106,40 @@ public class Libro {
                 radiciNote.put(t.id(), radici(t.note()));
             }
         }
+        try (var in = new ClassPathResource("contenuti/indice.json").getInputStream()) {
+            indice = json.readValue(in, new TypeReference<List<Canto>>() {
+            });
+        }
     }
 
     public Optional<Tappa> tappa(String id) {
         return Optional.ofNullable(id == null ? null : tappe.get(id));
+    }
+
+    /** I cento canti: argomento, temi e voci con i versi. */
+    public List<Canto> indice() {
+        return indice;
+    }
+
+    /** Le voci dell'indice più vicine alla domanda: il nome conta più dei sinonimi, i sinonimi più della descrizione. */
+    public List<Trovata> voci(String domanda, int max) {
+        Set<String> q = brevi(domanda);
+        record Voto(Trovata t, double p) {
+        }
+        List<Voto> voti = new ArrayList<>();
+        for (Canto k : indice) {
+            Set<String> temi = brevi(k.argomento() + " " + String.join(" ", k.temi()));
+            for (Voce v : k.voci()) {
+                Set<String> nome = brevi(v.nome());
+                Set<String> altri = brevi(String.join(" ", v.altri()));
+                Set<String> chi = brevi(v.chi());
+                double p = q.stream().mapToDouble(r -> nome.contains(r) ? 5 : altri.contains(r) ? 3 : chi.contains(r) ? 2 : temi.contains(r) ? 1 : 0).sum();
+                if (p > 0) {
+                    voti.add(new Voto(new Trovata(k, v), p));
+                }
+            }
+        }
+        return voti.stream().sorted(Comparator.comparingDouble(Voto::p).reversed()).limit(max).map(Voto::t).toList();
     }
 
     public int versiDelCanto(String cantica, int canto) {
@@ -125,7 +173,7 @@ public class Libro {
         return in == 0 ? 0 : Math.log((tappe.size() + 1.0) / in);
     }
 
-    /** Gruppi di terzine che contengono le parole della domanda, fuori dal canto già fornito per intero. */
+    /** Gruppi di terzine che contengono le parole della domanda, fuori dal canto già fornito per intero. "qui" è null per cercare ovunque. */
     public List<Versi> cerca(String domanda, Tappa qui, int max) {
         Set<String> q = radici(domanda);
         if (q.isEmpty()) {
@@ -143,7 +191,7 @@ public class Libro {
                     }
                     in.retainAll(q);
                     in.forEach(r -> frequenza.merge(r, 1, Integer::sum));
-                    boolean giaDato = c.equals(qui.cantica()) && k + 1 == qui.brano().canto();
+                    boolean giaDato = qui != null && c.equals(qui.cantica()) && k + 1 == qui.brano().canto();
                     if (!in.isEmpty() && !giaDato) {
                         colpi.put(new Versi(c, k + 1, Math.max(1, i - 2), Math.min(v.size(), i + 6)), in);
                     }
@@ -154,7 +202,7 @@ public class Libro {
         }
         List<Voto> ordinati = colpi.entrySet().stream().map(e -> {
             double p = e.getValue().stream().mapToDouble(r -> Math.log(4745.0 / frequenza.get(r))).sum();
-            boolean stessaTappa = e.getKey().cantica().equals(qui.cantica()) && qui.canti().contains(e.getKey().canto());
+            boolean stessaTappa = qui != null && e.getKey().cantica().equals(qui.cantica()) && qui.canti().contains(e.getKey().canto());
             return new Voto(e.getKey(), stessaTappa ? p * 1.5 : p);
         }).filter(x -> x.p() > 4).sorted(Comparator.comparingDouble(Voto::p).reversed()).toList();
         List<Versi> scelti = new ArrayList<>();
@@ -172,6 +220,17 @@ public class Libro {
 
     static String lettere(String s) {
         return Normalizer.normalize(s, Normalizer.Form.NFD).replaceAll("\\p{M}", "").toLowerCase(Locale.ROOT).replaceAll("[^a-z]+", " ").strip();
+    }
+
+    /** Come radici, ma tiene anche i nomi di tre lettere: Pia, Lia. */
+    private static Set<String> brevi(String s) {
+        Set<String> r = radici(s);
+        for (String p : lettere(s).split(" ")) {
+            if (p.length() == 3 && !CORTE.contains(p)) {
+                r.add(p);
+            }
+        }
+        return r;
     }
 
     /** Radici approssimative: le prime sei lettere delle parole di almeno quattro. */

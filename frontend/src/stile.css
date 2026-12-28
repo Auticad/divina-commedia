@@ -195,6 +195,24 @@ a.avanti { text-decoration: none; }
 .canti a { display: flex; gap: .7rem; padding: .4rem 0; border-bottom: 1px solid #cbb88c; color: var(--inchiostro); text-decoration: none; }
 .canti a:hover { background: var(--foglio); }
 .canti strong { flex: none; width: 4rem; font: 400 1.05rem/1.6 'IM Fell English', serif; color: var(--cantica); }
+.bivio { display: flex; max-width: 560px; margin-bottom: 1rem; border: 1px solid var(--seppia); }
+.bivio button { flex: 1; min-height: 42px; border: 0; background: transparent; color: var(--inchiostro); }
+.bivio button + button { border-left: 1px solid var(--seppia); }
+.bivio button:hover { background: var(--foglio); }
+.bivio button[aria-pressed='true'] { background: var(--inchiostro); color: #f6ecd2; }
+.voci { list-style: none; padding: 0; margin: 0 0 1rem; }
+.voci li { position: relative; padding: .8rem 5.5rem .8rem 0; border-bottom: 1px solid #cbb88c; }
+.voci h3 { margin: 0; font-size: 1.35rem; }
+.voci p { margin: 0; }
+.voci .primo { margin-top: .2rem; font-style: italic; }
+.voci .copia { position: absolute; right: 0; top: .6rem; flex-direction: column; align-items: flex-end; gap: 0; }
+.copia { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .5rem; color: var(--seppia); }
+.copia .btn { gap: .4rem; min-height: 42px; }
+.copia input { width: min(18rem, 70vw); font: inherit; font-size: 1rem; }
+.scambio blockquote a + a { padding-left: .3rem; }
+.trovati + .nota, section + .nota { margin-top: 1.2rem; }
+.sommario { margin-bottom: 1rem; }
+.sommario summary { min-height: 40px; display: flex; align-items: center; cursor: pointer; color: var(--carminio); text-decoration: underline; text-underline-offset: 3px; }
 .trovati { list-style: none; padding: 0; margin: 0; }
 .trovati a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; padding: .5rem 0; border-bottom: 1px solid #cbb88c; color: inherit; text-decoration: none; }
 .trovati a:hover { background: var(--foglio); }

@@ -19,7 +19,6 @@ final class Lettore {
     }
 
     private static final int MAX_VERSI = 9;
-    private static final int MAX_RIFERIMENTI = 2;
     private static final Pattern NOME = Pattern.compile("^[\\s*_-]*(DANTE|VIRGILIO|BEATRICE|BERNARDO)[\\s*_]*:[\\s*_]*(.*)$", Pattern.CASE_INSENSITIVE);
     private static final Pattern RIFERIMENTO = Pattern.compile("\\[\\s*(Inferno|Purgatorio|Paradiso|Inf\\.?|Purg\\.?|Par\\.?)\\s+(\\d{1,2}|[IVXL]+)\\s*,\\s*(\\d{1,3})(?:\\s*[-–]\\s*(\\d{1,3}))?\\s*]",
             Pattern.CASE_INSENSITIVE);
@@ -28,7 +27,7 @@ final class Lettore {
     private Lettore() {
     }
 
-    static List<Riga> leggi(String uscita, List<String> ammessi, List<Versi> forniti, Libro libro) {
+    static List<Riga> leggi(String uscita, List<String> ammessi, List<Versi> forniti, Libro libro, int maxRiferimenti) {
         List<String[]> grezze = new ArrayList<>();
         for (String riga : uscita.strip().split("\\R")) {
             if (riga.isBlank()) {
@@ -54,7 +53,7 @@ final class Lettore {
             Matcher m = RIFERIMENTO.matcher(g[1]);
             while (m.find()) {
                 Versi v = versi(m, libro);
-                if (v != null && riferimenti < MAX_RIFERIMENTI && forniti.stream().anyMatch(f -> f.contiene(v)) && !versi.contains(v)) {
+                if (v != null && riferimenti < maxRiferimenti && forniti.stream().anyMatch(f -> f.contiene(v)) && !versi.contains(v)) {
                     versi.add(v);
                     riferimenti++;
                 }

@@ -3,11 +3,11 @@
 Il viaggio di Dante su uno spaccato 3D del suo mondo: l'Inferno sotto Gerusalemme, il monte del Purgatorio agli antipodi, i cieli intorno.
 
 - **60 tappe** dalla selva oscura alla visione di Dio. Per ognuna: racconto, versi con parafrasi, approfondimento, personaggi, pena e contrappasso.
-- **I 100 canti** completi, 14.233 versi, con ricerca.
+- **I 100 canti** completi, 14.233 versi, con un argomento per canto e una ricerca che trova persone, luoghi e temi anche quando il poema non li nomina. Ogni risultato ha il suo link.
 - **60 scene di dialogo** tra Dante e la sua guida, con le battute sulla mappa.
 - **Sei percorsi tematici** sulla mappa: amore, politica, esilio, poesia, salvezza, Dante e Virgilio.
 - **Ripasso** con 156 domande: racconto, versi da riconoscere, pene. I risultati restano sul dispositivo.
-- **Chat**, in ogni tappa: domande ai personaggi e dialoghi su un tema scelto, scritti o dettati, con al massimo 20 chiamate al giorno (solo nell'app sul PC).
+- **Chat**, in ogni tappa e su tutti i canti: domande ai personaggi e dialoghi su un tema scelto, scritti o dettati, con al massimo 20 chiamate al giorno (solo nell'app sul PC).
 - **Lettura ad alta voce** di scene, versi, spiegazioni e canti interi, con le voci del browser e un ritmo adatto ai versi.
 - Si installa come app e funziona senza rete.
 
@@ -43,10 +43,10 @@ Ogni domanda usa una sola chiamata. Il backend prepara il contesto (note della t
 | Cartella | Contenuto |
 |---|---|
 | `frontend/` | React 19, TypeScript, Vite, Tabler, Three.js |
-| `frontend/src/contenuti/` | tappe, scene, rimandi al poema, fonti, percorsi e domande |
+| `frontend/src/contenuti/` | tappe, scene, indice dei canti, rimandi al poema, fonti, percorsi e domande |
 | `frontend/public/testo/` | i 100 canti |
 | `backend/` | Java 21, Spring Boot 4.2, Spring Security, Flyway |
-| `backend/src/main/resources/contenuti/` | copia di tappe e canti per il backend: si aggiorna con `npm run esporta` |
+| `backend/src/main/resources/contenuti/` | copia di tappe, indice e canti per il backend: si aggiorna con `npm run esporta` |
 | `docs/` | progetto e guida di ogni fase |
 
 Database: PostgreSQL 17 con pgvector.

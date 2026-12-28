@@ -52,6 +52,18 @@ class LibroTest {
     }
 
     @Test
+    void lIndiceTrovaChiIlPoemaNonNomina() {
+        assertThat(LIBRO.indice()).hasSize(100);
+        LIBRO.indice().forEach(k -> k.voci().forEach(v -> assertThat(v.a()).as(v.nome()).isBetween(v.da(), LIBRO.versiDelCanto(k.cantica(), k.canto()))));
+        assertThat(LIBRO.voci("Dove si parla di Paolo, l'amante di Francesca?", 6).getFirst().canto()).satisfies(k -> {
+            assertThat(k.cantica()).isEqualTo("inferno");
+            assertThat(k.canto()).isEqualTo(5);
+        });
+        assertThat(LIBRO.voci("Chi è la Pia?", 3).getFirst().voce().nome()).startsWith("Pia");
+        assertThat(LIBRO.voci("e poi?", 6)).isEmpty();
+    }
+
+    @Test
     void sonoPresentiDanteELaGuida() {
         assertThat(LIBRO.tappa("limbo").orElseThrow().presenti()).isEqualTo(List.of("Dante", "Virgilio"));
         assertThat(LIBRO.tappa("luna").orElseThrow().presenti()).isEqualTo(List.of("Dante", "Beatrice"));

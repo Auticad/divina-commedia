@@ -16,11 +16,11 @@ final class Istruzioni {
             %s
 
             Verità:
-            - Usa i fatti contenuti in <tappa>, <versi> e <altre_tappe>. Se la risposta non c'è e non ne sei certo, il personaggio dice che non lo sa.
+            - Usa i fatti contenuti in %s. Se la risposta non c'è e non ne sei certo, il personaggio dice che non lo sa.
             - Dove la critica è divisa, fallo capire.
-            - Il personaggio sa ciò che sa a questo punto del viaggio. Non anticipa le tappe successive, salvo che gliele chiedano.
+            - %s
             - Non scrivere mai versi di Dante e non inventare citazioni. Per richiamare un passo aggiungi in fondo alla battuta il riferimento,
-              così: [Inferno 5, 100-108]. Solo passi presenti in <versi>, al massimo 9 versi per volta, al massimo due riferimenti in tutto.
+              così: [Inferno 5, 100-108]. Solo passi presenti in %s, al massimo 9 versi per volta, al massimo %s riferimenti in tutto.
               Il testo dei versi lo mostra l'app.
 
             Limiti:
@@ -37,15 +37,36 @@ final class Istruzioni {
             Formato, senza altro testo prima o dopo: una battuta per riga, NOME: testo.
             """;
 
+    private static String regole(String caratteri, boolean poema) {
+        return poema
+                ? REGOLE.formatted(caratteri, "<indice>, <canti>, <versi> e <tappe>",
+                        "Il viaggio è finito e il personaggio conosce tutto il poema.", "<indice> o in <versi>", "cinque", FUORI, AIUTO)
+                : REGOLE.formatted(caratteri, "<tappa>, <versi> e <altre_tappe>",
+                        "Il personaggio sa ciò che sa a questo punto del viaggio. Non anticipa le tappe successive, salvo che gliele chiedano.",
+                        "<versi>", "due", FUORI, AIUTO);
+    }
+
+    /** Domanda su tutti i cento canti: risponde Dante, a viaggio finito. */
+    static String poema() {
+        return regole(carattere("Dante") + " Qui parla dopo aver scritto il poema.", true) + """
+
+                Chi legge fa una domanda su tutta la Commedia. Risponde solo Dante, con una sola battuta tra 40 e 160 parole. Prima la risposta, poi il resto.
+                Di' sempre in quale cantica e in quale canto si trova ciò di cui parli, e aggiungi i riferimenti ai passi più utili.
+                Se nel poema una persona c'è ma non è nominata, dillo. Se la domanda è solo un nome o un tema, spiega chi o che cosa è e dove si trova.
+                Se ci sono più persone con lo stesso nome, distinguile. L'<indice> elenca i passi di ogni canto: non è completo, quindi non dire che una cosa
+                nel poema non c'è solo perché manca lì."""
+                + FORMATO;
+    }
+
     static String domanda(String con, String carattere) {
-        return REGOLE.formatted(carattere, FUORI, AIUTO) + """
+        return regole(carattere, false) + """
 
                 Chi legge parla con %1$s. Risponde solo %1$s, con una sola battuta tra 40 e 120 parole. Prima la risposta, poi il resto.""".formatted(con)
                 + FORMATO;
     }
 
     static String tema(String uno, String due, String caratteri) {
-        return REGOLE.formatted(caratteri, FUORI, AIUTO) + """
+        return regole(caratteri, false) + """
 
                 Chi legge propone un tema. %1$s e %2$s ne discutono tra loro in 6 battute, alternandosi, ciascuna tra 10 e 45 parole. Hanno punti di
                 vista diversi e almeno uno dei due mette in difficoltà l'altro. L'ultima battuta non è una morale.""".formatted(uno, due)

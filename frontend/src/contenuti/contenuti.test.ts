@@ -4,7 +4,7 @@ import { cerca, piana, type Testo } from '../testo'
 import { DIALOGHI } from './dialoghi'
 import { DOMANDE } from './domande'
 import { FONTI } from './fonti'
-import { pacchetto } from './pacchetto'
+import { indiceCanti, pacchetto } from './pacchetto'
 import { PASSI } from './passi'
 import { PERCORSI } from './percorsi'
 import { CANTICHE, romano, TAPPE } from './indice'
@@ -109,6 +109,7 @@ describe('la copia nel backend', () => {
   const copia = (f: string) => readFileSync(`../backend/src/main/resources/contenuti/${f}.json`, 'utf8')
   it('è aggiornata (altrimenti: npm run esporta)', () => {
     expect(copia('tappe') === pacchetto()).toBe(true)
+    expect(copia('indice') === indiceCanti()).toBe(true)
     for (const c of CANTICHE) expect(copia(c.id) === readFileSync(`public/testo/${c.id}.json`, 'utf8')).toBe(true)
   })
 })

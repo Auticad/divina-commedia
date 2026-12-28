@@ -1,8 +1,10 @@
 import { useEffect } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import Ascolta from '../componenti/Ascolta'
+import CopiaLink from '../componenti/CopiaLink'
 import { terzine } from '../componenti/Pannello'
 import Versi from '../componenti/Versi'
+import { CANTI } from '../contenuti/canti'
 import { CANTICHE, romano, tappaDelCanto } from '../contenuti/indice'
 import { useTesto } from '../testo'
 import { useLettura } from '../voce'
@@ -39,9 +41,15 @@ export default function CantoPage() {
       <title>{`${c.nome} ${romano(n)}, Divina Commedia`}</title>
       <p><Link to="/canti">Tutti i canti</Link></p>
       <h1>{c.nome}, canto {romano(n)}</h1>
+      <p className="essenziale">{CANTI[c.id][n - 1].argomento}</p>
+      <details className="sommario">
+        <summary>Chi e che cosa si trova qui</summary>
+        <ul className="rimandi">{CANTI[c.id][n - 1].voci.map((x) => <li key={x.nome}><Link to={`/canti/${c.id}/${n}?v=${x.da}-${x.a}`}>{x.nome}</Link>, {x.da === x.a ? `verso ${x.da}` : `versi ${x.da}-${x.a}`}: {x.chi}</li>)}</ul>
+      </details>
       {tappa && <p><Link to={`/tappa/${tappa.id}`}>Vedi sulla mappa: {tappa.luogo}</Link></p>}
       {errore && <p role="alert">{errore}</p>}
       {testo && <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(terzine(testo[n - 1]))} ferma={ferma} nome="Ascolta il canto" />}
+      {v && <CopiaLink via={`/canti/${c.id}/${n}?v=${v[0]}`} nome={`versi ${v[0]}`} scritta={`Copia il link ai versi ${v[0]}`} />}
       {testo && <Versi versi={testo[n - 1]} evidenzia={qui !== null ? [qui * 3 + 1, qui * 3 + 3] : v ? [da, Number(v[2])] : undefined} />}
       {giro}
     </main>

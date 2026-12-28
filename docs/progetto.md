@@ -39,6 +39,8 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 8. **Fonti.** Ogni tappa rimanda ai versi su cui si basa; per i fatti storici, a voci consultate. Le correzioni della revisione sono in `F6-revisione-percorsi-ripasso.html`.
 9. **Virgilio tace dopo Purg. XXVII.** Nell'Eden è presente ma non parla: la scena è solo di Dante.
 10. **Ripasso.** Nessuna chiamata AI, risultati solo nel browser.
+11. **Ricerca.** Usa un indice scritto a mano (`contenuti/canti.ts`), non l'AI: è immediata, gratuita e funziona anche nel sito pubblico. Se trova solo una parte delle parole, lo dice.
+12. **Chat sui canti.** Una sola chiamata, dentro lo stesso tetto. Il modello riceve l'indice dei cento canti e può citare solo i passi elencati lì o forniti per esteso.
 
 ## Strade valutate
 
@@ -48,6 +50,7 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 - **Modelli 3D pronti.** Scartata: pesano, hanno licenze da verificare e stonano con lo stile da incisione. Qui la geometria è calcolata.
 
 - **Spring AI per la chat.** Annunciato all'inizio, poi scartato: può ritentare da solo una chiamata, e il tetto deve contare quelle vere. Al suo posto un client HTTP di circa 150 righe, come in meccanica-quantistica.
+- **Ricerca per significato con vettori.** Valutata per la ricerca nei canti e scartata per ora: ogni ricerca userebbe un servizio esterno, e nel sito pubblico non funzionerebbe. L'indice risolve i casi concreti, come le persone mai nominate.
 - **pgvector.** Installato ma non usato dalla chat. Resta pronto se la ricerca per parole si rivelasse insufficiente.
 
 ## Fasi
@@ -60,7 +63,8 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | provata da Pietro il 28 dicembre 2026 |
 | F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | provata da Pietro sull'iPhone il 28 dicembre 2026 |
 | F5 | prove finali e pubblicazione | il push è di Pietro | pubblicata e verificata il 28 dicembre 2026 |
-| F6 | revisione dei testi con le fonti, percorsi tematici, ripasso | Pietro la prova e pubblica | scritta il 28 dicembre 2026, da provare |
+| F6 | revisione dei testi con le fonti, percorsi tematici, ripasso | Pietro la prova e pubblica | pubblicata il 28 dicembre 2026 |
+| F7 | ricerca per contesto, chat sui cento canti, link ai risultati | «Paolo» porta al canto V; la chat resta nelle 20 chiamate | scritta il 28 dicembre 2026, da provare |
 
 ## Correzioni
 

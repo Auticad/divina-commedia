@@ -21,7 +21,7 @@ class LettoreTest {
     }
 
     static List<Lettore.Riga> leggi(String s, String... ammessi) {
-        return Lettore.leggi(s, List.of(ammessi), CANTO5, libro);
+        return Lettore.leggi(s, List.of(ammessi), CANTO5, libro, 2);
     }
 
     @Test

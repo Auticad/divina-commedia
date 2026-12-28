@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F7: ricerca e chat nei cento canti, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F7: ricerca e chat nei cento canti</h1>
+<p class="subtitle">Trovare chi il poema non nomina, chiedere a Dante su tutta la Commedia, condividere i risultati.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Cercando Paolo ora compare Paolo Malatesta, anche se Dante non ne scrive mai il nome. La ricerca non usa l'AI. Per le domande libere, la pagina Canti ha una chat che rientra nelle stesse 20 chiamate al giorno. Ogni risultato porta ai versi e alla mappa, e il suo link si può copiare.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Cercare</a></li>
+<li><a href="#s2">Chiedere a Dante</a></li>
+<li><a href="#s3">I link</a></li>
+<li><a href="#s4">Nella pagina di un canto</a></li>
+<li><a href="#s5">Dove intervenire</a></li>
+<li><a href="#s6">Provare e pubblicare</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Cercare</h2>
+<img src="img/ricerca.jpg" alt="I risultati della ricerca Paolo">
+<p>La casella in Canti cerca in tre modi insieme:</p>
+<table>
+<thead><tr><th>Sezione</th><th>Che cosa trova</th><th>Esempio</th></tr></thead>
+<tbody>
+<tr><td>Persone, luoghi e temi</td><td>voci di un indice scritto per l'app, anche se il poema non le nomina</td><td>Paolo, Celestino V, Cangrande</td></tr>
+<tr><td>Canti che ne parlano</td><td>argomento e temi dei cento canti</td><td>invidia, esilio, usura</td></tr>
+<tr><td>Versi con queste parole</td><td>il testo, senza badare ad accenti e apostrofi</td><td>riveder le stelle</td></tr>
+</tbody>
+</table>
+
+<ul>
+<li>L'indice ha un argomento per ogni canto e 330 voci. I versi indicati sono stati trovati con un programma nel testo, non scritti a memoria.</li>
+<li>Una lettera sbagliata non blocca la ricerca: «Farinatta» porta a Farinata, e la pagina lo segnala.</li>
+<li>Se nessun risultato contiene tutte le parole, la pagina lo dice e mostra quelli più vicini.</li>
+</ul>
+<div class="warn"><strong>Limite.</strong> L'indice non contiene tutti i nomi del poema. L'ha scritto l'AI: le identificazioni discusse, come Celestino V, sono segnalate, ma non l'ha rivisto uno specialista.</div>
+
+<h2 id="s2">2. Chiedere a Dante</h2>
+<img src="img/chat-canti.jpg" alt="Una risposta di Dante sui cento canti">
+<ul>
+<li>In Canti premi <strong>Chat</strong>. Dopo una ricerca trovi anche <strong>Chiedi a Dante</strong>, che riporta la domanda nella chat. La chiamata parte solo quando premi Chiedi.</li>
+<li>Risponde Dante a viaggio finito, quindi conosce tutto il poema.</li>
+<li>Ogni domanda usa una chiamata delle 20 giornaliere, le stesse della chat nelle tappe. Le risposte si salvano e rileggerle è gratis.</li>
+<li>Può indicare fino a cinque passi. Il testo dei versi lo mette l'app; un riferimento fuori dai passi forniti viene scartato.</li>
+<li>Nel sito pubblico c'è la ricerca, non la chat.</li>
+</ul>
+<p>Rispetto alla chat di una tappa, ogni domanda invia più testo, circa 25.000 caratteri: comprende l'indice dei cento canti. Costa quindi di più, ma conta sempre come una chiamata.</p>
+
+<h2 id="s3">3. I link</h2>
+<table>
+<thead><tr><th>Dove</th><th>Che cosa si apre</th></tr></thead>
+<tbody>
+<tr><td>Nome o riferimento di un risultato</td><td>il canto, con i versi evidenziati</td></tr>
+<tr><td>«sulla mappa»</td><td>la tappa corrispondente</td></tr>
+<tr><td>Icona a catena accanto a un risultato</td><td>copia il link a quei versi</td></tr>
+<tr><td>Copia il link alla ricerca</td><td>copia la ricerca con i suoi risultati</td></tr>
+<tr><td>Copia il link ai versi, in un canto</td><td>copia il link al passo evidenziato</td></tr>
+</tbody>
+</table>
+
+<p>I link copiati portano al sito pubblico, così si aprono su qualsiasi dispositivo. Quelli ai versi funzionano già; quelli alle ricerche funzionano dopo il push.</p>
+
+<h2 id="s4">4. Nella pagina di un canto</h2>
+<p>In testa a ogni canto ci sono ora l'argomento e l'elenco «Chi e che cosa si trova qui», con i link ai versi.</p>
+
+<h2 id="s5">5. Dove intervenire</h2>
+<table>
+<thead><tr><th>File</th><th>Contenuto</th></tr></thead>
+<tbody>
+<tr><td><code>frontend/src/contenuti/canti.ts</code></td><td>argomenti, temi e voci: per aggiungere un nome basta una riga</td></tr>
+<tr><td><code>frontend/src/ricerca.ts</code></td><td>regole della ricerca</td></tr>
+<tr><td><code>backend/…/dialogo/Istruzioni.java</code></td><td>istruzioni date a Dante</td></tr>
+<tr><td><code>backend/…/dialogo/Dialoghi.java</code></td><td>contesto inviato per le domande sui canti</td></tr>
+</tbody>
+</table>
+<p>Dopo una modifica a <code>canti.ts</code>:</p>
+<span class="label">PowerShell, dalla cartella frontend</span>
+<pre><code><span class="f">npm</span> run esporta
+<span class="f">npm</span> test</code></pre>
+
+<h2 id="s6">6. Provare e pubblicare</h2>
+<p>Chiudi l'app e riaprila dall'icona. Poi:</p>
+<ol>
+<li>In Canti cerca Paolo e apri il primo risultato.</li>
+<li>Passa a Chat e fai una domanda: è la prova più importante, perché finora ha risposto un servizio AI simulato.</li>
+</ol>
+<span class="label">PowerShell</span>
+<pre><code><span class="f">cd</span> C:\dev\divina-commedia
+<span class="f">git</span> add -A
+<span class="f">git</span> status
+<span class="f">git</span> commit -m <span class="s">"Ricerca per contesto e chat nei cento canti"</span>
+<span class="f">git</span> push</code></pre>
+
+</div>
+</body>
+</html>

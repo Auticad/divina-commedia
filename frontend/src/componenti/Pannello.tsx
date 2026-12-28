@@ -96,6 +96,13 @@ function Scena({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
   )
 }
 
+/** Domande d'esempio per la chat di una tappa. */
+function spunti(t: Tappa, con: string): string[] {
+  if (con === 'tema') return [t.contrappasso ? 'Questa pena è giusta?' : 'Che cosa cambia da qui in poi?', 'La paura di sbagliare strada']
+  const uno = t.personaggi.find((p) => !/,| e /.test(p.nome) && p.nome !== con)
+  return [uno ? `Chi è ${uno.nome}?` : 'Chi c’è qui intorno?', t.pena ? 'Perché proprio questa pena?' : 'Che cosa provi adesso?']
+}
+
 export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: number) => void; parla: (b: Battuta | null) => void; filo: Percorso | null }) {
   const t = TAPPE[i]
   const [attiva, setScheda] = useState<Scheda>('racconto')
@@ -117,7 +124,7 @@ export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: 
       <div className="foglio" id="foglio" role="tabpanel" aria-labelledby={`tab-${attiva}`} tabIndex={0} ref={cima}>
         {attiva === 'racconto' && <Racconto key={t.id} t={t} nodo={filo?.nodi[n].testo} />}
         {attiva === 'dialogo' && <Scena key={t.id} t={t} parla={parla} />}
-        {attiva === 'chat' && <Conversazione key={t.id} t={t} parla={parla} />}
+        {attiva === 'chat' && <Conversazione key={t.id} dove={t.id} presenti={t.guida ? ['Dante', t.guida] : ['Dante']} spunti={(con) => spunti(t, con)} parla={parla} />}
         {attiva === 'versi' && <Brano key={t.id} t={t} />}
         {attiva === 'approfondisci' && <Approfondimento key={t.id} t={t} />}
         {dopo !== null && <button type="button" className="avanti" onClick={() => vai(dopo)}>{filo ? 'Segui il filo' : 'Prosegui'}: {TAPPE[dopo].luogo}</button>}
