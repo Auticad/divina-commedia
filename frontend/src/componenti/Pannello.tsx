@@ -14,9 +14,11 @@ import Ascolta from './Ascolta'
 import Conversazione from './Conversazione'
 import Versi from './Versi'
 
-const SCHEDE = ['racconto', 'dialogo', 'versi', 'approfondisci'] as const
+const SCHEDE = ['racconto', 'dialogo', 'chat', 'versi', 'approfondisci'] as const
+/** La chat ha bisogno del server: nel sito pubblico la scheda non c'è. */
+const VISIBILI = SCHEDE.filter((s) => s !== 'chat' || !STATICA)
 type Scheda = (typeof SCHEDE)[number]
-const NOMI: Record<Scheda, string> = { racconto: 'Racconto', versi: 'Versi', approfondisci: 'Approfondisci', dialogo: 'Dialogo' }
+const NOMI: Record<Scheda, string> = { racconto: 'Racconto', versi: 'Versi', approfondisci: 'Approfondisci', dialogo: 'Dialogo', chat: 'Chat' }
 
 /** I versi si leggono e si evidenziano a terzine. */
 export const terzine = (versi: string[]): Pezzo[] => Array.from({ length: Math.ceil(versi.length / 3) }, (_, k) => ({ voce: 'Narratore', genere: 'versi', testo: versiDaDire(versi.slice(k * 3, k * 3 + 3)) }))
@@ -87,24 +89,9 @@ function Scena({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
   useEffect(() => () => parla(null), [parla])
   return (
     <>
-      <p className="nota">Scena scritta per quest’app: non sono versi di Dante.</p>
+      <p className="nota">Scena scritta per quest’app: non sono versi di Dante.{STATICA && ' La chat con i personaggi è solo nell’app sul computer.'}</p>
       <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(scena)} ferma={ferma} nome="Avvia la scena" />
       <ul className="dialogo" ref={lista}>{scena.map((b, k) => <li key={k} className={`${b.voce.toLowerCase()}${k === qui ? ' detta' : ''}`}><strong>{b.voce}</strong><p>{b.testo}</p></li>)}</ul>
-    </>
-  )
-}
-
-/** La scena già scritta e, dove c'è il server, le domande ai personaggi. */
-function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
-  const [dal, setDal] = useState(false)
-  if (STATICA) return <Scena t={t} parla={parla} />
-  return (
-    <>
-      <div className="bivio">
-        <button type="button" aria-pressed={!dal} onClick={() => setDal(false)}>La scena</button>
-        <button type="button" aria-pressed={dal} onClick={() => setDal(true)}>{t.guida ? 'Parla con loro' : 'Parla con Dante'}</button>
-      </div>
-      {dal ? <Conversazione t={t} parla={parla} /> : <Scena t={t} parla={parla} />}
     </>
   )
 }
@@ -124,12 +111,13 @@ export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: 
         <h1>{t.titolo}</h1>
         <p>{t.luogo}. {nomeCantica(t.cantica)}, {canti.toLowerCase().replace(/[ivxl]+/g, (m, k: number) => (k > 4 ? m.toUpperCase() : m))}</p>
         <div className="schede" role="tablist" aria-label="Contenuti della tappa">
-          {SCHEDE.map((s) => <button key={s} type="button" role="tab" id={`tab-${s}`} aria-selected={s === attiva} aria-controls="foglio" onClick={() => setScheda(s)}>{NOMI[s]}</button>)}
+          {VISIBILI.map((s) => <button key={s} type="button" role="tab" id={`tab-${s}`} aria-selected={s === attiva} aria-controls="foglio" onClick={() => setScheda(s)}>{NOMI[s]}</button>)}
         </div>
       </div>
       <div className="foglio" id="foglio" role="tabpanel" aria-labelledby={`tab-${attiva}`} tabIndex={0} ref={cima}>
         {attiva === 'racconto' && <Racconto key={t.id} t={t} nodo={filo?.nodi[n].testo} />}
-        {attiva === 'dialogo' && <Dialogo key={t.id} t={t} parla={parla} />}
+        {attiva === 'dialogo' && <Scena key={t.id} t={t} parla={parla} />}
+        {attiva === 'chat' && <Conversazione key={t.id} t={t} parla={parla} />}
         {attiva === 'versi' && <Brano key={t.id} t={t} />}
         {attiva === 'approfondisci' && <Approfondimento key={t.id} t={t} />}
         {dopo !== null && <button type="button" className="avanti" onClick={() => vai(dopo)}>{filo ? 'Segui il filo' : 'Prosegui'}: {TAPPE[dopo].luogo}</button>}

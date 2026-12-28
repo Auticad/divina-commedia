@@ -35,7 +35,7 @@ export default function StatoPage() {
             <div><dt>Passaggio a OpenAI</dt><dd>dal {new Date(`${stato.passaggioOpenai}T12:00:00`).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}, automatico {chiave(stato.chiaveOpenai)}</dd></div>
             <div><dt>Database</dt><dd>PostgreSQL {stato.postgres.split(' ')[0]}, pgvector {stato.pgvector}</dd></div>
           </dl>
-          <p className="nota">Parte una chiamata solo quando fai una domanda o proponi un tema, nella scheda Dialogo di una tappa. Il conteggio riparte a mezzanotte.</p>
+          <p className="nota">Parte una chiamata solo quando fai una domanda o proponi un tema, nella scheda Chat di una tappa. Il conteggio riparte a mezzanotte.</p>
           <button type="button" className="btn" onClick={() => void esci().then(() => { setStato(null); setFuori(true) })}>Esci</button>
         </>
       )}

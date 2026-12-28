@@ -7,7 +7,7 @@ Il viaggio di Dante su uno spaccato 3D del suo mondo: l'Inferno sotto Gerusalemm
 - **60 scene di dialogo** tra Dante e la sua guida, con le battute sulla mappa.
 - **Sei percorsi tematici** sulla mappa: amore, politica, esilio, poesia, salvezza, Dante e Virgilio.
 - **Ripasso** con 156 domande: racconto, versi da riconoscere, pene. I risultati restano sul dispositivo.
-- **Domande ai personaggi** e dialoghi su un tema scelto, scritti o dettati, con al massimo 20 chiamate al giorno (solo nell'app sul PC).
+- **Chat**, in ogni tappa: domande ai personaggi e dialoghi su un tema scelto, scritti o dettati, con al massimo 20 chiamate al giorno (solo nell'app sul PC).
 - **Lettura ad alta voce** di scene, versi, spiegazioni e canti interi, con le voci del browser e un ritmo adatto ai versi.
 - Si installa come app e funziona senza rete.
 

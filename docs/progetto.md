@@ -67,3 +67,4 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 - 28 dicembre 2026: ingrandendo la mappa si poteva solo ruotare. Ora il trascinamento sposta, lo zoom va verso il puntatore e ogni tappa resta cliccabile, con il nome o con un punto.
 - 28 dicembre 2026: la voce era metallica e veloce. L'app leggeva con la prima voce disponibile, quella del sistema, e ne alterava il tono. Ora aspetta le voci online, usa Elsa senza alterarla e rallenta: 0,78 per i versi, 0,87 per i dialoghi, 0,92 per la prosa.
 - 28 dicembre 2026: con il cursore in una casella di testo le frecce cambiavano tappa.
+- 28 dicembre 2026: Pietro non trovava più la chat. Era dentro Dialogo, sotto «Parla con loro», e si richiudeva a ogni cambio di tappa. Ora è una scheda a sé, che resta aperta passando da una tappa all'altra.

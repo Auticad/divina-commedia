@@ -4,6 +4,7 @@ import { Link, useMatch, useNavigate, useSearchParams } from 'react-router-dom'
 import Pannello from '../componenti/Pannello'
 import Scala from '../componenti/Scala'
 import { CANTICHE, indiceTappa, TAPPE } from '../contenuti/indice'
+import { STATICA } from '../api'
 import { percorso } from '../contenuti/percorsi'
 import type { Battuta } from '../contenuti/tipi'
 import { ricorda, rileggi } from '../memoria'
@@ -17,7 +18,7 @@ function Apertura({ vai }: { vai: (i: number) => void }) {
       <div className="capo"><h1>Il mondo di Dante</h1></div>
       <div className="foglio">
         <p className="essenziale">Una Terra tagliata a metà. In alto Gerusalemme, sotto cui si apre l’imbuto dell’Inferno; al centro Lucifero; agli antipodi, circondato dal mare, il monte del Purgatorio. Intorno girano i cieli del Paradiso.</p>
-        <p>Il viaggio dura poco più di una settimana, nella primavera del 1300. Qui è diviso in {TAPPE.length} tappe: per ognuna trovi il racconto, i versi con la parafrasi e un approfondimento.</p>
+        <p>Il viaggio dura poco più di una settimana, nella primavera del 1300. Qui è diviso in {TAPPE.length} tappe: per ognuna trovi il racconto, i versi con la parafrasi e un approfondimento.{!STATICA && ' Nella scheda Chat puoi fare domande ai personaggi.'}</p>
         <div className="partenza">
           {k > 0 && <button type="button" className="btn btn-primary" onClick={() => vai(k)}>Riprendi da: {TAPPE[k].luogo}</button>}
           <button type="button" className={k > 0 ? 'btn' : 'btn btn-primary'} onClick={() => vai(0)}>{k > 0 ? 'Ricomincia dalla selva' : 'Entra nella selva'}</button>
