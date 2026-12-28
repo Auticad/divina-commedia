@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F8: la grafica Tabler, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F8: la grafica Tabler</h1>
+<p class="subtitle">La stessa app con l'interfaccia delle altre.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Testata, schede, moduli, elenchi e pagine seguono ora lo stile Tabler di best-philosophers. La mappa 3D resta un'illustrazione da atlante antico. Funzioni, testi e dati salvati non cambiano.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Come si presenta</a></li>
+<li><a href="#s2">Che cosa è cambiato</a></li>
+<li><a href="#s3">Domande del ripasso</a></li>
+<li><a href="#s4">Dove intervenire</a></li>
+<li><a href="#s5">Provare e pubblicare</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Come si presenta</h2>
+<img src="img/tabler-mappa.jpg" alt="La mappa e il dialogo con la nuova grafica">
+<img src="img/tabler-telefono.jpg" alt="Quattro schermate sul telefono">
+<p>Le immagini delle guide da F0 a F6 mostrano la grafica precedente: i comandi sono gli stessi.</p>
+
+<h2 id="s2">2. Che cosa è cambiato</h2>
+<table>
+<thead><tr><th>Parte</th><th>Prima</th><th>Ora</th></tr></thead>
+<tbody>
+<tr><td>Testi dell'interfaccia</td><td>EB Garamond e IM Fell English</td><td>Inter, incluso nell'app e disponibile senza rete</td></tr>
+<tr><td>Versi di Dante</td><td>EB Garamond</td><td>EB Garamond: si riconoscono subito dal resto</td></tr>
+<tr><td>Dialoghi e chat</td><td>righe con un bordo colorato</td><td>fumetti con le iniziali dei personaggi</td></tr>
+<tr><td>Pagina di un canto</td><td>una colonna</td><td>versi in una scheda, con «Chi e che cosa si trova qui» a lato sul PC</td></tr>
+<tr><td>Barra delle tappe</td><td>scala da carta geografica</td><td>barra di avanzamento con un cursore</td></tr>
+<tr><td>Colori</td><td>carta e inchiostro</td><td>fondo chiaro, blu Tabler per i comandi, rosso, verde e blu per le tre cantiche</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Domande del ripasso</h2>
+<p>Sette domande non dicevano con precisione di quale luogo parlavano, per esempio «questa bolgia». Ora si capiscono da sole.</p>
+
+<h2 id="s4">4. Dove intervenire</h2>
+<p>Tutto lo stile è in <code>frontend/src/stile.css</code>. I colori delle cantiche sono in cima al file: <code>--rosso</code>, <code>--verde</code>, <code>--blu</code>.</p>
+
+<h2 id="s5">5. Provare e pubblicare</h2>
+<p>Chiudi l'app e riaprila dall'icona. La prima ricostruzione dura un po' di più, perché scarica un carattere nuovo. Sull'iPhone, se vedi ancora la grafica vecchia, premi Aggiorna quando compare l'avviso.</p>
+<span class="label">PowerShell</span>
+<pre><code><span class="f">cd</span> C:\dev\divina-commedia
+<span class="f">git</span> add -A
+<span class="f">git</span> status
+<span class="f">git</span> commit -m <span class="s">"Interfaccia in stile Tabler"</span>
+<span class="f">git</span> push</code></pre>
+
+</div>
+</body>
+</html>

@@ -58,7 +58,7 @@ function Scambio({ d, dove, nuovo, detta, ascolta, ferma, elimina }: { d: Dialog
       <ul className="dialogo" ref={lista}>
         {d.battute.map((b, k) => (
           <li key={k} className={`${b.voce.toLowerCase()}${k === detta ? ' detta' : ''}`}>
-            <strong>{b.voce}</strong><p>{b.testo}</p>
+            <span className="avatar avatar-sm" aria-hidden="true">{b.voce[0]}</span><strong>{b.voce}</strong><p>{b.testo}</p>
             {b.versi.map((p) => <Citazione key={`${p.cantica}${p.canto}-${p.da}`} p={p} dove={dove} />)}
           </li>
         ))}
@@ -146,8 +146,8 @@ export default function Conversazione({ dove, presenti, spunti: suggerisci, parl
     <>
       <form className="domanda" onSubmit={invia}>
         {presenti.length > 1 && <div className="chi" role="radiogroup" aria-label="Con chi parlare">
-          {presenti.map((p) => <label key={p}><input type="radio" name={`${id}c`} checked={con === p} onChange={() => setCon(p)} /><span>{p}</span></label>)}
-          <label><input type="radio" name={`${id}c`} checked={con === 'tema'} onChange={() => setCon('tema')} /><span>Falli discutere</span></label>
+          {presenti.map((p) => <span key={p}><input type="radio" className="btn-check" id={`${id}${p}`} name={`${id}c`} checked={con === p} onChange={() => setCon(p)} /><label className="btn" htmlFor={`${id}${p}`}>{p}</label></span>)}
+          <span><input type="radio" className="btn-check" id={`${id}tema`} name={`${id}c`} checked={con === 'tema'} onChange={() => setCon('tema')} /><label className="btn" htmlFor={`${id}tema`}>Falli discutere</label></span>
         </div>}
         <label className="form-label" htmlFor={`${id}t`}>{con === 'tema' ? 'Su quale tema?' : `La tua domanda a ${con}`}</label>
         <textarea id={`${id}t`} className="form-control" rows={3} maxLength={MAX} value={mic.parziale ? `${testo} ${mic.parziale}`.trim() : testo} readOnly={mic.attiva} required

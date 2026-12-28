@@ -64,4 +64,4 @@ cd backend && mvn test     # con Docker acceso, oppure DC_TEST_JDBC_URL verso un
 
 ## Fonti e licenza
 
-Testo del poema: edizione digitale del Project Gutenberg (copia di [asperti/Dante](https://github.com/asperti/Dante)), confrontata verso per verso con Wikisource (copia di [fabiovalse/Divina-Commedia-Visualization](https://github.com/fabiovalse/Divina-Commedia-Visualization)). Il poema è di pubblico dominio. Codice: MIT, vedi [LICENSE](LICENSE). Caratteri IM Fell English ed EB Garamond: SIL Open Font License.
+Testo del poema: edizione digitale del Project Gutenberg (copia di [asperti/Dante](https://github.com/asperti/Dante)), confrontata verso per verso con Wikisource (copia di [fabiovalse/Divina-Commedia-Visualization](https://github.com/fabiovalse/Divina-Commedia-Visualization)). Il poema è di pubblico dominio. Codice: MIT, vedi [LICENSE](LICENSE). Caratteri Inter ed EB Garamond: SIL Open Font License.

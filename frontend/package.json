@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@fontsource-variable/eb-garamond": "^6.0.1",
-    "@fontsource/im-fell-english": "^6.0.0",
+    "@fontsource-variable/inter": "^6.0.1",
     "@tabler/core": "^1.8.4",
     "@tabler/icons-react": "^3.59.0",
     "react": "^19.3.1",

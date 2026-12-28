@@ -1,7 +1,7 @@
 import '@tabler/core/dist/css/tabler.min.css'
 import '@fontsource-variable/eb-garamond/wght.css'
 import '@fontsource-variable/eb-garamond/wght-italic.css'
-import '@fontsource/im-fell-english/400.css'
+import '@fontsource-variable/inter/wght.css'
 import './stile.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

@@ -1,4 +1,4 @@
-import { IconX } from '@tabler/icons-react'
+import { IconChevronRight, IconX } from '@tabler/icons-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { STATICA } from '../api'
@@ -53,7 +53,7 @@ function Racconto({ t, nodo }: { t: Tappa; nodo?: string }) {
       {t.pena && <><h3>{t.cantica === 'inferno' ? 'La pena' : 'L’espiazione'}</h3><p>{t.pena}</p></>}
       {t.contrappasso && <><h3>Il contrappasso</h3><p>{t.contrappasso}</p></>}
       <h3>Chi si incontra</h3>
-      <dl className="personaggi">{t.personaggi.map((p) => <div key={p.nome}><dt>{p.nome}</dt><dd>{p.chi}</dd></div>)}</dl>
+      <dl className="personaggi">{t.personaggi.map((p) => <div key={p.nome}><span className="avatar avatar-sm" aria-hidden="true">{p.nome[0]}</span><dt>{p.nome}</dt><dd>{p.chi}</dd></div>)}</dl>
     </>
   )
 }
@@ -91,7 +91,7 @@ function Scena({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
     <>
       <p className="nota">Scena scritta per quest’app: non sono versi di Dante.{STATICA && ' La chat con i personaggi è solo nell’app sul computer.'}</p>
       <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(scena)} ferma={ferma} nome="Avvia la scena" />
-      <ul className="dialogo" ref={lista}>{scena.map((b, k) => <li key={k} className={`${b.voce.toLowerCase()}${k === qui ? ' detta' : ''}`}><strong>{b.voce}</strong><p>{b.testo}</p></li>)}</ul>
+      <ul className="dialogo" ref={lista}>{scena.map((b, k) => <li key={k} className={`${b.voce.toLowerCase()}${k === qui ? ' detta' : ''}`}><span className="avatar avatar-sm" aria-hidden="true">{b.voce[0]}</span><strong>{b.voce}</strong><p>{b.testo}</p></li>)}</ul>
     </>
   )
 }
@@ -117,8 +117,8 @@ export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: 
         {filo && <div className="filo"><span><strong>{filo.nome}</strong>, {n + 1} di {filo.nodi.length}</span><Link to={`/tappa/${t.id}`} aria-label={`Lascia il percorso ${filo.nome}`} title="Lascia il percorso"><IconX size={18} /></Link></div>}
         <h1>{t.titolo}</h1>
         <p>{t.luogo}. {nomeCantica(t.cantica)}, {canti.toLowerCase().replace(/[ivxl]+/g, (m, k: number) => (k > 4 ? m.toUpperCase() : m))}</p>
-        <div className="schede" role="tablist" aria-label="Contenuti della tappa">
-          {VISIBILI.map((s) => <button key={s} type="button" role="tab" id={`tab-${s}`} aria-selected={s === attiva} aria-controls="foglio" onClick={() => setScheda(s)}>{NOMI[s]}</button>)}
+        <div className="nav nav-tabs schede" role="tablist" aria-label="Contenuti della tappa">
+          {VISIBILI.map((s) => <button key={s} type="button" role="tab" className={`nav-link${s === attiva ? ' active' : ''}`} id={`tab-${s}`} aria-selected={s === attiva} aria-controls="foglio" onClick={() => setScheda(s)}>{NOMI[s]}</button>)}
         </div>
       </div>
       <div className="foglio" id="foglio" role="tabpanel" aria-labelledby={`tab-${attiva}`} tabIndex={0} ref={cima}>
@@ -127,8 +127,8 @@ export default function Pannello({ i, vai, parla, filo }: { i: number; vai: (i: 
         {attiva === 'chat' && <Conversazione key={t.id} dove={t.id} presenti={t.guida ? ['Dante', t.guida] : ['Dante']} spunti={(con) => spunti(t, con)} parla={parla} />}
         {attiva === 'versi' && <Brano key={t.id} t={t} />}
         {attiva === 'approfondisci' && <Approfondimento key={t.id} t={t} />}
-        {dopo !== null && <button type="button" className="avanti" onClick={() => vai(dopo)}>{filo ? 'Segui il filo' : 'Prosegui'}: {TAPPE[dopo].luogo}</button>}
-        {filo && dopo === null && <Link to="/studio" className="avanti">Il percorso finisce qui. Scegline un altro</Link>}
+        {dopo !== null && <button type="button" className="btn avanti" onClick={() => vai(dopo)}>{filo ? 'Segui il filo' : 'Prosegui'}: {TAPPE[dopo].luogo}<IconChevronRight size={18} /></button>}
+        {filo && dopo === null && <Link to="/studio" className="btn avanti">Il percorso finisce qui. Scegline un altro</Link>}
       </div>
     </div>
   )

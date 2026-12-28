@@ -13,7 +13,7 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | Percorso | tutte e tre le cantiche; guide Virgilio, Beatrice, san Bernardo | Pietro |
 | Dialoghi | tra i personaggi a ogni tappa (scritti), su un tema a scelta (generati), con chi legge, e con voce | Pietro |
 | Chat fuori dal PC | dal telefono via Tailscale, a PC acceso; il sito pubblico mostra solo testi già scritti | Pietro |
-| Aspetto | atlante antico: carta, inchiostro, tratteggio | Pietro |
+| Aspetto | mappa da atlante antico; interfaccia in stile Tabler, come best-philosophers (dal 28 dicembre 2026, prima era tutta da atlante) | Pietro |
 | Chiamate | 20 al giorno; Anthropic, poi OpenAI | Pietro |
 | Pubblicazione | GitHub Pages e PWA | Pietro |
 | Passaggio a OpenAI | automatico il 9 gennaio 2027, quando scade il credito Anthropic | proposta |
@@ -65,6 +65,7 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | F5 | prove finali e pubblicazione | il push è di Pietro | pubblicata e verificata il 28 dicembre 2026 |
 | F6 | revisione dei testi con le fonti, percorsi tematici, ripasso | Pietro la prova e pubblica | pubblicata il 28 dicembre 2026 |
 | F7 | ricerca per contesto, chat sui cento canti, link ai risultati | «Paolo» porta al canto V; la chat resta nelle 20 chiamate | scritta il 28 dicembre 2026, da provare |
+| F8 | interfaccia in stile Tabler | tutte le pagine leggibili su PC e iPhone | scritta il 28 dicembre 2026, da provare |
 
 ## Correzioni
 

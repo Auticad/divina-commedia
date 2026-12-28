@@ -29,8 +29,8 @@ export default function StatoPage() {
       {fuori && <Accesso fatto={carica} perche="Mappa e canti sono aperti. L’accesso serve per parlare con i personaggi e per vedere lo stato dell’app." />}
       {stato && !fuori && (
         <>
-          <dl className="stato">
-            <div><dt>Chiamate di oggi</dt><dd>{stato.chiamateOggi} su {stato.tettoGiorno}</dd></div>
+          <dl className="card stato">
+            <div><dt>Chiamate di oggi</dt><dd>{stato.chiamateOggi} su {stato.tettoGiorno}<div className="progress progress-sm" aria-hidden="true"><span className="progress-bar" style={{ width: `${Math.min(100, (100 * stato.chiamateOggi) / stato.tettoGiorno)}%` }} /></div></dd></div>
             <div><dt>Risponde oggi</dt><dd>{NOME[stato.fornitore]}, {stato.modello} {chiave(stato.chiavePresente)}</dd></div>
             <div><dt>Passaggio a OpenAI</dt><dd>dal {new Date(`${stato.passaggioOpenai}T12:00:00`).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}, automatico {chiave(stato.chiaveOpenai)}</dd></div>
             <div><dt>Database</dt><dd>PostgreSQL {stato.postgres.split(' ')[0]}, pgvector {stato.pgvector}</dd></div>

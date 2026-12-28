@@ -12,7 +12,7 @@ export default function Accesso({ fatto, perche }: { fatto: () => void; perche: 
     try { await accedi(utente.trim(), password); fatto() } catch (x) { setErrore((x as Error).message) } finally { setAttesa(false) }
   }
   return (
-    <form className="accesso" onSubmit={invia}>
+    <form className="card card-body accesso" onSubmit={invia}>
       <p>{perche}</p>
       {errore && <p className="alert alert-danger" role="alert">{errore}</p>}
       <label className="form-label" htmlFor="utente">Utente</label>

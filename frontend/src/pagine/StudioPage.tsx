@@ -28,17 +28,17 @@ export default function StudioPage() {
       <h1>Studio</h1>
       <h2>Percorsi</h2>
       <p>Un tema seguito da una tappa all’altra. Sulla mappa restano i nomi delle sole tappe che contano, e le frecce passano da una all’altra.</p>
-      <ul className="percorsi">{PERCORSI.map((p) => <Voce key={p.id} p={p} />)}</ul>
+      <ul className="card percorsi">{PERCORSI.map((p) => <Voce key={p.id} p={p} />)}</ul>
       <h2>Ripasso</h2>
       <p>Dieci domande per volta: sul racconto, sui versi da riconoscere, sulle pene. Gli errori tornano nei ripassi successivi.</p>
-      <ul className="ripassi">
+      <ul className="card ripassi">
         {righe.map((r) => {
           const c = conto(r.id, esiti)
           return (
             <li key={r.id} className={r.id}>
               <strong>{r.nome}</strong>
               <div className="barra">
-                <div className="misura" aria-hidden="true"><span style={{ width: `${(100 * c.sapute) / c.totale}%` }} /></div>
+                <div className="progress misura" aria-hidden="true"><span className="progress-bar" style={{ width: `${(100 * c.sapute) / c.totale}%` }} /></div>
                 <span className="nota">{c.sapute} sapute su {c.totale}{c.darivedere ? `, ${c.darivedere} da rivedere` : ''}</span>
               </div>
               <Link className="btn" to={`/ripasso/${r.id}`} aria-label={`Comincia il ripasso: ${r.nome}`}>Comincia</Link>

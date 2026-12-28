@@ -22,7 +22,7 @@ export default function Aggiorna() {
   }, [])
   if (!nuova) return null
   return (
-    <div className="avviso" role="status">
+    <div className="alert alert-info avviso" role="status">
       <span>È disponibile una versione aggiornata.</span>
       <button type="button" className="btn btn-sm btn-primary" onClick={() => {
         navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload(), { once: true })

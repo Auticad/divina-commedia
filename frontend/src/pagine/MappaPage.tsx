@@ -26,7 +26,7 @@ function Apertura({ vai }: { vai: (i: number) => void }) {
         <p>Preferisci seguire un tema, come l’amore o l’esilio, o metterti alla prova? Vai allo <Link to="/studio">Studio</Link>.</p>
         <h3>Oppure comincia da</h3>
         <ul className="cantiche">
-          {CANTICHE.map((c) => <li key={c.id}><Link to={`/tappa/${TAPPE.find((t) => t.cantica === c.id)!.id}`}>{c.nome}</Link></li>)}
+          {CANTICHE.map((c) => <li key={c.id} className={c.id}><Link className="btn" to={`/tappa/${TAPPE.find((t) => t.cantica === c.id)!.id}`}>{c.nome}</Link></li>)}
         </ul>
         <p className="nota">La mappa è uno schema: le proporzioni sono scelte per la lettura. Trascina per spostarti, usa la rotella o due dita per avvicinarti. Con il tasto destro, o con il pulsante a destra, la ruoti.</p>
       </div>
@@ -123,7 +123,7 @@ export default function MappaPage() {
     <main className="mappa">
       <div className="tavola">
         {guasto ? <p className="attesa">Questo browser non riesce a disegnare la mappa in 3D. Il viaggio si può seguire lo stesso con i testi qui accanto e l’elenco delle tappe.</p> : <div className="casa" ref={casa} />}
-        {i !== null && !guasto && <Link to="/" className="insieme" aria-label="Veduta d’insieme"><IconZoomOut size={20} /> <span>Veduta d’insieme</span></Link>}
+        {i !== null && !guasto && <Link to="/" className="btn insieme" aria-label="Veduta d’insieme"><IconZoomOut size={20} /> <span>Veduta d’insieme</span></Link>}
         {!guasto && (
           <div className="strumenti" role="group" aria-label="Strumenti della mappa">
             <button type="button" className="tasto" aria-label="Avvicina" title="Avvicina" onClick={() => scena.current?.ingrandisci(1.6)}><IconPlus size={20} /></button>

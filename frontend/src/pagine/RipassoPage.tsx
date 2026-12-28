@@ -1,3 +1,4 @@
+import { IconArrowLeft } from '@tabler/icons-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import Versi from '../componenti/Versi'
@@ -57,7 +58,7 @@ function Sessione({ quale }: { quale: Quale }) {
   return (
     <>
       <p className="avanzamento"><span>{nome}</span><span>Domanda {n + 1} di {domande.length}</span></p>
-      <div className="misura" aria-hidden="true"><span style={{ width: `${(100 * n) / domande.length}%` }} /></div>
+      <div className="progress misura" aria-hidden="true"><span className="progress-bar" style={{ width: `${(100 * n) / domande.length}%` }} /></div>
       <h1 className="quesito" ref={titolo} tabIndex={-1}>{q.tipo === 'p' ? 'Dove si sconta questa pena?' : q.testo}</h1>
       {q.tipo === 'p' && <p className="quesito">{q.testo}</p>}
       {q.tipo === 'v' && <div className="quesito"><Indizio t={q.tappa} /></div>}
@@ -85,8 +86,8 @@ export default function RipassoPage() {
   if (!valido) return <Navigate to="/studio" replace />
   return (
     <main className={`pagina testo ${quale}`}>
-      <p><Link to="/studio">Studio</Link></p>
-      <Sessione key={quale} quale={quale as Quale} />
+      <Link to="/studio" className="btn btn-ghost-secondary btn-sm indietro"><IconArrowLeft size={16} />Studio</Link>
+      <div className="card card-body"><Sessione key={quale} quale={quale as Quale} /></div>
     </main>
   )
 }

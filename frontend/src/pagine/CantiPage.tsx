@@ -1,3 +1,4 @@
+import { IconMessage, IconSearch } from '@tabler/icons-react'
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { STATICA } from '../api'
@@ -52,14 +53,14 @@ export default function CantiPage() {
     <main className={`pagina${chat ? ' testo' : ''}`}>
       <h1>I cento canti</h1>
       {!STATICA && (
-        <div className="bivio">
-          <button type="button" aria-pressed={!chat} onClick={() => modo(false)}>Cerca</button>
-          <button type="button" aria-pressed={chat} onClick={() => modo(true)}>Chat</button>
+        <div className="nav nav-segmented bivio" role="group" aria-label="Cerca o chat">
+          <button type="button" className={`nav-link${chat ? '' : ' active'}`} aria-pressed={!chat} onClick={() => modo(false)}><IconSearch size={18} />Cerca</button>
+          <button type="button" className={`nav-link${chat ? ' active' : ''}`} aria-pressed={chat} onClick={() => modo(true)}><IconMessage size={18} />Chat</button>
         </div>
       )}
       {chat ? (
         <>
-          <p>Risponde Dante, a viaggio finito: conosce tutti i cento canti. Vale lo stesso limite giornaliero della chat nelle tappe.</p>
+          <p className="nota">Risponde Dante, a viaggio finito: conosce tutti i cento canti. Vale lo stesso limite giornaliero della chat nelle tappe.</p>
           <Conversazione key={state?.testo ?? ''} dove="canti" presenti={['Dante']} spunti={() => SPUNTI} inizio={state?.testo} />
         </>
       ) : (
@@ -72,7 +73,7 @@ export default function CantiPage() {
           {q.trim().length >= 3 ? (
             <>
               <div className="azioni">
-                {!STATICA && <button type="button" className="btn" onClick={() => modo(true, q.trim().slice(0, 500))}>Chiedi a Dante: {q.trim().length > 40 ? `${q.trim().slice(0, 40)}…` : q.trim()}</button>}
+                {!STATICA && <button type="button" className="btn btn-primary" onClick={() => modo(true, q.trim().slice(0, 500))}>Chiedi a Dante: {q.trim().length > 40 ? `${q.trim().slice(0, 40)}…` : q.trim()}</button>}
                 {!vuoto && <CopiaLink via={`/canti?q=${encodeURIComponent(q.trim())}`} nome="questa ricerca" scritta="Copia il link alla ricerca" />}
               </div>
               <div aria-live="polite">
@@ -82,14 +83,14 @@ export default function CantiPage() {
                 {mostra.length > 0 && (
                   <section>
                     <h2>Persone, luoghi e temi</h2>
-                    <ul className="voci">{mostra.map((v) => <VoceTrovata key={`${v.cantica}${v.canto}${v.nome}`} v={v} primo={primo(v)} />)}</ul>
+                    <ul className="card voci">{mostra.map((v) => <VoceTrovata key={`${v.cantica}${v.canto}${v.nome}`} v={v} primo={primo(v)} />)}</ul>
                     {senso.voci.length > mostra.length && <button type="button" className="btn" onClick={() => setTutte(true)}>Mostra gli altri {senso.voci.length - mostra.length}</button>}
                   </section>
                 )}
                 {senso.canti.length > 0 && (
                   <section>
                     <h2>Canti che ne parlano</h2>
-                    <ul className="trovati">
+                    <ul className="card trovati argomenti">
                       {senso.canti.map((k) => <li key={`${k.cantica}${k.canto}`}><Link to={`/canti/${k.cantica}/${k.canto}`}><span>{k.argomento}</span><small>{nomeCantica(k.cantica)} {romano(k.canto)}</small></Link></li>)}
                     </ul>
                   </section>
@@ -98,7 +99,7 @@ export default function CantiPage() {
                   <section>
                     <h2>Versi con queste parole</h2>
                     <p>{esito.totale === 1 ? 'Un verso.' : `${esito.totale} versi${esito.totale > esito.trovati.length ? `, i primi ${esito.trovati.length} qui sotto` : ''}.`}</p>
-                    <ul className="trovati">
+                    <ul className="card trovati">
                       {esito.trovati.map((t) => (
                         <li key={`${t.cantica}${t.canto}-${t.verso}`}><Link to={`/canti/${t.cantica}/${t.canto}?v=${t.verso}-${t.verso}`}><span>{t.testo}</span><small>{nomeCantica(t.cantica)} {romano(t.canto)}, {t.verso}</small></Link></li>
                       ))}
@@ -111,7 +112,7 @@ export default function CantiPage() {
           ) : CANTICHE.map((c) => (
             <section key={c.id} className={`cantica ${c.id}`}>
               <h2>{c.nome}</h2>
-              <ol className="canti">
+              <ol className="card canti">
                 {Array.from({ length: c.canti }, (_, k) => (
                   <li key={k}><Link to={`/canti/${c.id}/${k + 1}`}><strong>{romano(k + 1)}</strong><span>{testi?.find(([x]) => x === c.id)?.[1][k][0]}</span></Link></li>
                 ))}
