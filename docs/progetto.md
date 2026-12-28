@@ -51,12 +51,12 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 
 | Fase | Contenuto | Si chiude quando | Stato |
 |---|---|---|---|
-| F0 | struttura, testo dei canti, database, accesso, avvio, PWA, Pages | l'app parte sul PC | avviata sul PC; Pages da pubblicare |
+| F0 | struttura, testo dei canti, database, accesso, avvio, PWA, Pages | l'app parte sul PC | chiusa il 28 dicembre 2026 |
 | F1 | spaccato 3D, 60 tappe, canti e ricerca | il formato è approvato | approvata il 28 dicembre 2026 |
-| F2 | dialoghi scritti per tutte le tappe, lettura ad alta voce | ogni tappa ha la sua scena | approvata il 28 dicembre 2026, voce da riascoltare |
-| F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | scritta e provata con un fornitore finto; da provare con la chiave vera |
-| F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | pronta, da provare sull'iPhone |
-| F5 | prove finali e pubblicazione | il push è di Pietro | prove fatte; mancano push e verifica di Pages |
+| F2 | dialoghi scritti per tutte le tappe, lettura ad alta voce | ogni tappa ha la sua scena | approvata il 28 dicembre 2026, voce compresa |
+| F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | provata da Pietro il 28 dicembre 2026 |
+| F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | provata da Pietro sull'iPhone il 28 dicembre 2026 |
+| F5 | prove finali e pubblicazione | il push è di Pietro | pubblicata e verificata il 28 dicembre 2026 |
 
 ## Correzioni
 
