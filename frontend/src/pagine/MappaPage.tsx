@@ -93,7 +93,7 @@ export default function MappaPage() {
 
   useEffect(() => {
     const tasto = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLElement && e.target.closest('input, dialog, [role=tablist]')) return
+      if (e.target instanceof HTMLElement && e.target.closest('input, textarea, select, dialog, [role=tablist]')) return
       if (e.key === 'ArrowRight') vai(i === null ? 0 : i + 1)
       if (e.key === 'ArrowLeft' && i) vai(i - 1)
     }

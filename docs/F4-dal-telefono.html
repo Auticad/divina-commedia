@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F4: dal telefono, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F4: dal telefono</h1>
+<p class="subtitle">La stessa app sul tuo iPhone, domande comprese, con Tailscale.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> L'app resta sul PC e l'iPhone la apre da un indirizzo https visibile solo ai tuoi dispositivi. Hai già Tailscale per il Motore V8: qui basta un doppio clic. Le due app convivono, perché usano porte diverse. A differenza del Motore V8, per le domande il PC deve restare acceso con l'app aperta.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Sul PC</a></li>
+<li><a href="#s2">Sull'iPhone</a></li>
+<li><a href="#s3">Voce e dettatura</a></li>
+<li><a href="#s4">Se vuoi tenerla sempre pronta</a></li>
+<li><a href="#s5">Se qualcosa non va</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Sul PC</h2>
+<ol>
+<li>Avvia Divina Commedia e lasciala aperta.</li>
+<li>Doppio clic su <code>Divina-Commedia-iPhone.bat</code>.</li>
+<li>Leggi l'indirizzo che finisce con <code>.ts.net:8443</code>.</li>
+</ol>
+<span class="label">Che cosa esegue</span>
+<pre><code><span class="f">tailscale</span> serve --bg --https=<span class="n">8443</span> <span class="n">8100</span></code></pre>
+<p>Se la porta 8443 è già occupata da un'altra app, il file si ferma senza cambiare nulla.</p>
+
+<h2 id="s2">2. Sull'iPhone</h2>
+<ol>
+<li>Controlla che Tailscale sia attivo.</li>
+<li>Apri in Safari l'indirizzo completo, con <code>:8443</code> alla fine.</li>
+<li>Tocca Condividi, poi Aggiungi alla schermata Home.</li>
+<li>Apri una tappa, Dialogo, Parla con loro, e accedi una volta con la password del PC.</li>
+</ol><table>
+<thead><tr><th>Con il PC</th><th>Mappa, scene e canti</th><th>Domande ai personaggi</th></tr></thead>
+<tbody>
+<tr><td>acceso, app aperta</td><td>sì</td><td>sì</td></tr>
+<tr><td>spento, o app chiusa</td><td>sì, dopo la prima apertura completa</td><td>no: la pagina lo dice</td></tr>
+</tbody>
+</table>
+
+<h2 id="s3">3. Voce e dettatura</h2>
+<p>Elsa online è di Edge e sull'iPhone non c'è. L'app sceglie la migliore voce italiana che Safari mette a disposizione e lascia per ultime quelle sintetiche. Dal pulsante accanto ad Ascolta puoi provarne un'altra.</p>
+<p>Se il pulsante Detta non compare o non risponde, usa il microfono della tastiera.</p>
+
+<h2 id="s4">4. Se vuoi tenerla sempre pronta</h2>
+<p>L'icona sul Desktop spegne i contenitori quando chiudi la finestra. Per usare il telefono senza finestra aperta sul PC avvia l'app da <code>Divina-Commedia.bat</code>: resta attiva finché non la fermi con <code>docker compose stop</code>. Il PC non deve andare in sospensione.</p>
+
+<h2 id="s5">5. Se qualcosa non va</h2>
+<table>
+<thead><tr><th>Sintomo</th><th>Rimedio</th></tr></thead>
+<tbody>
+<tr><td>La pagina non si apre</td><td>Tailscale attivo su entrambi, indirizzo con <code>:8443</code></td></tr>
+<tr><td>Errore 502</td><td>l'app sul PC è chiusa: avviala</td></tr>
+<tr><td>Comando rifiutato</td><td>apri il Prompt dei comandi come amministratore e rilancia il file da lì</td></tr>
+<tr><td>Togliere l'accesso</td><td><code>tailscale serve --https=8443 off</code></td></tr>
+</tbody>
+</table>
+<div class="warn"><strong>Non usare il comando funnel.</strong> Pubblicherebbe l'app su internet, con la tua chiave dietro una sola password.</div>
+<p>Fonte: <a href="https://tailscale.com/kb/1242/tailscale-serve">documentazione di Tailscale Serve</a>. La procedura non è stata provata sul tuo PC.</p>
+
+</div>
+</body>
+</html>

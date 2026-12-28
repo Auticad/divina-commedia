@@ -13,7 +13,7 @@ import org.junit.jupiter.api.Test;
 class FornitoriTest {
 
     private static Fornitori il(String istante, String provider) {
-        var ai = new AppProperties.Ai(provider, LocalDate.of(2027, 1, 8), "a", "", "modello-a", "modello-o");
+        var ai = new AppProperties.Ai(provider, LocalDate.of(2027, 1, 8), "a", "", "modello-a", "modello-o", "http://a", "http://o", "", "");
         var t = ZonedDateTime.parse(istante + "[Europe/Rome]");
         return new Fornitori(new AppProperties(ai, new AppProperties.Limits(20), new AppProperties.Bootstrap("admin", "x"),
                 new AppProperties.Security(5, 10)), Clock.fixed(t.toInstant(), DivinaCommediaApplication.ROMA));

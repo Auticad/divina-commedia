@@ -1,23 +1,42 @@
 import { describe, expect, it } from 'vitest'
-import { assegnaVoci, frasi } from './voce'
+import { assegnaVoci, frasi, RITMI, versiDaDire, vociItaliane } from './voce'
 
 const v = (name: string, lang = 'it-IT') => ({ name, lang })
+const EDGE = [v('Microsoft Cosimo - Italian (Italy)'), v('Microsoft Elsa - Italian (Italy)'), v('Microsoft Diego Online (Natural) - Italian (Italy)'),
+  v('Microsoft Isabella Online (Natural) - Italian (Italy)'), v('Microsoft Elsa Online (Natural) - Italian (Italy)'), v('Microsoft Aria Online (Natural) - English (United States)', 'en-US')]
+const una = { nome: '', distinte: false }, tante = { nome: '', distinte: true }
 
-describe('le voci', () => {
-  it('senza voci italiane non ne usa una straniera', () => expect(assegnaVoci([v('Samantha', 'en-US'), v('Itzel', 'es-MX')])).toBeNull())
-  it('Edge: uomini e donne distinti, prima le voci naturali', () => {
-    const a = assegnaVoci([v('Microsoft Elsa - Italian (Italy)'), v('Microsoft Cosimo - Italian (Italy)'), v('Microsoft Diego Online (Natural) - Italian (Italy)'), v('Microsoft Isabella Online (Natural) - Italian (Italy)')])!
-    expect(a.Dante.voce.name).toMatch(/Diego/)
-    expect(a.Virgilio.voce.name).toMatch(/Cosimo/)
-    expect(a.Beatrice.voce.name).toMatch(/Isabella/)
+describe('la scelta della voce', () => {
+  it('senza voci italiane non ne usa una straniera', () => expect(assegnaVoci([v('Samantha', 'en-US'), v('Itzel', 'es-MX')], una)).toBeNull())
+  it('in Edge legge tutto Elsa online, non la Elsa del sistema', () => {
+    expect(new Set(Object.values(assegnaVoci(EDGE, una)!).map((x) => x.name))).toEqual(new Set(['Microsoft Elsa Online (Natural) - Italian (Italy)']))
   })
-  it('iPhone con una sola voce: stessa voce, toni diversi per tutti', () => {
-    const a = assegnaVoci([v('Alice')])!
-    expect(new Set([a.Dante, a.Virgilio, a.Bernardo, a.Beatrice].map((x) => x.tono)).size).toBe(4)
-    for (const x of Object.values(a)) { expect(x.tono).toBeGreaterThanOrEqual(0.4); expect(x.tono).toBeLessThanOrEqual(1.5) }
+  it('rispetta la voce scelta e, se manca, torna alla migliore', () => {
+    expect(assegnaVoci(EDGE, { nome: EDGE[3].name, distinte: false })!.Dante.name).toMatch(/Isabella/)
+    expect(assegnaVoci(EDGE, { nome: 'Sparita', distinte: false })!.Dante.name).toMatch(/Elsa Online/)
   })
-  it('divide in frasi e toglie le virgolette', () => {
-    expect(frasi('Lo so. E tu? «Galeotto fu ’l libro»… sì')).toEqual(['Lo so.', 'E tu?', 'Galeotto fu ’l libro… sì'])
-    expect(frasi('Nel mezzo del cammin')).toEqual(['Nel mezzo del cammin'])
+  it('voci distinte: solo tra quelle naturali', () => {
+    const a = assegnaVoci(EDGE, tante)!
+    expect(a.Dante.name).toMatch(/Diego Online/)
+    expect(a.Beatrice.name).toMatch(/Elsa Online/)
+    expect(a.Virgilio.name).toMatch(/Isabella Online/)
+  })
+  it('su iPhone lascia per ultime le voci sintetiche', () => {
+    expect(vociItaliane([v('Eddy (Italiano (Italia))'), v('Grandpa (Italiano (Italia))'), v('Alice'), v('Federica (migliorata)')]).map((x) => x.name.split(' ')[0])).toEqual(['Federica', 'Alice', 'Eddy', 'Grandpa'])
+  })
+})
+
+describe('il ritmo', () => {
+  it('i versi vanno più piano delle battute, le battute della prosa', () => {
+    for (const r of [RITMI.lento, RITMI.calmo]) { expect(r.versi).toBeLessThan(r.battuta); expect(r.battuta).toBeLessThan(r.prosa); expect(r.prosa).toBeLessThan(1) }
+  })
+  it('un respiro alla fine del verso, solo dove manca la punteggiatura', () => {
+    expect(versiDaDire(['Nel mezzo del cammin di nostra vita', 'mi ritrovai per una selva oscura,', 'ché la diritta via era smarrita.']))
+      .toBe('Nel mezzo del cammin di nostra vita, mi ritrovai per una selva oscura, ché la diritta via era smarrita.')
+  })
+  it('unisce le frasi brevi e toglie le virgolette', () => {
+    expect(frasi('Lo so. E tu? «Galeotto fu ’l libro»… sì')).toEqual(['Lo so. E tu? Galeotto fu ’l libro… sì'])
+    expect(frasi(`${'a'.repeat(120)}. ${'b'.repeat(90)}.`)).toHaveLength(2)
+    expect(frasi('')).toEqual([])
   })
 })

@@ -21,6 +21,16 @@ export async function prendi<T>(via: string): Promise<T> {
   return (await r.json()) as T
 }
 
+export async function scrivi<T>(metodo: 'POST' | 'DELETE', via: string, corpo?: unknown): Promise<T> {
+  const r = await fetch(`./api/${via}`, {
+    method: metodo, credentials: 'same-origin',
+    headers: { 'X-XSRF-TOKEN': xsrf(), ...(corpo === undefined ? {} : { 'Content-Type': 'application/json' }) },
+    body: corpo === undefined ? undefined : JSON.stringify(corpo),
+  })
+  if (!r.ok) throw await errore(r)
+  return (r.status === 204 ? undefined : await r.json()) as T
+}
+
 export async function accedi(username: string, password: string): Promise<void> {
   // la prima lettura fa emettere al server il cookie XSRF-TOKEN, necessario per scrivere
   await fetch('./api/auth/me', { credentials: 'same-origin' }).catch(() => undefined)

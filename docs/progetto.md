@@ -19,6 +19,11 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | Passaggio a OpenAI | automatico il 9 gennaio 2027, quando scade il credito Anthropic | proposta |
 | Conteggio | si contano le chiamate vere; uno scambio intero tra i personaggi ne usa una | proposta |
 | Accesso | mappa e canti aperti; password solo per stato e chat | proposta |
+| Voce | Elsa online, la stessa dei corsi Udemy; ritmo lento, più lento per i versi | Pietro |
+| Una chiamata per domanda | controllo di tema, risposta e riferimenti insieme; nessun nuovo tentativo automatico | proposta |
+| Ricerca | per parole, non per significato: gli embedding costerebbero una seconda chiamata a domanda | proposta |
+| Accesso ricordato | 30 giorni, perché i contenitori si fermano quando chiudi la finestra | proposta |
+| Telefono | Tailscale sulla porta 8443, accanto al Motore V8 che usa la 443 | proposta |
 | Tappe | 60: 30 Inferno, 17 Purgatorio, 13 Paradiso | proposta |
 
 ## Regole
@@ -29,6 +34,9 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 4. **Mappa.** Uno schema, non una scala reale. Il percorso infernale gira sempre a sinistra senza chiudere il cerchio (Inf. XIV, 124-127) e al centro della Terra la carta si capovolge (Inf. XXXIV, 76-111).
 5. **Chiavi.** Solo nel backend. Mai nel sito pubblico, mai nei log.
 
+6. **Versi nelle risposte.** Il modello non scrive versi: indica il riferimento, e l'app mostra il testo del poema. Un riferimento a versi che non gli sono stati dati viene scartato; una citazione tra virgolette basse che non esiste nel poema perde le virgolette basse.
+7. **Limiti della chat.** Dante, la Commedia e ciò che serve a capirla. Se chi scrive lascia capire di essere in pericolo, il personaggio esce dal ruolo e l'app indica il 112 e Telefono Amico.
+
 ## Strade valutate
 
 - **Un solo frontend per le due versioni (scelta).** La versione pubblica è la stessa app senza server. Niente doppioni.
@@ -36,17 +44,22 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 - **Contenuti nel database.** Scartata: il sito pubblico non ha un database, e i testi andrebbero esportati ogni volta.
 - **Modelli 3D pronti.** Scartata: pesano, hanno licenze da verificare e stonano con lo stile da incisione. Qui la geometria è calcolata.
 
+- **Spring AI per la chat.** Annunciato all'inizio, poi scartato: può ritentare da solo una chiamata, e il tetto deve contare quelle vere. Al suo posto un client HTTP di circa 150 righe, come in meccanica-quantistica.
+- **pgvector.** Installato ma non usato dalla chat. Resta pronto se la ricerca per parole si rivelasse insufficiente.
+
 ## Fasi
 
 | Fase | Contenuto | Si chiude quando | Stato |
 |---|---|---|---|
 | F0 | struttura, testo dei canti, database, accesso, avvio, PWA, Pages | l'app parte sul PC | avviata sul PC; Pages da pubblicare |
 | F1 | spaccato 3D, 60 tappe, canti e ricerca | il formato è approvato | approvata il 28 dicembre 2026 |
-| F2 | dialoghi scritti per tutte le tappe, lettura ad alta voce | ogni tappa ha la sua scena | scritta, da ascoltare sul PC |
-| F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | |
-| F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | |
-| F5 | prove finali e pubblicazione | il push è di Pietro | |
+| F2 | dialoghi scritti per tutte le tappe, lettura ad alta voce | ogni tappa ha la sua scena | approvata il 28 dicembre 2026, voce da riascoltare |
+| F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | scritta e provata con un fornitore finto; da provare con la chiave vera |
+| F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | pronta, da provare sull'iPhone |
+| F5 | prove finali e pubblicazione | il push è di Pietro | prove fatte; mancano push e verifica di Pages |
 
 ## Correzioni
 
 - 28 dicembre 2026: ingrandendo la mappa si poteva solo ruotare. Ora il trascinamento sposta, lo zoom va verso il puntatore e ogni tappa resta cliccabile, con il nome o con un punto.
+- 28 dicembre 2026: la voce era metallica e veloce. L'app leggeva con la prima voce disponibile, quella del sistema, e ne alterava il tono. Ora aspetta le voci online, usa Elsa senza alterarla e rallenta: 0,78 per i versi, 0,87 per i dialoghi, 0,92 per la prosa.
+- 28 dicembre 2026: con il cursore in una casella di testo le frecce cambiavano tappa.

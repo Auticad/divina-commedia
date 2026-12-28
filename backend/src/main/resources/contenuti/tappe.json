@@ -1,0 +1,3355 @@
+[
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "selva",
+  "luogo": "Selva oscura",
+  "titolo": "Lo smarrimento",
+  "canti": [
+   1,
+   2
+  ],
+  "brano": {
+   "canto": 1,
+   "da": 1,
+   "a": 12
+  },
+  "parafrasi": "A metà del cammino della vita umana mi ritrovai in un bosco buio, perché avevo perso la strada giusta. È difficile dire com’era quel bosco selvaggio, intricato e ostile: solo a pensarci torna la paura. È amaro quasi quanto la morte; ma per parlare del bene che vi trovai, racconterò anche le altre cose che vidi. Non so ridire bene come vi entrai, tanto ero assonnato quando lasciai la via vera.",
+  "essenziale": "Dante ha trentacinque anni e si è perso. Prova a salire un colle illuminato dal sole, ma tre belve lo respingono: una lonza, un leone e una lupa. Quando sta per cedere appare Virgilio, che gli propone un’altra strada, molto più lunga: attraversare l’aldilà.",
+  "approfondimento": "Il viaggio si colloca nella primavera del 1300, anno del primo giubileo. La selva è insieme un luogo e una condizione: il peccato, ma anche il disordine politico del tempo. Le tre belve sono lette di solito come lussuria, superbia e avarizia, benché l’identificazione sia discussa. Nel canto II Dante esita: «Io non Enëa, io non Paulo sono». Virgilio lo convince spiegando che tre donne si sono mosse per lui: Maria, Lucia e Beatrice.",
+  "personaggi": [
+   {
+    "nome": "Dante",
+    "chi": "autore e protagonista: il personaggio che si smarrisce non sa ancora ciò che sa il poeta che racconta"
+   },
+   {
+    "nome": "Virgilio",
+    "chi": "poeta latino dell’Eneide, nato presso Mantova; nel poema rappresenta la ragione umana"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ti ho letto per anni, e ora che ti ho davanti non so dirti altro che questo: ho paura."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Di quale delle tre bestie?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Della lupa. Le altre due mi hanno fermato, lei mi ha fatto tornare indietro."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Allora non insistere sul colle. Chi ha fretta di salire finisce di nuovo nel bosco. La strada che ti propongo prima scende."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E perché proprio io? Non ho fondato città, non ho convertito popoli."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non lo chiedere a me. Qualcuno, molto più in alto, ha pianto per te. Io sono solo venuto a prenderti."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "porta",
+  "luogo": "Porta dell’Inferno",
+  "titolo": "Le parole sulla porta",
+  "canti": [
+   3
+  ],
+  "brano": {
+   "canto": 3,
+   "da": 1,
+   "a": 9
+  },
+  "parafrasi": "Attraverso me si entra nella città del dolore, nel dolore eterno, tra la gente perduta. Fu la giustizia a muovere il mio creatore: mi fecero la potenza divina, la somma sapienza e il primo amore. Prima di me non furono create se non cose eterne, e io duro in eterno. Lasciate ogni speranza, voi che entrate.",
+  "essenziale": "La porta parla in prima persona. Subito dopo, nell’antinferno, corrono gli ignavi: chi non ha mai scelto né il bene né il male. Né il cielo né l’inferno li vogliono, e Virgilio consiglia di guardare e passare oltre.",
+  "approfondimento": "L’iscrizione dichiara che anche l’inferno è opera della Trinità: potestate, sapienza e amore indicano Padre, Figlio e Spirito Santo. È una delle idee più dure del poema, perché lega la pena eterna all’amore. Con gli ignavi stanno gli angeli rimasti neutrali, che «non furon ribelli / né fur fedeli a Dio, ma per sé fuoro». Tra loro c’è chi fece il gran rifiuto, identificato dai più con Celestino V, ma Dante non fa il nome.",
+  "pena": "Corrono nudi dietro un’insegna senza simbolo, punti da mosconi e vespe.",
+  "contrappasso": "In vita non hanno seguito alcuna bandiera: ora ne inseguono una qualunque, senza fermarsi mai.",
+  "personaggi": [
+   {
+    "nome": "Gli ignavi",
+    "chi": "coloro che «visser sanza ’nfamia e sanza lodo»"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "L’ultima riga l’ho capita. È quella che non vorrei aver letto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È scritta per chi resta. Tu passi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E quelli che corrono dietro a quella bandiera, che cosa hanno fatto?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Niente. È precisamente questo che hanno fatto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ne riconosco uno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non dirmi il nome. Nessuno qui lo pronuncia, ed è la sola cosa che gli dispiacerebbe davvero."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "acheronte",
+  "luogo": "Acheronte",
+  "titolo": "Caronte, il traghettatore",
+  "canti": [
+   3
+  ],
+  "brano": {
+   "canto": 3,
+   "da": 82,
+   "a": 99
+  },
+  "parafrasi": "Verso di noi viene in barca un vecchio dai capelli bianchi, gridando: “Guai a voi, anime malvagie! Non sperate di vedere il cielo: vi porto all’altra riva, nelle tenebre eterne, nel fuoco e nel gelo. E tu che sei vivo, allontanati dai morti”. Vedendo che non mi muovo, dice che per me ci sarà un’altra via e una barca più leggera. Virgilio lo zittisce: “Così si vuole là dove si può tutto ciò che si vuole; non chiedere altro”. E Caronte tace.",
+  "essenziale": "L’Acheronte è il primo fiume infernale. Caronte carica le anime e percuote col remo chi indugia, ma rifiuta Dante, che è vivo. La terra trema, un lampo rosso lo stordisce: si risveglierà già sull’altra sponda.",
+  "approfondimento": "Caronte viene dal sesto libro dell’Eneide, ma Dante ne fa un demonio, con gli occhi cerchiati di fuoco. La barca più leggera di cui parla è quella dell’angelo che porta le anime al Purgatorio: una profezia di salvezza, nascosta in un rifiuto. La formula «vuolsi così colà dove si puote / ciò che si vuole» tornerà identica davanti a Minosse: è il lasciapassare del viaggio.",
+  "personaggi": [
+   {
+    "nome": "Caronte",
+    "chi": "nocchiero dell’Ade nella mitologia greca e latina"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi ha detto di andarmene. In un certo senso è il primo consiglio sensato che ricevo oggi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ti ha detto di prendere un’altra barca, più leggera. Ascolta bene chi ti insulta: a volte ti sta dando una buona notizia."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Guarda come si affollano sulla riva. Sembra che vogliano salire."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo vogliono. Qui la paura si è girata su sé stessa ed è diventata desiderio."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Trema la terra."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Dammi la mano. Dall’altra parte ti sveglierai senza sapere come ci sei arrivato."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "limbo",
+  "luogo": "Limbo",
+  "titolo": "Chi non ebbe la fede",
+  "canti": [
+   4
+  ],
+  "brano": {
+   "canto": 4,
+   "da": 31,
+   "a": 42
+  },
+  "parafrasi": "Il maestro mi dice: “Non chiedi chi sono questi spiriti? Prima di andare oltre sappi che non peccarono; ma i loro meriti non bastano, perché non ebbero il battesimo, porta della fede in cui credi. Se vissero prima di Cristo, non adorarono Dio nel modo dovuto: e io sono uno di loro. Per questa mancanza, non per altra colpa, siamo perduti, e la nostra sola pena è vivere nel desiderio senza speranza”.",
+  "essenziale": "È il primo cerchio e la casa di Virgilio. Qui stanno i bambini non battezzati e i grandi non cristiani. In un castello luminoso, cinto da sette mura, Dante incontra i poeti antichi e i filosofi.",
+  "approfondimento": "Omero, Orazio, Ovidio e Lucano accolgono Dante come uno di loro: «sì ch’io fui sesto tra cotanto senno». È un atto di orgoglio poetico, ma anche una dichiarazione di continuità con gli antichi. Nel castello siedono pure tre musulmani, Avicenna, Averroè e il Saladino: una scelta generosa per l’epoca. Resta una domanda che Dante porterà fino al cielo di Giove: è giusto che siano esclusi?",
+  "pena": "Nessun tormento fisico: sospirano, desiderando Dio senza poterlo raggiungere.",
+  "personaggi": [
+   {
+    "nome": "Omero, Orazio, Ovidio, Lucano",
+    "chi": "i poeti che accolgono Dante nella loro schiera"
+   },
+   {
+    "nome": "Aristotele",
+    "chi": "indicato come maestro di coloro che sanno, senza farne il nome"
+   }
+  ],
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Sei pallido."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non è paura, è pietà. Sono a casa."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quelli laggiù mi hanno fatto cenno di avvicinarmi. Omero, credo. Mi hanno messo nel gruppo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo so. Ho sorriso, se te ne sei accorto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E tu tornerai qui, quando avremo finito?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Guarda il castello, Dante. Ha una bella luce. Non capita spesso, da queste parti."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "lussuriosi",
+  "luogo": "Cerchio II, lussuriosi",
+  "titolo": "Paolo e Francesca",
+  "canti": [
+   5
+  ],
+  "brano": {
+   "canto": 5,
+   "da": 100,
+   "a": 108
+  },
+  "parafrasi": "L’amore, che nei cuori nobili si accende in fretta, prese costui per il bel corpo che mi fu tolto, e il modo mi offende ancora. L’amore, che non permette a chi è amato di non riamare, mi prese così forte per la sua bellezza che, come vedi, ancora non mi lascia. L’amore ci portò a una stessa morte: la Caina attende chi ci uccise.",
+  "essenziale": "All’ingresso Minosse giudica le anime e le assegna ai cerchi avvolgendo la coda. Poi una bufera trascina i lussuriosi. Francesca racconta il bacio nato leggendo la storia di Lancillotto; Paolo piange, e Dante sviene.",
+  "approfondimento": "Francesca da Polenta, sposa di Gianciotto Malatesta, amò il cognato Paolo e il marito li uccise. Le tre terzine che iniziano con “Amor” riprendono il linguaggio dello stilnovo, cioè della poesia giovanile di Dante: per questo lo svenimento non è solo pietà, ma anche il riconoscimento di una responsabilità. Un libro li ha perduti: «Galeotto fu ’l libro e chi lo scrisse».",
+  "pena": "Sono sbattuti senza sosta da una bufera al buio.",
+  "contrappasso": "In vita si lasciarono trascinare dalla passione, loro «che la ragion sommettono al talento»: ora li trascina il vento.",
+  "personaggi": [
+   {
+    "nome": "Francesca da Rimini",
+    "chi": "l’unica dei due che parla"
+   },
+   {
+    "nome": "Minosse",
+    "chi": "re di Creta nel mito, qui giudice con la coda"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ha detto che è stato un libro."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ha detto anche che quel giorno non lessero più avanti. Bisogna sempre leggere più avanti."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Le parole che ha usato, sull’amore che nei cuori gentili si accende subito, le conosco. Le ho scritte anch’io."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Per questo sei caduto?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Lui non ha detto una parola. Piangeva e basta. Non so perché, ma è stato quello."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Alzati piano. Il vento qui non smette, ma noi possiamo camminare."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "golosi",
+  "luogo": "Cerchio III, golosi",
+  "titolo": "Ciacco e la città divisa",
+  "canti": [
+   6
+  ],
+  "brano": {
+   "canto": 6,
+   "da": 49,
+   "a": 57
+  },
+  "parafrasi": "Mi dice: “La tua città, così piena d’invidia che il sacco trabocca, mi ebbe con sé nella vita serena. Voi cittadini mi chiamaste Ciacco: per la colpa della gola mi disfaccio sotto la pioggia, come vedi. E non sono il solo: tutti questi subiscono la stessa pena per la stessa colpa”.",
+  "essenziale": "Sotto una pioggia sporca e gelida i golosi giacciono nel fango, straziati da Cerbero, il cane a tre teste. Uno di loro si alza a sedere: è un fiorentino, e a lui Dante chiede che ne sarà di Firenze.",
+  "approfondimento": "È il primo dei tre canti sesti politici: qui Firenze, nel Purgatorio l’Italia, nel Paradiso l’Impero. Ciacco annuncia gli scontri tra Bianchi e Neri che porteranno all’esilio di Dante. L’effetto nasce dalle date: il viaggio è ambientato nel 1300, ma il poeta scrive dopo, quando tutto è già accaduto.",
+  "pena": "Stanno distesi nel fango sotto grandine, acqua scura e neve, mentre Cerbero li graffia e li squarta.",
+  "contrappasso": "Cercarono cibi raffinati: ora sono immersi nella melma e divorati a loro volta.",
+  "personaggi": [
+   {
+    "nome": "Ciacco",
+    "chi": "fiorentino di cui si sa poco oltre ciò che dice Dante"
+   },
+   {
+    "nome": "Cerbero",
+    "chi": "cane a tre teste, custode dell’Ade"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi ha chiesto se lo riconoscevo. Gli ho dovuto dire di no."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la pioggia. Cancella le facce prima del resto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha parlato di Firenze. Dice che presto si ammazzeranno per le strade."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E tu gli credi?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "È un goloso immerso nel fango che mi fa politica. Eppure sì, gli credo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Allora tieni a mente quello che hai sentito. Non sarà l’ultimo a dirtelo, e sarà il meno crudele."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "avari",
+  "luogo": "Cerchio IV, avari e prodighi",
+  "titolo": "I pesi e la Fortuna",
+  "canti": [
+   7
+  ],
+  "brano": {
+   "canto": 7,
+   "da": 25,
+   "a": 33
+  },
+  "parafrasi": "Qui vidi più gente che altrove: da una parte e dall’altra, urlando, spingevano pesi con il petto. Si scontravano e tornavano indietro gridando: “Perché tieni?” e “Perché butti via?”. Così giravano per il cerchio buio fino al punto opposto, ripetendosi l’insulto.",
+  "essenziale": "Due schiere si urtano per l’eternità: chi ha accumulato e chi ha sprecato. Sono irriconoscibili, e molti hanno la tonsura dei chierici. Virgilio ne approfitta per spiegare che cos’è la Fortuna.",
+  "approfondimento": "Per Aristotele la virtù sta nel mezzo: avarizia e prodigalità sono quindi lo stesso errore visto da due lati, e meritano lo stesso cerchio. La Fortuna di Virgilio non è una dea capricciosa, ma un’intelligenza voluta da Dio che sposta i beni di gente in gente. Chi la maledice non capisce che sta eseguendo un compito.",
+  "pena": "Spingono macigni in semicerchi opposti, si scontrano, si insultano e ripartono.",
+  "contrappasso": "Diedero ai beni un peso eccessivo: ora quel peso è tutto ciò che hanno, e non serve a nulla.",
+  "personaggi": [
+   {
+    "nome": "Pluto",
+    "chi": "dio della ricchezza, custode del cerchio, che parla con parole incomprensibili"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Quante teste rasate. Sono tutti preti?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Preti, cardinali e papi. Quando il denaro comanda, comanda anche lì."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Fammi vedere qualcuno. Ne avrò conosciuto almeno uno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non ci riusciresti. Hanno vissuto senza distinguere niente dal prezzo, e ora niente li distingue."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E la Fortuna? Tutti la maledicono."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lei non sente. Gira la ruota e sta bene così. È chi si aggrappa che si fa male."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "stige",
+  "luogo": "Stige",
+  "titolo": "Filippo Argenti nella palude",
+  "canti": [
+   7,
+   8
+  ],
+  "brano": {
+   "canto": 8,
+   "da": 31,
+   "a": 42
+  },
+  "parafrasi": "Mentre attraversiamo la palude ferma, mi si para davanti uno coperto di fango: “Chi sei tu, che vieni prima del tempo?”. “Vengo, ma non resto; e tu chi sei, così sudicio?”. “Vedi che sono uno che piange”. E io: “Resta col tuo pianto, spirito maledetto: ti riconosco anche così lordo”. Allora allunga le mani verso la barca, ma il maestro lo respinge: “Via, con gli altri cani!”.",
+  "essenziale": "Nel quinto cerchio, la palude dello Stige, gli iracondi si percuotono a vicenda; sotto il fango gorgogliano gli accidiosi. Flegias traghetta i due poeti. Dante, per la prima volta, si adira contro un dannato, e Virgilio lo approva.",
+  "approfondimento": "Filippo Argenti era un cavaliere fiorentino degli Adimari, famiglia avversa a Dante. La reazione del poeta divide i lettori: vendetta personale o sdegno giusto? L’abbraccio di Virgilio suggerisce la seconda lettura, perché distingue l’ira che acceca da quella che rifiuta il male. Il contrasto resta comunque voluto: nel cerchio dell’ira, anche Dante si arrabbia.",
+  "pena": "Gli iracondi si colpiscono e si mordono nel fango; gli accidiosi vi sono sommersi.",
+  "contrappasso": "La rabbia che sfogarono sugli altri continua senza scopo; chi la tenne dentro ora soffoca nella melma.",
+  "personaggi": [
+   {
+    "nome": "Filippo Argenti",
+    "chi": "cavaliere fiorentino"
+   },
+   {
+    "nome": "Flegias",
+    "chi": "nel mito incendiò il tempio di Apollo; qui è traghettatore"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Non ho avuto pietà. Volevo vederlo andare a fondo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ti ho visto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E mi hai abbracciato. Non me l’aspettavo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Hai pianto per una donna trascinata dal vento, e andava bene. Se piangi per tutti, però, non stai più guardando."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Era rabbia, Virgilio. La stessa loro."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Forse. La differenza è che la tua barca si muove."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "dite",
+  "luogo": "Mura di Dite",
+  "titolo": "La ragione non basta",
+  "canti": [
+   8,
+   9
+  ],
+  "brano": {
+   "canto": 9,
+   "da": 79,
+   "a": 90
+  },
+  "parafrasi": "Vidi più di mille anime fuggire davanti a uno che attraversava lo Stige a piedi asciutti. Scostava dal viso l’aria pesante, e solo quello sembrava stancarlo. Capii che era mandato dal cielo; il maestro mi fece segno di stare zitto e inchinarmi. Quanto mi parve sdegnato! Arrivò alla porta e l’aprì con una verghetta, senza trovare resistenza.",
+  "essenziale": "Davanti alla città di Dite i diavoli chiudono la porta in faccia a Virgilio. Appaiono le Furie e minacciano di chiamare Medusa: Virgilio copre gli occhi a Dante. Serve un messo celeste per entrare.",
+  "approfondimento": "È il primo fallimento di Virgilio: la ragione arriva fin qui, poi le occorre un aiuto. Nel momento più teso Dante interrompe il racconto e si rivolge a chi legge: «O voi ch’avete li ’ntelletti sani, / mirate la dottrina che s’asconde / sotto ’l velame de li versi strani». È un invito esplicito alla lettura allegorica. Dentro le mura cominciano i peccati commessi con volontà piena, non più per debolezza.",
+  "personaggi": [
+   {
+    "nome": "Il messo celeste",
+    "chi": "inviato divino, probabilmente un angelo; Dante non lo nomina"
+   },
+   {
+    "nome": "Le Furie",
+    "chi": "Megera, Aletto e Tesifone, dee della vendetta"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ti hanno chiuso la porta in faccia."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Sì."
+   },
+   {
+    "voce": "Dante",
+    "testo": "È la prima volta che ti vedo non sapere cosa dire."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "So cosa dire. È che qui non serve. Con chi ragiona si discute; con questi si aspetta qualcuno più forte di me."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E se non viene?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Tieni gli occhi chiusi, ci metto sopra anche le mie mani. Verrà. Sentirai prima il silenzio e poi il vento."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "eretici",
+  "luogo": "Cerchio VI, eretici",
+  "titolo": "Farinata e Cavalcante",
+  "canti": [
+   10
+  ],
+  "brano": {
+   "canto": 10,
+   "da": 22,
+   "a": 36
+  },
+  "parafrasi": "“O toscano, che vai vivo per la città del fuoco parlando con tanta cortesia, fermati. Dal modo di parlare si capisce che sei di quella nobile patria a cui forse fui troppo dannoso”. La voce usciva da una tomba, e io mi strinsi a Virgilio. “Voltati, che fai? Guarda Farinata, che si è alzato: lo vedrai tutto, dalla cintola in su”. Io lo fissavo, e lui si ergeva col petto e la fronte come se disprezzasse l’inferno.",
+  "essenziale": "Tra tombe scoperchiate e infuocate Dante parla con due fiorentini: Farinata, capo ghibellino, nemico della sua famiglia, e Cavalcante, padre del suo amico Guido, che crede morto il figlio.",
+  "approfondimento": "Due uomini nella stessa tomba non si parlano: a uno importa solo la politica, all’altro solo il figlio. Farinata è un avversario, ma Dante ne ammira la statura: dopo la battaglia di Montaperti si oppose da solo alla distruzione di Firenze. Dal dialogo si apprende una regola dell’aldilà: i dannati vedono il futuro lontano, ma non il presente.",
+  "pena": "Giacciono in sepolcri arroventati, che saranno chiusi per sempre dopo il Giudizio.",
+  "contrappasso": "Gli epicurei credettero che l’anima morisse col corpo: ora l’anima sta in una tomba.",
+  "personaggi": [
+   {
+    "nome": "Farinata degli Uberti",
+    "chi": "capo dei ghibellini fiorentini, morto nel 1264"
+   },
+   {
+    "nome": "Cavalcante Cavalcanti",
+    "chi": "padre del poeta Guido"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Un nemico di famiglia. Ha cacciato i miei due volte, e io gli ho risposto a tono."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Hai risposto bene. Ma stavi in punta di piedi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Era alto come una torre, e aveva solo mezzo busto fuori dalla tomba."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E l’altro, quello che cercava suo figlio?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ho esitato un momento, e lui ha creduto che Guido fosse morto. È ricaduto giù."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Fagli sapere che è vivo. Qui vedono lontano, ma il giorno di oggi non lo vede nessuno."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "flegetonte",
+  "luogo": "Cerchio VII, Flegetonte",
+  "titolo": "Il fiume di sangue",
+  "canti": [
+   11,
+   12
+  ],
+  "brano": {
+   "canto": 12,
+   "da": 103,
+   "a": 112
+  },
+  "parafrasi": "Vidi gente immersa fino alle ciglia, e il grande centauro disse: “Sono i tiranni, che si presero sangue e beni altrui. Qui si piangono i danni commessi senza pietà: qui c’è Alessandro, e il feroce Dionisio che fece soffrire a lungo la Sicilia. Quella fronte dai peli neri è Ezzelino; l’altro, biondo, è Obizzo d’Este, che fu ucciso davvero dal figliastro”.",
+  "essenziale": "Il settimo cerchio punisce la violenza ed è diviso in tre gironi. Nel primo, tiranni, assassini e predoni bollono nel sangue mentre i centauri li tengono a bada con le frecce. Nesso porta Dante in groppa al guado.",
+  "approfondimento": "Nel canto XI, in attesa di abituarsi al fetore, Virgilio spiega l’ordine dell’inferno: prima l’incontinenza, poi la violenza, infine la frode, che è peggiore perché «è de l’uom proprio male», cioè abusa della ragione. La fonte è l’Etica di Aristotele. Ezzelino da Romano e Obizzo d’Este sono signori della pianura padana, quasi contemporanei di Dante.",
+  "pena": "Sono immersi nel sangue bollente, più o meno a fondo secondo la gravità della colpa.",
+  "contrappasso": "Hanno versato sangue altrui: ora vi stanno dentro.",
+  "personaggi": [
+   {
+    "nome": "Chirone e Nesso",
+    "chi": "centauri, custodi del girone"
+   },
+   {
+    "nome": "Ezzelino III da Romano",
+    "chi": "signore della Marca trevigiana, morto nel 1259"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Bollono, e nessuno prova a uscire."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ci provano. Guarda i centauri: hanno buona mira e tutto il tempo che vuoi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quello immerso fino alle ciglia ha governato mezza Marca. La gente abbassava la voce per nominarlo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Adesso si può alzare. È una delle poche consolazioni di questo posto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Il centauro si è accorto che muovo i sassi quando cammino."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Perché sei vivo. Sali in groppa e non guardare troppo in basso: qui il fiume è più fondo di quanto sembra."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "suicidi",
+  "luogo": "Selva dei suicidi",
+  "titolo": "Pier della Vigna",
+  "canti": [
+   13
+  ],
+  "brano": {
+   "canto": 13,
+   "da": 31,
+   "a": 45
+  },
+  "parafrasi": "Allungai la mano e staccai un rametto da un grande pruno. Il tronco gridò: “Perché mi spezzi?”. Poi, scuro di sangue: “Perché mi laceri? Non hai pietà? Fummo uomini e ora siamo sterpi: la tua mano dovrebbe essere più pia anche se fossimo anime di serpenti”. Come un ramo verde che brucia da un capo e dall’altro cola e cigola, dal legno spezzato uscivano insieme parole e sangue; io lo lasciai cadere, impaurito.",
+  "essenziale": "Nel secondo girone chi si è tolto la vita è diventato pianta, e può parlare solo quando viene ferito. Pier della Vigna, ministro di Federico II, racconta di essere stato calunniato per invidia e giura di non aver mai tradito.",
+  "approfondimento": "L’episodio rielabora quello di Polidoro nell’Eneide: Virgilio stesso ricorda a Dante di averlo raccontato. Il linguaggio di Pier è ricercato, pieno di simmetrie, come le lettere di cancelleria che scriveva. Dante crede alla sua innocenza, ma non ne cancella la condanna: è uno dei punti in cui la compassione del personaggio e la struttura morale del poema tirano in direzioni opposte.",
+  "pena": "Sono chiusi in piante nodose, di cui le Arpie strappano le foglie. Gli scialacquatori sono inseguiti e sbranati da cagne.",
+  "contrappasso": "Hanno rifiutato il corpo umano: non potranno riaverlo nemmeno dopo il Giudizio.",
+  "personaggi": [
+   {
+    "nome": "Pier della Vigna",
+    "chi": "giurista e poeta, ministro di Federico II, morto nel 1249"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ho spezzato un ramo, e il ramo ha gridato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Te l’ho fatto fare io. Se te lo avessi raccontato, non mi avresti creduto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Tu lo sapevi perché lo avevi scritto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo avevo inventato. È diverso, e oggi me ne sono accorto anch’io."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ha giurato che non aveva tradito. Io gli credo. Lo dirò, quando torno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Allora almeno una cosa, tra tutte quelle che ha perso, gli verrà restituita."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "sabbione",
+  "luogo": "Sabbione infuocato",
+  "titolo": "Brunetto Latini",
+  "canti": [
+   14,
+   15,
+   16
+  ],
+  "brano": {
+   "canto": 15,
+   "da": 79,
+   "a": 87
+  },
+  "parafrasi": "“Se il mio desiderio fosse stato esaudito”, gli risposi, “voi non sareste ancora escluso dalla vita umana. Ho fissa nella mente, e ora mi addolora, la cara e buona immagine paterna di voi, quando nel mondo mi insegnavate, giorno dopo giorno, come l’uomo si rende eterno: e finché vivo bisogna che le mie parole mostrino quanto ve ne sono grato”.",
+  "essenziale": "Nel terzo girone piove fuoco su una distesa di sabbia: vi stanno bestemmiatori, sodomiti e usurai. Tra chi cammina senza sosta Dante riconosce il suo maestro e gli dà del voi, segno di un rispetto raro nell’inferno.",
+  "approfondimento": "Le fiamme scendono lente «come di neve in alpe sanza vento». Brunetto, notaio e autore del Tresor, predice a Dante l’ostilità dei concittadini. La tenerezza dell’incontro non attenua la condanna, ed è proprio questo a colpire. Nel canto XIV Virgilio osserva che, pur avendo girato sempre a sinistra, non hanno ancora completato un giro: è la ragione per cui, su questa mappa, il percorso non chiude mai il cerchio.",
+  "pena": "Sotto la pioggia di fuoco i bestemmiatori stanno distesi, gli usurai seduti, i sodomiti in cammino perpetuo.",
+  "contrappasso": "La sabbia sterile e il fuoco che scende al contrario riflettono, per Dante, una violenza contro Dio, la natura e l’operosità umana.",
+  "personaggi": [
+   {
+    "nome": "Brunetto Latini",
+    "chi": "notaio, uomo politico e scrittore fiorentino, morto intorno al 1294"
+   },
+   {
+    "nome": "Capaneo",
+    "chi": "uno dei sette re contro Tebe, bestemmia ancora Giove"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi ha preso per il lembo della veste. L’ho riconosciuto dalla voce, più che dal viso."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Camminavi con la testa bassa."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Era il mio maestro. Non potevo scendere accanto a lui, bruciava. È tutto quello che ho saputo fare."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Che cosa ti ha chiesto?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Di non dimenticare il suo libro. Poi è corso via, perché il suo gruppo si allontanava."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Correva come uno che vince. Ricordalo così."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "gerione",
+  "luogo": "Gerione",
+  "titolo": "Il volo sulla frode",
+  "canti": [
+   16,
+   17
+  ],
+  "brano": {
+   "canto": 17,
+   "da": 7,
+   "a": 15
+  },
+  "parafrasi": "Quell’immagine ripugnante della frode venne avanti e appoggiò alla riva testa e petto, ma non la coda. La faccia era quella di un uomo giusto, tanto era benevolo l’aspetto esteriore; il resto del corpo era di serpente. Aveva due zampe pelose fino alle ascelle; dorso, petto e fianchi erano dipinti di nodi e di cerchietti.",
+  "essenziale": "Un precipizio separa la violenza dalla frode. Virgilio chiama dal fondo Gerione, che li porta giù in volo a spirale. Dante, terrorizzato, si accorge di scendere solo dal vento sul viso.",
+  "approfondimento": "Gerione è una definizione in forma di mostro: volto onesto, corpo dipinto, coda velenosa tenuta nascosta. Per renderlo credibile Dante giura al lettore sul suo stesso poema, e qui per la prima volta lo chiama con il suo nome: «per le note / di questa comedìa, lettor, ti giuro». La descrizione del volo, percepito solo attraverso l’aria e i suoni, è notevole per chi non aveva mai volato.",
+  "personaggi": [
+   {
+    "nome": "Gerione",
+    "chi": "nel mito un gigante a tre corpi, ucciso da Ercole; Dante lo reinventa"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ha la faccia di una brava persona."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la parte che ti fa vedere per prima. Io mi siedo dietro di te, tra te e la coda."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Volevo chiederti di tenermi forte, ma non mi è uscita la voce."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ti tengo già."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Stiamo scendendo?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Senti il vento da sotto? Allora sì. A larghi giri, senza fretta. Anche la frode, quando vuole, sa essere delicata."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-1",
+  "luogo": "Bolgia 1, seduttori",
+  "titolo": "Giasone non piange",
+  "canti": [
+   18
+  ],
+  "brano": {
+   "canto": 18,
+   "da": 82,
+   "a": 90
+  },
+  "parafrasi": "Il maestro, senza che glielo chiedessi, mi disse: “Guarda quel grande che viene, e che non sembra versare una lacrima per il dolore: che aspetto regale conserva ancora! È Giasone, che con coraggio e astuzia tolse il montone ai Colchi. Passò per l’isola di Lemno dopo che le donne, spietate, avevano ucciso tutti i loro uomini”.",
+  "essenziale": "L’ottavo cerchio si chiama Malebolge: dieci fossati concentrici, scavalcati da ponti di roccia, uno per ogni tipo di frode. Nel primo, ruffiani e seduttori sfilano in due file opposte, frustati dai demoni.",
+  "approfondimento": "Dante paragona le due file ai pellegrini del giubileo del 1300, che a Roma attraversavano ponte Sant’Angelo in due sensi separati. Tra i ruffiani riconosce il bolognese Venedico Caccianemico, che vendette la sorella Ghisolabella. Giasone conserva la dignità dell’eroe, ma è qui perché sedusse e abbandonò Isifile, e poi Medea.",
+  "pena": "Camminano in due file contrarie sotto la frusta di demoni cornuti.",
+  "contrappasso": "Spinsero altri a servire i propri scopi: ora sono spinti a forza.",
+  "personaggi": [
+   {
+    "nome": "Giasone",
+    "chi": "capo degli Argonauti"
+   },
+   {
+    "nome": "Venedico Caccianemico",
+    "chi": "nobile guelfo di Bologna"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Uno ha abbassato la faccia per non farsi riconoscere. L’ho riconosciuto lo stesso."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Aveva venduto sua sorella. Capisco che preferisca il pavimento."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quel grande, laggiù, invece non piange e non si nasconde."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Giasone. Ha conquistato il vello, una regina e una maga. Le ultime due le ha lasciate sulla spiaggia."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Da lontano sembra ancora un eroe."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Da lontano lo era."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-2",
+  "luogo": "Bolgia 2, adulatori",
+  "titolo": "Le parole ridotte a sterco",
+  "canti": [
+   18
+  ],
+  "brano": {
+   "canto": 18,
+   "da": 112,
+   "a": 120
+  },
+  "parafrasi": "Arrivammo sul ponte e vidi, giù nel fosso, gente immersa in uno sterco che sembrava venire dalle latrine umane. Mentre guardavo in basso ne vidi uno con il capo così lordo che non si capiva se fosse laico o chierico. Mi sgridò: “Perché sei così avido di guardare me più degli altri?”. E io: “Perché, se ricordo bene…”.",
+  "essenziale": "Gli adulatori sono immersi negli escrementi. Dante riconosce Alessio Interminelli di Lucca, che ammette la propria colpa: non smise mai di lusingare.",
+  "approfondimento": "Il registro si abbassa di colpo e il lessico diventa volgare. È una scelta di poetica: la Commedia può usare tutta la gamma della lingua, dal sublime al basso, purché la parola sia adatta alla cosa. Accanto ad Alessio c’è Taide, un personaggio del teatro di Terenzio: per Dante la finzione letteraria può fornire esempi quanto la storia.",
+  "pena": "Sono sommersi nello sterco e si colpiscono da soli.",
+  "contrappasso": "La lusinga è sporcizia che esce dalla bocca: ora ne sono coperti.",
+  "personaggi": [
+   {
+    "nome": "Alessio Interminelli",
+    "chi": "nobile lucchese, contemporaneo di Dante"
+   },
+   {
+    "nome": "Taide",
+    "chi": "cortigiana di una commedia di Terenzio"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "L’odore si attacca alle pareti. Dove sono finiti questi?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Dentro le parole che hanno detto. Sali sul ponte, se vuoi vederci."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ne conosco uno di Lucca. Aveva i capelli asciutti, l’ultima volta."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E che cosa ti diceva?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Che ero bravissimo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Andiamo. Di questa vista possiamo averne abbastanza."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-3",
+  "luogo": "Bolgia 3, simoniaci",
+  "titolo": "Papi a testa in giù",
+  "canti": [
+   19
+  ],
+  "brano": {
+   "canto": 19,
+   "da": 112,
+   "a": 117
+  },
+  "parafrasi": "Vi siete fatti un dio d’oro e d’argento: che differenza c’è tra voi e chi adora gli idoli, se non che quello ne prega uno e voi cento? Ah, Costantino, di quanto male fu madre non la tua conversione, ma quella donazione che da te ricevette il primo papa ricco!",
+  "essenziale": "Chi ha fatto commercio di cose sacre è conficcato a testa in giù in un foro della roccia, con i piedi in fiamme. Niccolò III scambia Dante per Bonifacio VIII, che nel 1300 è ancora vivo: così Dante gli prenota il posto.",
+  "approfondimento": "L’equivoco è un capolavoro di satira: «se’ tu già costì ritto, Bonifazio?». Dante risponde con un’invettiva contro il potere temporale dei papi. La donazione di Costantino era ritenuta autentica: solo nel 1440 Lorenzo Valla dimostrò che il documento era un falso. Dante non ne contestava l’esistenza, ma la legittimità e gli effetti.",
+  "pena": "Sono capovolti in fori simili a fonti battesimali, con le piante dei piedi che bruciano; ogni nuovo arrivato spinge più giù il precedente.",
+  "contrappasso": "Hanno rovesciato l’ordine tra sacro e denaro: ora sono rovesciati loro.",
+  "personaggi": [
+   {
+    "nome": "Niccolò III",
+    "chi": "papa dal 1277 al 1280, della famiglia Orsini"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi ha scambiato per un altro papa. Uno ancora vivo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Aspettava che arrivasse a spingerlo più giù. Hanno anche la successione, là sotto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ho parlato troppo? Gli ho fatto una predica, a uno con i piedi in fiamme."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Scalciava, e non capivo se per la rabbia o per la coscienza."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Tu però eri contento. Ti ho visto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Dicevi cose vere a voce alta. Vieni, ti porto in braccio fino all’altro ponte."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-4",
+  "luogo": "Bolgia 4, indovini",
+  "titolo": "Manto e l’origine di Mantova",
+  "canti": [
+   20
+  ],
+  "brano": {
+   "canto": 20,
+   "da": 10,
+   "a": 18
+  },
+  "parafrasi": "Quando abbassai lo sguardo vidi che ciascuno era incredibilmente stravolto tra il mento e l’inizio del busto: il volto era girato verso la schiena, e dovevano camminare all’indietro, perché non potevano guardare avanti. Forse qualche paralisi ha storto così qualcuno, ma io non l’ho mai visto e non credo che accada.",
+  "essenziale": "Gli indovini procedono in silenzio con la testa girata all’indietro. Dante piange, e Virgilio lo rimprovera. Poi racconta a lungo la nascita di Mantova, sorta dove si era fermata l’indovina Manto.",
+  "approfondimento": "Virgilio descrive il percorso dell’acqua dal Garda al Mincio fino alla palude dove morì Manto, e conclude che la città ne prese il nome «sanz’ altra sorte», cioè senza magie. C’è una correzione sorprendente: nell’Eneide lo stesso Virgilio aveva attribuito la fondazione a Ocno, figlio di Manto. Dante gli fa smentire il proprio poema, forse per togliergli la fama di mago che aveva nel Medioevo.",
+  "pena": "Hanno la testa ruotata di mezzo giro e camminano a ritroso, piangendo.",
+  "contrappasso": "Vollero vedere troppo avanti: ora vedono solo dietro.",
+  "personaggi": [
+   {
+    "nome": "Manto",
+    "chi": "indovina tebana, figlia di Tiresia"
+   },
+   {
+    "nome": "Tiresia",
+    "chi": "l’indovino cieco dei miti di Tebe"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Piangevo per come erano ridotti. Il pianto gli scorreva lungo la schiena."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo so, e ti ho rimproverato. Qui avere pietà di loro vuol dire non aver capito."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Poi ti sei messo a parlare di un lago, di un fiume, di una palude. Non finivi più."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Era Mantova. Volevo che sapessi com’è nata davvero, senza maghi e senza presagi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Nel tuo poema la raccontavi in un altro modo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Uno può correggersi anche dopo morto. Se ti dicono una storia diversa, credi a questa."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-5",
+  "luogo": "Bolgia 5, barattieri",
+  "titolo": "La pece e i Malebranche",
+  "canti": [
+   21,
+   22
+  ],
+  "brano": {
+   "canto": 21,
+   "da": 7,
+   "a": 18
+  },
+  "parafrasi": "Come nell’arsenale di Venezia, d’inverno, bolle la pece per riparare le navi danneggiate, e intanto chi si costruisce una barca nuova, chi ripara i fianchi a quella che ha viaggiato molto, chi batte a prua e chi a poppa, chi fa remi, chi corde, chi rattoppa le vele: così, non per il fuoco ma per arte divina, bolliva laggiù una pece densa che invischiava la riva da ogni parte.",
+  "essenziale": "I barattieri, funzionari corrotti, bollono nella pece, sorvegliati da diavoli armati di uncini: i Malebranche. Dieci di loro scortano i poeti, ma uno dei dannati li inganna e la scena finisce in una zuffa.",
+  "approfondimento": "È la parte più comica dell’Inferno, con diavoli dai nomi parlanti: Malacoda, Barbariccia, Calcabrina. Il tema però tocca Dante da vicino: nel 1302 fu condannato all’esilio proprio con l’accusa di baratteria, che respinse sempre. La similitudine dell’arsenale di Venezia mette a confronto un lavoro onesto e ordinato con il caos di chi trafficò con le cariche pubbliche.",
+  "pena": "Sono immersi nella pece bollente; se affiorano, i diavoli li uncinano.",
+  "contrappasso": "Trafficarono di nascosto, con mani appiccicose: ora sono nascosti in una materia che invischia.",
+  "personaggi": [
+   {
+    "nome": "I Malebranche",
+    "chi": "diavoli guidati da Malacoda"
+   },
+   {
+    "nome": "Ciampolo di Navarra",
+    "chi": "il dannato che beffa i diavoli; il nome viene dagli antichi commentatori"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Maestro, quei dieci che ci accompagnano digrignano i denti."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo fanno per i dannati, non per noi. Ho parlato col loro capo, è tutto in ordine."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi hanno accusato di essere come quelli nella pece. Ufficio pubblico, denaro sotto banco. Non era vero."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Per questo guardi così poco il fosso e così tanto i diavoli?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Guardo i diavoli perché non mi fido."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Fai bene. Io, lo ammetto, un po’ mi sono fidato."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-6",
+  "luogo": "Bolgia 6, ipocriti",
+  "titolo": "Le cappe di piombo dorato",
+  "canti": [
+   23
+  ],
+  "brano": {
+   "canto": 23,
+   "da": 58,
+   "a": 67
+  },
+  "parafrasi": "Laggiù trovammo gente dipinta, che girava a passi lentissimi, piangendo, stanca e vinta nell’aspetto. Portavano cappe con cappucci calati sugli occhi, del taglio che si usa per i monaci di Cluny. Fuori sono dorate, tanto da abbagliare; dentro sono tutte di piombo, e così pesanti che quelle di Federico sembravano di paglia. Che mantello faticoso, per l’eternità!",
+  "essenziale": "Gli ipocriti camminano piano sotto mantelli splendidi e pesantissimi. A terra, crocifisso e calpestato da tutti, sta Caifa, che consigliò la morte di Cristo fingendo di cercare il bene comune.",
+  "approfondimento": "Dante incontra due frati bolognesi, Catalano e Loderingo, chiamati nel 1266 a pacificare Firenze e accusati di parzialità. È qui che Virgilio scopre di essere stato ingannato dai diavoli della bolgia precedente: il ponte che gli avevano indicato non esiste. La ragione, abituata a cercare il vero, è più vulnerabile alla menzogna.",
+  "pena": "Portano cappe di piombo, dorate all’esterno, che li schiacciano.",
+  "contrappasso": "Bella superficie e sostanza greve: il mantello riproduce l’ipocrisia.",
+  "personaggi": [
+   {
+    "nome": "Catalano e Loderingo",
+    "chi": "frati gaudenti di Bologna"
+   },
+   {
+    "nome": "Caifa",
+    "chi": "sommo sacerdote nei Vangeli"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Camminano così piano che sembrano fermi. E brillano."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Oro fuori. Prova a sollevarne un lembo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Uno di loro ti ha spiegato che il ponte promesso dai diavoli non esiste."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Sì. E ha aggiunto che il diavolo è bugiardo, come se fosse una notizia."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sei arrabbiato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Con me. Sono cose che si imparano da bambini. Seguimi, saliamo per le pietre."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-7",
+  "luogo": "Bolgia 7, ladri",
+  "titolo": "Cenere e serpenti",
+  "canti": [
+   24,
+   25
+  ],
+  "brano": {
+   "canto": 24,
+   "da": 97,
+   "a": 105
+  },
+  "parafrasi": "Contro uno che era vicino a noi si lanciò un serpente e lo trafisse dove il collo si unisce alle spalle. In meno tempo di quanto ne serva per scrivere una O o una I, prese fuoco, arse e cadendo diventò tutto cenere; e appena fu a terra, la polvere si raccolse da sola e tornò di colpo l’uomo di prima.",
+  "essenziale": "In una fossa piena di serpenti i ladri perdono e riprendono la propria forma. Vanni Fucci di Pistoia, che rubò in una sacrestia, per dispetto annuncia a Dante sventure politiche. Altri si fondono con rettili o si scambiano il corpo.",
+  "approfondimento": "Le metamorfosi del canto XXV sono descritte con precisione quasi anatomica, e Dante sfida apertamente gli antichi: «Taccia Lucano omai». Sostiene di aver raccontato qualcosa che nemmeno Ovidio aveva immaginato, cioè due nature che si scambiano la materia nello stesso istante. È insieme gara letteraria e idea morale: senza rispetto per ciò che è altrui si perde anche ciò che è proprio.",
+  "pena": "Morsi dai serpenti, bruciano e risorgono, oppure mutano in rettili.",
+  "contrappasso": "Non distinsero il mio dal tuo: ora non possiedono stabilmente nemmeno il corpo.",
+  "personaggi": [
+   {
+    "nome": "Vanni Fucci",
+    "chi": "nobile pistoiese, si definisce «bestia»"
+   },
+   {
+    "nome": "Caco",
+    "chi": "mostro che rubò i buoi a Ercole, qui in forma di centauro"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "È diventato cenere, e poi di nuovo lui, nel tempo di scrivere una lettera."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Una lettera facile, anche."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha annunciato una disgrazia per la mia parte. Ha detto che lo faceva perché mi dolesse."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Rubava in chiesa e lasciava che dessero la colpa a un altro. Anche adesso ti dà qualcosa che non è suo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E quei due che si sono scambiati il corpo? Come lo racconto?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lentamente. Ovidio avrebbe avuto fretta."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-8",
+  "luogo": "Bolgia 8, consiglieri di frode",
+  "titolo": "L’ultimo viaggio di Ulisse",
+  "canti": [
+   26,
+   27
+  ],
+  "brano": {
+   "canto": 26,
+   "da": 112,
+   "a": 120
+  },
+  "parafrasi": "“Fratelli”, dissi, “che attraverso centomila pericoli siete giunti all’estremo occidente, a questa così breve veglia dei sensi che ci resta non negate l’esperienza del mondo disabitato, andando dietro al sole. Pensate alla vostra origine: non siete stati creati per vivere come animali, ma per cercare virtù e conoscenza”.",
+  "essenziale": "Le anime sono chiuse in fiamme. Da una fiamma a due punte Ulisse racconta come convinse i compagni a superare le colonne d’Ercole. Dopo cinque mesi videro una montagna altissima; poi un turbine li affondò.",
+  "approfondimento": "Quella montagna è il Purgatorio, che nessun vivo può raggiungere con le sole forze. Dante inventa questo finale: non conosceva l’Odissea, che in Occidente non si leggeva. Ulisse è condannato per i suoi inganni di guerra, ma il discorso resta uno dei più alti del poema. I critici discutono se sia eroe della conoscenza o esempio di superbia: probabilmente Dante sentiva la vicinanza e il pericolo di entrambe le cose.",
+  "pena": "Ogni peccatore è avvolto e nascosto da una fiamma.",
+  "contrappasso": "Usarono la lingua come un fuoco nascosto: ora una lingua di fuoco li nasconde.",
+  "personaggi": [
+   {
+    "nome": "Ulisse e Diomede",
+    "chi": "eroi greci uniti nell’inganno del cavallo di Troia"
+   },
+   {
+    "nome": "Guido da Montefeltro",
+    "chi": "condottiero poi frate, consigliere di Bonifacio VIII"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi sono sporto tanto che, se non mi tenevo alla roccia, cadevo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ho visto. Ho parlato io al posto tuo, perché erano Greci e forse a te non avrebbero risposto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quel discorso ai compagni. Io mi sarei imbarcato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Anche loro. Erano vecchi e stanchi, e bastarono poche frasi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Aveva ragione o li ha ingannati?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ha visto una montagna, da lontano. Tu stai andando nello stesso posto. Chiediti che cosa hai tu che lui non aveva."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-9",
+  "luogo": "Bolgia 9, seminatori di discordia",
+  "titolo": "Il contrappasso",
+  "canti": [
+   28,
+   29
+  ],
+  "brano": {
+   "canto": 28,
+   "da": 118,
+   "a": 126
+  },
+  "parafrasi": "Vidi davvero, e mi sembra di vederlo ancora, un busto senza capo camminare come gli altri di quella triste schiera. Teneva la testa per i capelli, sospesa in mano come una lanterna, e quella ci guardava e diceva: “Ahimè!”. Di sé faceva luce a sé stesso: erano due in uno e uno in due. Come sia possibile, lo sa Chi governa così.",
+  "essenziale": "Chi ha diviso famiglie, città e religioni è diviso a sua volta: un diavolo con la spada riapre le ferite a ogni giro. Bertran de Born, il trovatore che mise il figlio contro il re, regge la propria testa.",
+  "approfondimento": "Bertran pronuncia la parola che dà il nome al principio di tutte le pene: «Così s’osserva in me lo contrapasso». È l’unica volta che compare nel poema. In questa bolgia Dante colloca anche Maometto e Alì, secondo una leggenda medievale che considerava l’Islam uno scisma cristiano: un giudizio che riflette le conoscenze e le ostilità del suo tempo, e che oggi va letto come documento storico.",
+  "pena": "Sono mutilati da un diavolo; le ferite si richiudono e vengono riaperte a ogni giro.",
+  "contrappasso": "Hanno separato ciò che era unito: ora il loro corpo è separato.",
+  "personaggi": [
+   {
+    "nome": "Bertran de Born",
+    "chi": "trovatore e signore di Hautefort, vissuto nel XII secolo"
+   },
+   {
+    "nome": "Mosca dei Lamberti",
+    "chi": "istigatore dell’omicidio da cui nacquero le fazioni fiorentine"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Reggeva la testa come una lanterna, e la testa ha detto: guardami."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Aveva messo un figlio contro il padre. Chi separa, qui, impara che cosa vuol dire."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sono rimasto a guardare perché cercavo un parente. Morto ammazzato, e nessuno di noi lo ha vendicato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "L’ho visto. Ti minacciava col dito."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Dovrei vergognarmi?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Di una vendetta in meno? Guardati intorno: questa bolgia l’hanno riempita quelle in più."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "bolgia-10",
+  "luogo": "Bolgia 10, falsari",
+  "titolo": "La sete di maestro Adamo",
+  "canti": [
+   29,
+   30
+  ],
+  "brano": {
+   "canto": 30,
+   "da": 58,
+   "a": 69
+  },
+  "parafrasi": "“O voi che siete senza pena nel mondo triste, e non so perché, guardate la miseria di maestro Adamo. Da vivo ebbi in abbondanza ciò che volevo, e ora bramo una goccia d’acqua. I ruscelli che dai colli verdi del Casentino scendono in Arno, rendendo freschi e morbidi i loro letti, mi stanno sempre davanti agli occhi, e non invano: la loro immagine mi asciuga più del male che mi scava il volto”.",
+  "essenziale": "L’ultima bolgia è un ospedale senza cure. Alchimisti, falsari di persona, di moneta e di parola soffrono di scabbia, rabbia, idropisia e febbre. Maestro Adamo, che falsificò il fiorino, litiga con il greco Sinone.",
+  "approfondimento": "Dante si incanta ad ascoltare la lite, e Virgilio lo rimprovera: anche il gusto per lo spettacolo basso è una tentazione. Il fiorino era la moneta più affidabile d’Europa: falsificarlo significava colpire la fiducia su cui reggevano i commerci. L’idropisia gonfia il corpo e lascia assetati, e il ricordo dei ruscelli diventa la vera tortura: la memoria del bello come pena.",
+  "pena": "Malattie che deformano il corpo e la mente.",
+  "contrappasso": "Alterarono la natura delle cose: ora è alterata la loro.",
+  "personaggi": [
+   {
+    "nome": "Maestro Adamo",
+    "chi": "falsario al servizio dei conti Guidi, arso vivo nel 1281"
+   },
+   {
+    "nome": "Sinone",
+    "chi": "il greco che convinse i Troiani ad accettare il cavallo"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ho perso tempo ad ascoltarli litigare. Uno batteva sulla pancia dell’altro come su un tamburo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ancora un poco e avrei litigato io con te."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Non riuscivo a chiederti scusa. Più mi vergognavo e meno trovavo le parole."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Le ho viste lo stesso. Basta meno vergogna per una colpa più grande."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Il falsario non chiedeva perdono, chiedeva acqua. Ricordava i ruscelli del Casentino uno per uno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la memoria, la sua sete."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "giganti",
+  "luogo": "Pozzo dei giganti",
+  "titolo": "Torri che non sono torri",
+  "canti": [
+   31
+  ],
+  "brano": {
+   "canto": 31,
+   "da": 37,
+   "a": 45
+  },
+  "parafrasi": "Man mano che bucavo con lo sguardo l’aria densa e scura, avvicinandomi alla sponda, l’errore spariva e cresceva la paura. Come Monteriggioni si corona di torri sulla cerchia tonda delle mura, così sull’orlo che circonda il pozzo torreggiavano, con metà del corpo, gli orribili giganti, che Giove minaccia ancora dal cielo quando tuona.",
+  "essenziale": "Nella nebbia Dante crede di vedere le torri di una città: sono giganti, piantati nel pozzo fino alla vita. Nembrot farfuglia parole senza senso; Anteo prende i due poeti nel palmo e li posa sul fondo.",
+  "approfondimento": "Monteriggioni, presso Siena, ha ancora oggi la cinta con le torri. Dante unisce due tradizioni: Nembrot viene dalla Bibbia, dove è legato alla torre di Babele, e perciò parla una lingua che nessuno capisce; Fialte e Anteo vengono dal mito greco. Tutti hanno in comune la superbia, la stessa colpa di chi sta al centro del lago ghiacciato.",
+  "pena": "Sono immobili nel pozzo; Fialte, che osò di più, è incatenato.",
+  "personaggi": [
+   {
+    "nome": "Nembrot",
+    "chi": "il re a cui la tradizione attribuisce la torre di Babele"
+   },
+   {
+    "nome": "Anteo",
+    "chi": "gigante figlio della Terra, sconfitto da Ercole"
+   }
+  ],
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Vedo delle torri. Che città è?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Dammi la mano, così la cosa ti sembrerà meno strana. Non sono torri."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quello ha urlato qualcosa che non esiste in nessuna lingua."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la sua, e la parla solo lui. Un tempo ne avevamo una per tutti."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Dobbiamo farci portare giù da uno di loro? In mano?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Gli ho promesso che parlerai di lui. Funziona con i giganti e con quasi tutti gli altri."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "caina",
+  "luogo": "Cocito, Caina",
+  "titolo": "Il lago di vetro",
+  "canti": [
+   32
+  ],
+  "brano": {
+   "canto": 32,
+   "da": 22,
+   "a": 36
+  },
+  "parafrasi": "Mi voltai e vidi davanti e sotto i piedi un lago che per il gelo sembrava vetro e non acqua. Né il Danubio in Austria né il Don sotto il cielo freddo ebbero mai d’inverno un velo così spesso: se vi fosse caduto sopra un monte, non avrebbe scricchiolato nemmeno sull’orlo. E come la rana gracida col muso fuori dall’acqua, così le ombre livide stavano nel ghiaccio fino al volto, battendo i denti come cicogne.",
+  "essenziale": "Il nono cerchio non è di fuoco ma di ghiaccio: il lago Cocito, dove sono puniti i traditori. Nella prima zona, la Caina, chi ha tradito i parenti sta immerso con il viso rivolto in basso.",
+  "approfondimento": "Prima di descrivere il fondo, Dante dichiara che gli servirebbero «le rime aspre e chiocce», cioè suoni duri quanto la materia. La lingua del canto è davvero piena di consonanti che scricchiolano. Il gelo ha un senso preciso: il tradimento è l’assenza totale di amore, quindi di calore. La Caina, dal nome di Caino, è il posto che Francesca aveva annunciato per il marito assassino.",
+  "pena": "Sono conficcati nel ghiaccio con la testa china; le lacrime gelano.",
+  "contrappasso": "Furono freddi verso chi si fidava di loro: ora sono nel freddo assoluto.",
+  "personaggi": [
+   {
+    "nome": "I conti di Mangona",
+    "chi": "Alessandro e Napoleone degli Alberti, fratelli che si uccisero a vicenda"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Una voce mi ha detto di stare attento a dove metto i piedi. Stavo camminando sulle teste."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Il ghiaccio inganna. Sembra un pavimento."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Pensavo che in fondo ci sarebbe stato il fuoco."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Il fuoco è per chi ha voluto troppo qualcosa. Qui non hanno voluto bene a nessuno."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Due erano così stretti che avevano i capelli intrecciati. Fratelli."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Si sono uccisi a vicenda. Non saranno mai più così vicini."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "antenora",
+  "luogo": "Cocito, Antenora",
+  "titolo": "Il conte Ugolino",
+  "canti": [
+   32,
+   33
+  ],
+  "brano": {
+   "canto": 33,
+   "da": 67,
+   "a": 78
+  },
+  "parafrasi": "Arrivati al quarto giorno, Gaddo mi si gettò ai piedi dicendo: “Padre mio, perché non mi aiuti?”. E lì morì. Come tu vedi me, io vidi cadere gli altri tre, uno per uno, tra il quinto e il sesto giorno; già cieco, mi misi a cercarli a tentoni, e per due giorni li chiamai, dopo che furono morti. Poi, più del dolore, poté il digiuno. Detto questo riafferrò con i denti il misero teschio.",
+  "essenziale": "Tra i traditori della patria un uomo rode la testa di un altro: è Ugolino della Gherardesca, e il cranio è dell’arcivescovo Ruggieri, che lo fece morire di fame in una torre di Pisa insieme a figli e nipoti.",
+  "approfondimento": "Il verso «Poscia, più che ’l dolor, poté ’l digiuno» è ambiguo: Ugolino morì di fame, oppure la fame lo spinse a mangiare i figli? La prima lettura è la più accettata, ma la seconda resta aperta e forse voluta. I fatti sono del 1288 e 1289. Dante ringiovanisce le vittime, in realtà in parte adulte, per rendere la crudeltà più evidente, e maledice Pisa.",
+  "pena": "Sono immersi nel ghiaccio fino al collo.",
+  "contrappasso": "La fame inflitta a Ugolino diventa la fame con cui divora il suo nemico.",
+  "personaggi": [
+   {
+    "nome": "Ugolino della Gherardesca",
+    "chi": "conte e signore di Pisa, morto nel 1289"
+   },
+   {
+    "nome": "Ruggieri degli Ubaldini",
+    "chi": "arcivescovo di Pisa"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ha alzato la bocca da quel cranio e se l’è pulita sui capelli, prima di parlarmi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Voleva che tu capissi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "I figli gli hanno chiesto aiuto, e lui è rimasto zitto per non spaventarli. Due giorni zitto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la cosa che non si perdona."
+   },
+   {
+    "voce": "Dante",
+    "testo": "L’ultima frase non l’ho capita. O l’ho capita in due modi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lasciala com’è. Ci sono frasi che chi le dice non ha il coraggio di finire."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "tolomea",
+  "luogo": "Cocito, Tolomea",
+  "titolo": "Anime all’inferno, corpi nel mondo",
+  "canti": [
+   33
+  ],
+  "brano": {
+   "canto": 33,
+   "da": 91,
+   "a": 99
+  },
+  "parafrasi": "Passammo oltre, dove il gelo avvolge ruvidamente altra gente, non china ma distesa sulla schiena. Il pianto stesso impedisce di piangere: il dolore, trovando un ostacolo sugli occhi, torna dentro e aumenta l’angoscia, perché le prime lacrime fanno un groppo e, come visiere di cristallo, riempiono tutta la cavità sotto le ciglia.",
+  "essenziale": "Qui sta chi ha tradito gli ospiti. Frate Alberigo spiega un caso unico: l’anima precipita appena commesso il tradimento, mentre un demonio continua a muovere il corpo sulla terra.",
+  "approfondimento": "È un’invenzione audace, difficile da conciliare con la dottrina, perché esclude il pentimento prima della morte. Serve però a Dante per condannare persone ancora vive, come Branca Doria. Alberigo chiede che gli siano tolte le lacrime gelate dagli occhi; Dante lo promette con parole ambigue e poi non lo fa. Molti lettori si domandano se in quel momento il poeta non si comporti come il luogo in cui si trova.",
+  "pena": "Stanno supini nel ghiaccio, con le lacrime gelate sugli occhi.",
+  "contrappasso": "Chiusero il cuore a chi si era affidato a loro: ora non possono nemmeno sfogare il pianto.",
+  "personaggi": [
+   {
+    "nome": "Frate Alberigo",
+    "chi": "fece uccidere i parenti a un banchetto a Faenza, nel 1285"
+   },
+   {
+    "nome": "Branca Doria",
+    "chi": "genovese, ancora vivo nel 1300"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Gli avevo promesso di togliergli il ghiaccio dagli occhi. Non l’ho fatto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ho notato."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha detto che uno è già qui con l’anima, mentre il suo corpo su a Genova mangia, dorme e si veste."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E questo ti spaventa più del resto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sì. Significa che potrei averci cenato insieme."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Tienilo a mente, e tieni a mente anche la promessa che non hai mantenuto. Il freddo di questo posto entra in tutti."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "giudecca",
+  "luogo": "Lucifero",
+  "titolo": "L’imperatore del dolore",
+  "canti": [
+   34
+  ],
+  "brano": {
+   "canto": 34,
+   "da": 28,
+   "a": 39
+  },
+  "parafrasi": "L’imperatore del regno del dolore usciva dal ghiaccio da metà petto in su. C’è meno differenza tra me e un gigante che tra i giganti e le sue braccia: immagina quanto sia grande il tutto. Se fu tanto bello quanto ora è brutto, e si ribellò al suo creatore, è giusto che da lui venga ogni male. Che meraviglia provai vedendo tre facce sulla sua testa! Quella davanti era rossa.",
+  "essenziale": "Al centro della Terra sta Lucifero, con tre facce e sei ali: è il loro vento a gelare il lago. In ogni bocca maciulla un traditore: Giuda, Bruto e Cassio. Non parla e non tenta nessuno. Il male, in fondo, è una macchina.",
+  "approfondimento": "Le tre facce, rossa, giallastra e nera, sono la parodia della Trinità. Accanto a Giuda ci sono i due uccisori di Cesare: per Dante Chiesa e Impero sono le due guide volute da Dio, e tradirle è la colpa peggiore. L’assenza di dialogo è deliberata: dopo tanti dannati eloquenti, chi ha causato tutto è ridotto a un corpo che piange e mastica.",
+  "pena": "I traditori dei benefattori sono interamente coperti dal ghiaccio; i tre peggiori sono nelle bocche di Lucifero.",
+  "contrappasso": "Chi volle salire sopra Dio è nel punto più lontano da lui, su cui grava ogni peso.",
+  "personaggi": [
+   {
+    "nome": "Lucifero",
+    "chi": "l’angelo più bello, ribellatosi a Dio; detto anche Dite"
+   },
+   {
+    "nome": "Giuda, Bruto e Cassio",
+    "chi": "traditori di Cristo e di Cesare"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Non sono morto e non sono rimasto vivo. Non so dirlo meglio."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non serve dirlo meglio."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi aspettavo che parlasse. Che tentasse almeno di convincerci."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non ha più niente da dire a nessuno. Batte le ali per liberarsi, e il vento delle ali gela il lago che lo tiene fermo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Allora è lui stesso che si imprigiona."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Da sempre. Adesso aggrappati al mio collo. Dobbiamo andarcene, e l’unica strada è lui."
+   }
+  ]
+ },
+ {
+  "cantica": "inferno",
+  "guida": "Virgilio",
+  "id": "burella",
+  "luogo": "Natural burella",
+  "titolo": "A riveder le stelle",
+  "canti": [
+   34
+  ],
+  "brano": {
+   "canto": 34,
+   "da": 133,
+   "a": 139
+  },
+  "parafrasi": "Io e la mia guida entrammo in quel cammino nascosto per tornare nel mondo luminoso e, senza pensare a riposarci, salimmo, lui davanti e io dietro, finché attraverso un’apertura rotonda vidi le cose belle che il cielo porta. E di lì uscimmo a rivedere le stelle.",
+  "essenziale": "Virgilio, con Dante aggrappato a sé, scende lungo il pelo di Lucifero. All’altezza dell’anca si capovolge e comincia a salire: hanno superato il centro della Terra. Una galleria li porta all’altro emisfero.",
+  "approfondimento": "Per Dante il centro della Terra è il punto «al qual si traggon d’ogne parte i pesi»: oltre quel punto l’alto e il basso si scambiano. È per questo che, da qui in avanti, la mappa si capovolge. Virgilio spiega anche la geografia: cadendo dal cielo, Lucifero fece ritirare le terre, e quelle che lo evitarono formarono la montagna del Purgatorio. Tutte e tre le cantiche finiscono con la parola “stelle”.",
+  "personaggi": [
+   {
+    "nome": "Virgilio",
+    "chi": "in questa tappa porta Dante di peso: è lo sforzo fisico più grande del viaggio"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Perché ha le gambe in aria? Un momento fa stava dritto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Sta come stava. Sei tu che hai cambiato verso: abbiamo passato il centro."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ti sentivo ansimare. Pensavo che stessimo tornando indietro."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Era il punto più pesante del mondo, e ti portavo in braccio."
+   },
+   {
+    "voce": "Dante",
+    "testo": "C’è un ruscello, da qualche parte. Si sente solo il rumore."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Seguilo. Scende da dove andiamo noi. Tra poco vedrai un buco tondo, e dentro qualcosa che ti è mancato."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "spiaggia",
+  "luogo": "Spiaggia",
+  "titolo": "Il colore dell’alba",
+  "canti": [
+   1,
+   2
+  ],
+  "brano": {
+   "canto": 1,
+   "da": 13,
+   "a": 21
+  },
+  "parafrasi": "Il dolce colore dello zaffiro d’oriente, che si raccoglieva nell’aspetto limpido dell’aria, pura fino all’orizzonte, ridiede gioia ai miei occhi appena uscii dall’aria morta che mi aveva rattristato lo sguardo e il cuore. Il bel pianeta che invita ad amare faceva sorridere tutto l’oriente, nascondendo con la sua luce i Pesci che lo accompagnavano.",
+  "essenziale": "Sulla riva dell’isola, prima dell’alba, li ferma Catone, custode del Purgatorio. Virgilio lava il viso a Dante con la rugiada e lo cinge con un giunco. Un angelo sbarca le anime; tra loro c’è Casella, un amico musicista.",
+  "approfondimento": "Catone era pagano, suicida e avversario di Cesare: tre motivi per stare all’inferno. Dante lo mette invece a guardia della salvezza, perché scelse la morte per non perdere la libertà: «libertà va cercando, ch’è sì cara, / come sa chi per lei vita rifiuta». Casella canta una canzone di Dante e tutti si fermano ad ascoltare, finché Catone li rimprovera: anche l’arte può far dimenticare il cammino.",
+  "personaggi": [
+   {
+    "nome": "Catone Uticense",
+    "chi": "uomo politico romano, si uccise a Utica nel 46 a.C."
+   },
+   {
+    "nome": "Casella",
+    "chi": "musicista e amico di Dante"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "È strano. Mi hai lavato il viso e mi sento più leggero, eppure non è cambiato niente."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È cambiata l’aria. Laggiù nessuno aspettava il mattino, perché non ne sarebbe arrivato un altro."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Il vecchio ti ha messo in soggezione. Non ti ho mai visto abbassare così gli occhi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Quell’uomo e io veniamo dallo stesso luogo. Lui ne è uscito."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E tu?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Guarda il giunco: ne ho strappato uno ed è ricresciuto subito. Qui ciò che si dà non manca. Andiamo, finché è presto."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "manfredi",
+  "luogo": "Scomunicati",
+  "titolo": "Manfredi sorride",
+  "canti": [
+   3
+  ],
+  "brano": {
+   "canto": 3,
+   "da": 103,
+   "a": 123
+  },
+  "parafrasi": "Uno di loro cominciò: “Chiunque tu sia, guarda se mi hai mai visto nel mondo”. Era biondo, bello e di aspetto nobile, ma un colpo gli aveva diviso un sopracciglio. Quando risposi di no, mi mostrò una ferita sul petto e sorridendo disse: “Sono Manfredi, nipote dell’imperatrice Costanza. Quando torni, di’ la verità a mia figlia. Dopo che ebbi il corpo trafitto da due colpi mortali, mi affidai piangendo a chi perdona volentieri. I miei peccati furono orribili, ma la bontà infinita ha braccia così grandi che accoglie ciò che si rivolge a lei”.",
+  "essenziale": "Ai piedi della montagna, nell’antipurgatorio, aspettano gli scomunicati che si pentirono in fin di vita. Manfredi di Svevia, morto in battaglia a Benevento, è salvo malgrado la condanna della Chiesa.",
+  "approfondimento": "La scomunica non decide la sorte eterna: basta un pentimento all’ultimo istante. È una posizione teologicamente corretta ma politicamente esplosiva, perché Manfredi era il nemico dei papi, che ne avevano fatto disseppellire il corpo. Deve attendere trenta volte il tempo vissuto da scomunicato, salvo che le preghiere dei vivi abbrevino l’attesa: nel Purgatorio, a differenza dell’inferno, i vivi possono aiutare i morti.",
+  "pena": "Attendono ai piedi del monte trenta volte la durata della loro scomunica.",
+  "personaggi": [
+   {
+    "nome": "Manfredi",
+    "chi": "re di Sicilia, figlio di Federico II, morto a Benevento nel 1266"
+   }
+  ],
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Per terra c’è solo la mia ombra. Ho creduto che te ne fossi andato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Il corpo con cui facevo ombra è sepolto a Napoli. Ma sono qui."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quel re sorrideva, mentre mi mostrava le ferite."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo hanno scomunicato, disseppellito e lasciato alla pioggia. E si è salvato lo stesso. Sorriderei anch’io."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Vuole che lo dica a sua figlia."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ricordatene. Quassù le preghiere accorciano la strada: è la prima cosa che da vivi potete ancora fare per noi."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "belacqua",
+  "luogo": "Pigri a pentirsi",
+  "titolo": "Belacqua",
+  "canti": [
+   4
+  ],
+  "brano": {
+   "canto": 4,
+   "da": 106,
+   "a": 114
+  },
+  "parafrasi": "Uno di loro, che mi sembrava stanco, sedeva abbracciandosi le ginocchia, con il viso basso in mezzo. “Mio signore”, dissi, “guarda quello: è più indolente che se la pigrizia fosse sua sorella”. Allora si voltò appena, muovendo solo lo sguardo sopra la coscia, e disse: “E allora vai su tu, che sei così bravo!”.",
+  "essenziale": "La salita è ripida e Dante è senza fiato. Dietro un masso trovano chi in vita rimandò sempre il pentimento. Belacqua, un amico fiorentino, lo prende in giro senza alzare la testa, e riesce a farlo sorridere.",
+  "approfondimento": "Virgilio ha appena spiegato una legge della montagna: è dura all’inizio e diventa più leggera man mano che si sale. Belacqua oppone la saggezza dei pigri: a che serve salire, se l’angelo non lo farà entrare prima del tempo? La battuta ha avuto lunga fortuna: Samuel Beckett diede il nome Belacqua al protagonista dei suoi primi racconti.",
+  "pena": "Attendono fuori dalla porta tanto tempo quanto vissero.",
+  "contrappasso": "Fecero aspettare Dio: ora aspettano loro.",
+  "personaggi": [
+   {
+    "nome": "Belacqua",
+    "chi": "per gli antichi commentatori un liutaio fiorentino, amico di Dante"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Quanto manca? Non vedo la cima."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Questa montagna è dura solo all’inizio. Più si sale e meno pesa. Quando ti sembrerà di scendere un fiume in barca, saremo arrivati."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quello laggiù dice che prima di allora avrò voglia di sedermi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo conosci?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "È un mio amico. Costruiva liuti e non si alzava mai prima di mezzogiorno. Sono contento di trovarlo qui."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Si vede. È la prima volta, da quando ti accompagno, che ridi. Adesso però vieni: il sole è già alto."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "pia",
+  "luogo": "Morti di morte violenta",
+  "titolo": "La Pia",
+  "canti": [
+   5
+  ],
+  "brano": {
+   "canto": 5,
+   "da": 130,
+   "a": 136
+  },
+  "parafrasi": "“Quando sarai tornato nel mondo e ti sarai riposato del lungo viaggio”, disse il terzo spirito dopo il secondo, “ricordati di me, che sono la Pia. Siena mi fece, la Maremma mi disfece: lo sa colui che prima mi aveva sposata, mettendomi al dito il suo anello”.",
+  "essenziale": "Tre persone uccise con violenza raccontano la propria fine. L’ultima è la Pia: sette versi in tutto, senza un’accusa esplicita. Chiede solo di essere ricordata, e solo dopo che Dante si sarà riposato.",
+  "approfondimento": "È l’unica anima del poema che si preoccupa della stanchezza di Dante. L’identificazione tradizionale con Pia dei Tolomei, fatta uccidere dal marito Nello Pannocchieschi, non è certa. Prima di lei parla Buonconte da Montefeltro, morto a Campaldino, battaglia a cui Dante aveva partecipato sul fronte opposto: una lacrima lo salvò, mentre il padre Guido è nell’inferno malgrado l’assoluzione di un papa.",
+  "pena": "Attendono nell’antipurgatorio, cantando il Miserere.",
+  "personaggi": [
+   {
+    "nome": "La Pia",
+    "chi": "gentildonna senese"
+   },
+   {
+    "nome": "Buonconte da Montefeltro",
+    "chi": "capo ghibellino, morto nel 1289; il corpo non fu ritrovato"
+   }
+  ],
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi ha chiesto di ricordarla. Dopo, ha detto. Quando mi sarò riposato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Tutti gli altri avevano fretta."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Non ha accusato nessuno. Ha detto soltanto che lui lo sa."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È bastato."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quel soldato invece si è salvato per una lacrima. Il diavolo era furioso."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Una lacrima arrivata in tempo pesa più di una vita di calcoli. Suo padre, con tutta la sua astuzia, non ne ha avuta una così."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "sordello",
+  "luogo": "Sordello",
+  "titolo": "Due mantovani",
+  "canti": [
+   6,
+   7
+  ],
+  "brano": {
+   "canto": 6,
+   "da": 70,
+   "a": 78
+  },
+  "parafrasi": "Ci chiese della nostra patria e della nostra vita. La mia guida cominciò: “Mantova…”, e l’ombra, fino ad allora chiusa in sé, si alzò verso di lui dicendo: “O mantovano, io sono Sordello, della tua terra!”. E si abbracciavano. Ahi Italia serva, casa del dolore, nave senza timoniere in una grande tempesta, non signora di province ma bordello!",
+  "essenziale": "Una sola parola, il nome della città, basta perché due sconosciuti si abbraccino. Dante interrompe il racconto e scaglia un’invettiva contro l’Italia, dove si combattono perfino coloro che vivono dentro le stesse mura.",
+  "approfondimento": "Virgilio e Sordello sono separati da tredici secoli, ma condividono Mantova. È il secondo dei canti sesti politici. L’invettiva accusa insieme i principi, la Chiesa e l’imperatore Alberto d’Asburgo, che non scende in Italia. Sordello insegna poi una regola del Purgatorio: di notte non si può salire. Senza la luce, cioè senza la grazia, la volontà resta ma non basta.",
+  "personaggi": [
+   {
+    "nome": "Sordello",
+    "chi": "trovatore di Goito, presso Mantova, vissuto nel XIII secolo; scriveva in provenzale"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Hai detto solo Mantova. Non hai nemmeno finito la frase."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Non è servito."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Se ne stava lì come un leone, e un attimo dopo eravate abbracciati. Lui non sapeva neanche chi fossi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Sapeva da dove venivo. Dopo tanti secoli non credevo che contasse ancora."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Da noi, tra le stesse mura, ci si odia da una strada all’altra."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo hai detto con molta forza. Speriamo che ti leggano a casa tua, prima che altrove."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "valletta",
+  "luogo": "Valletta dei principi",
+  "titolo": "L’ora della nostalgia",
+  "canti": [
+   7,
+   8
+  ],
+  "brano": {
+   "canto": 8,
+   "da": 1,
+   "a": 9
+  },
+  "parafrasi": "Era già l’ora che rivolge il pensiero dei naviganti verso casa e intenerisce il loro cuore, il giorno in cui hanno detto addio ai cari amici; l’ora che punge d’amore chi è appena partito, se sente da lontano una campana che sembra piangere il giorno che muore. Smisi di ascoltare e guardai un’anima che si era alzata e chiedeva silenzio con la mano.",
+  "essenziale": "In una valle fiorita siedono i sovrani che trascurarono l’anima per le cure del governo. Nemici in vita, ora cantano insieme. Al tramonto due angeli con spade spuntate cacciano un serpente.",
+  "approfondimento": "I versi iniziali sono tra i più noti del poema e parlano dell’esilio senza nominarlo. Dante ritrova Nino Visconti, giudice di Gallura, e Corrado Malaspina, al quale promette gratitudine: nel 1306 sarà davvero ospite della sua famiglia, in Lunigiana. Le spade senza punta indicano una difesa che non vuole uccidere.",
+  "pena": "Attendono, esposti ogni sera alla tentazione del serpente.",
+  "personaggi": [
+   {
+    "nome": "Nino Visconti",
+    "chi": "giudice di Gallura, amico di Dante"
+   },
+   {
+    "nome": "Corrado Malaspina",
+    "chi": "signore della Lunigiana"
+   }
+  ],
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "A quest’ora, chi è in viaggio pensa a chi ha salutato la mattina."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E tu a chi pensi?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "A nessuno in particolare. A una campana."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Guarda quei re. Si sono fatti guerra tutta la vita, e adesso uno intona e l’altro gli va dietro."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Uno di loro mi ha detto che la sua famiglia mi accoglierà, un giorno. Come se dovessi averne bisogno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Le spade degli angeli non hanno la punta, l’hai notato? Qui anche le brutte notizie arrivano così."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "porta-purgatorio",
+  "luogo": "Porta del Purgatorio",
+  "titolo": "Tre gradini e sette lettere",
+  "canti": [
+   9
+  ],
+  "brano": {
+   "canto": 9,
+   "da": 94,
+   "a": 105
+  },
+  "parafrasi": "Il primo gradino era di marmo bianco, così lucido che mi ci specchiai com’ero. Il secondo era più scuro del nero, di pietra ruvida e bruciata, spaccata per lungo e per largo. Il terzo, massiccio sopra gli altri, mi sembrava porfido, fiammeggiante come sangue che zampilla da una vena. Su questo teneva i piedi l’angelo di Dio, seduto sulla soglia che pareva di diamante.",
+  "essenziale": "Nel sonno Dante è portato in alto da santa Lucia. Davanti alla porta un angelo gli incide sulla fronte sette P con la punta della spada: ne sarà cancellata una a ogni cornice. Chi entra non deve voltarsi indietro.",
+  "approfondimento": "I tre gradini rappresentano le parti della confessione: riconoscere sé stessi, spezzare la durezza del cuore, riparare con l’ardore. La porta stride sui cardini perché si apre di rado. Il confronto con quella dell’inferno è voluto: là la porta è spalancata, senza guardiano e senza serratura; qui è stretta, custodita e chiusa a chiave.",
+  "personaggi": [
+   {
+    "nome": "L’angelo portiere",
+    "chi": "custode delle chiavi d’oro e d’argento affidate da san Pietro"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ho sognato un’aquila che mi portava nel fuoco. Mi sono svegliato qui, molto più in alto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Una donna è venuta a prenderti mentre dormivi. Io ho seguito i suoi passi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha inciso sette lettere sulla fronte. Bruciano un po’."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Se ne andranno una alla volta. Quella che pesa di più è la prima."
+   },
+   {
+    "voce": "Dante",
+    "testo": "I cardini hanno urlato."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Si aprono poco. E non voltarti, adesso: è l’unica regola, ma vale per tutto."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "superbi",
+  "luogo": "Cornice I, superbi",
+  "titolo": "La gloria come vento",
+  "canti": [
+   10,
+   11,
+   12
+  ],
+  "brano": {
+   "canto": 11,
+   "da": 91,
+   "a": 102
+  },
+  "parafrasi": "Vana gloria delle capacità umane! Dura poco il verde sulla cima, se non arrivano tempi più rozzi. Cimabue credette di dominare nella pittura, e ora la fama è di Giotto, tanto che la sua si è oscurata. Così un Guido ha tolto all’altro la gloria della lingua, e forse è già nato chi li caccerà entrambi dal nido. La fama nel mondo non è che un soffio di vento, che viene ora di qua e ora di là, e cambia nome perché cambia direzione.",
+  "essenziale": "I superbi camminano schiacciati da massi, recitando il Padre nostro. Nella parete sono scolpiti esempi di umiltà così veri che le figure sembrano parlare. Il miniatore Oderisi spiega a Dante quanto duri poco la fama.",
+  "approfondimento": "Il canto XI è uno dei primi documenti sulla fama di Giotto. Chi caccerà i due Guidi, Guinizzelli e Cavalcanti, è quasi certamente Dante stesso: lo suggerisce proprio nella cornice dell’umiltà. Più avanti ammetterà che questo è il peccato che teme di più. È anche l’unica cornice in cui cammina curvo accanto alle anime, come se scontasse già la sua parte.",
+  "pena": "Portano sulla schiena massi che li piegano fino a terra.",
+  "contrappasso": "Tennero la testa alta: ora sono costretti a guardare il suolo.",
+  "personaggi": [
+   {
+    "nome": "Oderisi da Gubbio",
+    "chi": "miniatore, morto intorno al 1299"
+   },
+   {
+    "nome": "Provenzan Salvani",
+    "chi": "capo ghibellino senese che si umiliò a chiedere denaro per un amico"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Camminavo piegato anch’io, accanto a loro, per sentirli parlare."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Solo per sentirli?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "No. Un miniatore mi ha detto che la fama è un colpo di vento, e io intanto contavo quanti poeti venivano prima di me."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E a che numero eri arrivato?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "È una cornice in cui tornerò, credo. E non di passaggio."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Raddrizza la schiena, adesso, ma tieni bassi i pensieri. Passati la mano sulla fronte: ne manca una."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "invidiosi",
+  "luogo": "Cornice II, invidiosi",
+  "titolo": "Gli occhi cuciti",
+  "canti": [
+   13,
+   14
+  ],
+  "brano": {
+   "canto": 13,
+   "da": 67,
+   "a": 72
+  },
+  "parafrasi": "E come ai ciechi non arriva il sole, così alle ombre di cui parlo la luce del cielo non vuole donarsi: a tutte un filo di ferro fora e cuce le palpebre, come si fa allo sparviero selvatico perché non sta quieto.",
+  "essenziale": "Vestiti di panno ruvido, color della pietra, gli invidiosi siedono appoggiati l’uno all’altro come mendicanti ciechi. Voci invisibili volano nell’aria gridando esempi di generosità.",
+  "approfondimento": "L’invidia, dal latino “in-videre”, guardare male, è un peccato degli occhi: perciò gli occhi sono cuciti. Sapia di Siena racconta di aver gioito per la sconfitta dei propri concittadini. Il sostegno reciproco è parte della cura: chi soffriva del bene altrui impara ad appoggiarsi agli altri. Dante, che li vede senza essere visto, se ne sente quasi in colpa.",
+  "pena": "Hanno le palpebre cucite con filo di ferro e si sorreggono a vicenda.",
+  "contrappasso": "Guardarono con rancore la fortuna degli altri: ora non possono guardare.",
+  "personaggi": [
+   {
+    "nome": "Sapia",
+    "chi": "nobildonna senese, zia di Provenzan Salvani"
+   },
+   {
+    "nome": "Guido del Duca",
+    "chi": "gentiluomo di Romagna"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi sembrava scortese guardarli, visto che loro non potevano guardare me."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Allora parla. Brevemente, e di cose che servano."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Una donna di Siena mi ha detto di essere stata più felice del male degli altri che del proprio bene."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È la definizione più esatta che io abbia sentito."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Si reggono l’uno con la spalla dell’altro. Come i ciechi davanti alle chiese."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Una volta avrebbero guardato quanto riceveva il vicino. Adesso sentono solo che è lì, e che non cadono."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "iracondi",
+  "luogo": "Cornice III, iracondi",
+  "titolo": "Il fumo e il libero arbitrio",
+  "canti": [
+   15,
+   16,
+   17
+  ],
+  "brano": {
+   "canto": 16,
+   "da": 67,
+   "a": 81
+  },
+  "parafrasi": "Voi vivi attribuite ogni causa al cielo, come se muovesse tutto per necessità. Se fosse così, sarebbe distrutto il libero arbitrio, e non sarebbe giusto premiare il bene e punire il male. Il cielo avvia le vostre inclinazioni, non tutte; ma anche se fossero tutte, avete un lume per distinguere il bene dal male e una volontà libera, che all’inizio fatica ma poi vince, se è ben nutrita. Siete soggetti, liberi, a una forza più grande e migliore, che crea in voi la mente, su cui i cieli non hanno potere.",
+  "essenziale": "In un fumo nero e irritante Dante avanza tenendosi alla spalla di Virgilio. Qui Marco Lombardo gli spiega perché il mondo va male: non per colpa delle stelle, ma delle scelte umane e di chi dovrebbe guidare e non lo fa.",
+  "approfondimento": "Siamo nel canto cinquantesimo su cento, il cuore del poema, e il tema è la libertà. Non è un caso. Marco aggiunge una diagnosi politica: Roma aveva due soli, il papa e l’imperatore, che mostravano due strade; da quando uno ha spento l’altro, unendo spada e pastorale, nessuno dei due teme più l’altro. Subito dopo Virgilio spiegherà che ogni virtù e ogni vizio nascono dall’amore, ben diretto o deviato.",
+  "pena": "Camminano in un fumo denso che acceca e punge gli occhi.",
+  "contrappasso": "L’ira offusca il giudizio: ora il fumo offusca la vista.",
+  "personaggi": [
+   {
+    "nome": "Marco Lombardo",
+    "chi": "uomo di corte del XIII secolo, di cui si hanno poche notizie"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Non vedo niente. Tienimi."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Hai già la mano sulla mia spalla. Non staccarti e non correre."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quel lombardo era quasi offeso. Gli ho chiesto se la colpa è delle stelle."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E lui?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ha sospirato. Ha detto che siamo ciechi, e che le stelle ci spingono ma non ci portano."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Bene. Allora sai con chi prendertela, quando le cose vanno male. È scomodo, ma è l’unica buona notizia che c’è."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "accidiosi",
+  "luogo": "Cornice IV, accidiosi",
+  "titolo": "La corsa contro il tempo perduto",
+  "canti": [
+   18
+  ],
+  "brano": {
+   "canto": 18,
+   "da": 97,
+   "a": 105
+  },
+  "parafrasi": "Presto ci furono addosso, perché tutta quella grande schiera correva; due, davanti, gridavano piangendo: “Maria corse in fretta verso la montagna, e Cesare, per sottomettere Lerida, colpì Marsiglia e poi corse in Spagna”. “Presto, presto, non si perda tempo per poco amore”, gridavano gli altri dietro, “perché l’impegno nel bene fa rifiorire la grazia”.",
+  "essenziale": "È notte. Mentre Dante sta per addormentarsi, una folla di anime gli passa accanto di corsa: sono gli accidiosi, che non possono fermarsi nemmeno per parlare. È una delle cornici più brevi.",
+  "approfondimento": "L’accidia è un amore troppo debole per il bene, e la cura è la fretta. Anche il ritmo dei versi accelera: tutto si svolge in poche decine di righe. Nello stesso canto Virgilio completa la lezione sull’amore: l’inclinazione è naturale, ma sta a noi assecondarla o trattenerla. E ammette un limite: ciò che riguarda la fede lo spiegherà Beatrice.",
+  "pena": "Corrono senza sosta, gridando esempi di sollecitudine.",
+  "contrappasso": "Furono lenti nel bene: ora non possono rallentare.",
+  "personaggi": [
+   {
+    "nome": "L’abate di San Zeno",
+    "chi": "religioso di Verona al tempo di Federico Barbarossa"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Correvano così forte che la risposta me l’hanno data da lontano."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Si scusano, se sembra maleducazione. Non possono fermarsi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Stavi spiegando l’amore, e io stavo per addormentarmi. Non per colpa tua."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "È notte, e abbiamo camminato molto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Hai detto che l’inclinazione non dipende da noi, ma il consenso sì. E poi?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E poi basta, da parte mia. Fin qui arriva la ragione. Il resto chiedilo a Beatrice, lei lo saprà dire."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "avari-purgatorio",
+  "luogo": "Cornice V, avari e prodighi",
+  "titolo": "Con il viso a terra",
+  "canti": [
+   19,
+   20,
+   21,
+   22
+  ],
+  "brano": {
+   "canto": 19,
+   "da": 115,
+   "a": 123
+  },
+  "parafrasi": "Ciò che fa l’avarizia si vede qui, nella pena delle anime rivolte a terra; e il monte non ne ha una più amara. Come i nostri occhi non si alzarono verso l’alto, fissi sulle cose terrene, così la giustizia qui li ha abbassati al suolo. Come l’avarizia spense il nostro amore per ogni bene, così la giustizia ci tiene qui stretti.",
+  "essenziale": "Bocconi, legati mani e piedi, gli avari piangono a terra: tra loro un papa e un re di Francia. Un terremoto scuote il monte: un’anima ha finito la sua pena. È il poeta latino Stazio, che si unisce ai due viaggiatori.",
+  "approfondimento": "Stazio racconta di essere diventato poeta grazie all’Eneide e cristiano grazie a un verso delle Bucoliche, senza sapere che Virgilio è lì davanti. Dante sorride, la verità viene fuori e Stazio cerca di abbracciargli i piedi. È uno dei momenti più teneri e più amari del poema: Virgilio ha fatto luce a chi lo seguiva, ma non a sé stesso. La conversione di Stazio è un’invenzione di Dante.",
+  "pena": "Stanno distesi a faccia in giù, legati.",
+  "contrappasso": "Guardarono solo i beni terreni: ora hanno solo la terra davanti agli occhi.",
+  "personaggi": [
+   {
+    "nome": "Adriano V",
+    "chi": "papa per poco più di un mese nel 1276"
+   },
+   {
+    "nome": "Ugo Capeto",
+    "chi": "capostipite dei re di Francia, che condanna i propri discendenti"
+   },
+   {
+    "nome": "Stazio",
+    "chi": "poeta latino del I secolo, autore della Tebaide"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi hai fatto segno di tacere, e io ho sorriso. È più forte di me."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Se n’è accorto subito. È un poeta, guarda le facce."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Diceva che avrebbe accettato un anno in più di pena, pur di averti conosciuto. E tu eri lì."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Voleva abbracciarmi i piedi. Gli ho detto di non farlo: siamo ombre tutti e due."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Si è salvato leggendo un tuo verso."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Sì. Camminavo di notte col lume dietro la schiena. A me non serviva, ma è bello sapere che qualcuno ci vedeva."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "golosi-purgatorio",
+  "luogo": "Cornice VI, golosi",
+  "titolo": "Il dolce stil novo",
+  "canti": [
+   22,
+   23,
+   24
+  ],
+  "brano": {
+   "canto": 24,
+   "da": 49,
+   "a": 57
+  },
+  "parafrasi": "“Ma dimmi se vedo qui colui che inventò le nuove rime, cominciando Donne ch’avete intelletto d’amore”. E io: “Io sono uno che, quando Amore mi ispira, prende nota, e come lui detta dentro così scrivo”. “Fratello”, disse, “ora vedo il nodo che trattenne il Notaro, Guittone e me al di qua del dolce stile nuovo che sento”.",
+  "essenziale": "Magrissimi, i golosi girano attorno ad alberi carichi di frutti che non possono toccare. Dante ritrova l’amico Forese Donati, riconosciuto solo dalla voce, e il poeta Bonagiunta, che gli chiede della sua poesia.",
+  "approfondimento": "L’espressione “dolce stil novo”, usata oggi in tutti i manuali per la poesia di Guinizzelli, Cavalcanti e del giovane Dante, nasce in questi versi. La scena con Forese è anche una riconciliazione: anni prima i due si erano scambiati sonetti ingiuriosi, e qui Dante ne ripara gli insulti lodando la vedova Nella, le cui preghiere hanno abbreviato la pena del marito.",
+  "pena": "Soffrono fame e sete davanti a frutti profumati e acqua limpida.",
+  "contrappasso": "Cedettero alla gola: ora sono così scavati che nel volto si legge la parola “omo”.",
+  "personaggi": [
+   {
+    "nome": "Forese Donati",
+    "chi": "amico di Dante, morto nel 1296"
+   },
+   {
+    "nome": "Bonagiunta Orbicciani",
+    "chi": "poeta lucchese della generazione precedente"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Non l’avevo riconosciuto. Era il mio amico, e gli si leggevano le ossa della faccia."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Poi ha parlato."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sì. Da giovani ci siamo scritti cose orribili, lui e io, per ridere. Su sua moglie, anche. E lui è qui grazie a lei."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Gliel’hai detto?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Gli ho detto che mi pesa ricordare com’eravamo. Mi ha chiesto quando ci rivedremo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E tu che cosa hai risposto?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Che non so quanto vivrò. Ma che non mi dispiacerà arrivare."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "lussuriosi-purgatorio",
+  "luogo": "Cornice VII, lussuriosi",
+  "titolo": "Poeti nel fuoco",
+  "canti": [
+   25,
+   26
+  ],
+  "brano": {
+   "canto": 26,
+   "da": 139,
+   "a": 148
+  },
+  "parafrasi": "Cominciò a dire volentieri: “Mi piace tanto la vostra cortese domanda, che non posso né voglio nascondermi. Io sono Arnaut, che piango e vado cantando; vedo con dolore la follia passata e vedo con gioia, davanti a me, il giorno che spero. Ora vi prego, per quella forza che vi guida in cima alla scala, ricordatevi a tempo del mio dolore”. Poi si nascose nel fuoco che li purifica.",
+  "essenziale": "Sull’ultima cornice le anime camminano dentro le fiamme e si salutano con un bacio rapido. Dante incontra Guido Guinizzelli, che chiama padre suo e dei poeti d’amore, e il trovatore Arnaut Daniel.",
+  "approfondimento": "Arnaut parla nella sua lingua, l’occitano: sono gli unici versi del poema messi in bocca a un personaggio in un volgare straniero. Guinizzelli lo indica come miglior fabbro del parlar materno: Thomas Stearns Eliot riprenderà la formula per dedicare La terra desolata a Ezra Pound. I poeti d’amore si purificano nell’elemento che avevano cantato come metafora.",
+  "pena": "Camminano nel fuoco, divisi in due schiere che procedono in direzioni opposte.",
+  "contrappasso": "Arsero di passione: ora un altro fuoco li affina.",
+  "personaggi": [
+   {
+    "nome": "Guido Guinizzelli",
+    "chi": "poeta bolognese, iniziatore dello stilnovo, morto nel 1276"
+   },
+   {
+    "nome": "Arnaut Daniel",
+    "chi": "trovatore provenzale del XII secolo"
+   }
+  ],
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Lo guardavo e non riuscivo a parlare. Quello che so sui versi d’amore l’ho imparato da lui."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Potevi avvicinarti."
+   },
+   {
+    "voce": "Dante",
+    "testo": "C’era il fuoco. Però gliel’ho detto: finché si parlerà la nostra lingua, il suo inchiostro sarà caro a qualcuno."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "E lui ha indicato un altro, più bravo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sì. Si è fatto da parte come si fa a tavola, per lasciare il posto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Una volta avrebbero discusso per anni su chi fosse il primo. Vedi che questo fuoco serve a qualcosa."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "congedo",
+  "luogo": "Muro di fuoco",
+  "titolo": "Le ultime parole di Virgilio",
+  "canti": [
+   27
+  ],
+  "brano": {
+   "canto": 27,
+   "da": 127,
+   "a": 142
+  },
+  "parafrasi": "“Hai visto, figlio, il fuoco temporaneo e quello eterno, e sei arrivato dove io, da solo, non vedo più oltre. Ti ho portato fin qui con ingegno e con arte; ora prendi per guida il tuo desiderio: sei fuori dalle vie ripide e strette. Vedi il sole, l’erba, i fiori e gli alberi che qui la terra produce da sola. Finché arrivano gli occhi belli che piangendo mi fecero venire da te, puoi sederti o camminare. Non aspettare più le mie parole: il tuo arbitrio è libero, diritto e sano, e sarebbe un errore non seguirlo. Perciò ti incorono signore di te stesso”.",
+  "essenziale": "Per uscire dall’ultima cornice bisogna attraversare le fiamme. Dante si blocca; lo convince soltanto il nome di Beatrice. Al mattino, in cima alla scala, Virgilio gli dice che il suo compito è finito.",
+  "approfondimento": "Il viaggio era cominciato con un uomo incapace di scegliere la strada; ora la sua volontà è guarita e può farne la propria guida. È il traguardo della ragione: rendere qualcuno autonomo. Virgilio non parlerà più. Resterà ancora per due canti, in silenzio, camminando dietro al suo allievo, e il lettore si accorgerà della sua assenza insieme a Dante.",
+  "personaggi": [
+   {
+    "nome": "Virgilio",
+    "chi": "qui conclude il suo insegnamento"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Per rinfrescarmi mi sarei buttato nel vetro fuso. Sono entrato nel fuoco solo perché hai detto il suo nome."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Lo so. Ho sorriso, come si fa con un bambino che si convince con una mela."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Perché mi parli come se stessi finendo?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Perché da qui in avanti io non distinguo più niente. Ti ho portato con quello che avevo: ingegno e mestiere."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E adesso che cosa devo fare?"
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Quello che ti sembra giusto. Non aspettare più un mio cenno. È la frase che aspettavo di dirti dal primo giorno."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Virgilio",
+  "id": "eden",
+  "luogo": "Paradiso terrestre",
+  "titolo": "La foresta e i due fiumi",
+  "canti": [
+   28,
+   29
+  ],
+  "brano": {
+   "canto": 28,
+   "da": 1,
+   "a": 9
+  },
+  "parafrasi": "Desideroso ormai di esplorare dentro e intorno la foresta divina, fitta e viva, che addolciva agli occhi la luce del nuovo giorno, senza aspettare oltre lasciai il bordo, avviandomi piano piano per la pianura, sul suolo che profumava ovunque. Un’aria dolce, sempre uguale, mi toccava la fronte come un vento leggero.",
+  "essenziale": "In cima al monte c’è il giardino dell’Eden. Al di là di un ruscello una donna, Matelda, coglie fiori cantando. Le acque sono due: il Letè toglie la memoria del peccato, l’Eunoè rende quella del bene compiuto.",
+  "approfondimento": "La foresta «spessa e viva» è il rovescio della selva «selvaggia e aspra e forte» dell’inizio: stesso elemento, segno opposto. Il Letè viene dal mito classico; l’Eunoè è un’invenzione di Dante, che ne costruisce il nome dal greco, “buona memoria”. Segue una processione solenne con sette candelabri e un carro tirato da un grifone, figura di Cristo.",
+  "personaggi": [
+   {
+    "nome": "Matelda",
+    "chi": "custode del giardino; la sua identità storica è discussa"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "È un bosco. Come il primo."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Guarda meglio."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Qui gli uccelli cantano, e il vento piega i rami tutti dalla stessa parte. E non ho paura."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Allora non è il bosco, che era diverso."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quella donna dice che gli antichi, sognando l’età dell’oro, forse sognavano questo posto."
+   },
+   {
+    "voce": "Virgilio",
+    "testo": "Ho sentito. Mi sono voltato verso Stazio, e abbiamo sorriso tutti e due."
+   }
+  ]
+ },
+ {
+  "cantica": "purgatorio",
+  "guida": "Beatrice",
+  "id": "beatrice",
+  "luogo": "Beatrice",
+  "titolo": "Un arrivo e una scomparsa",
+  "canti": [
+   30,
+   31,
+   32,
+   33
+  ],
+  "brano": {
+   "canto": 30,
+   "da": 28,
+   "a": 54
+  },
+  "parafrasi": "In una nuvola di fiori gettati dagli angeli mi apparve una donna, con un velo bianco cinto d’ulivo, un mantello verde e una veste color fiamma. Il mio spirito, che da tanto tempo non tremava più alla sua presenza, sentì, senza ancora riconoscerla con gli occhi, la forza dell’antico amore. Mi voltai a sinistra, come il bambino corre dalla mamma quando ha paura, per dire a Virgilio: “Non mi è rimasta una goccia di sangue che non tremi: riconosco i segni dell’antica fiamma”. Ma Virgilio ci aveva lasciati, Virgilio dolcissimo padre, a cui mi affidai per salvarmi; e nemmeno l’Eden poté impedire alle mie guance di bagnarsi di lacrime.",
+  "essenziale": "Arriva Beatrice, e nello stesso istante Dante si accorge che Virgilio non c’è più. Piange, ma lei lo richiama con durezza e per la prima e unica volta nel poema pronuncia il suo nome: Dante. Poi pretende una confessione.",
+  "approfondimento": "Le parole che Dante vorrebbe dire a Virgilio, «conosco i segni de l’antica fiamma», traducono un verso dell’Eneide pronunciato da Didone: l’ultimo omaggio al maestro è una citazione che il maestro non può più sentire. I tre colori di Beatrice, bianco, verde e rosso, sono quelli di fede, speranza e carità. Immerso nel Letè e poi nell’Eunoè, Dante è finalmente pronto «a salire a le stelle».",
+  "personaggi": [
+   {
+    "nome": "Beatrice",
+    "chi": "identificata con Bice Portinari, morta nel 1290; nel poema è anche la teologia e la grazia"
+   },
+   {
+    "nome": "Virgilio",
+    "chi": "torna nel Limbo, senza saluto"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi sono girato per dirgli una cosa, e non c’era più."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Non piangere ancora. Dovrai piangere per altro."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha portato fin qui, e non l’ho salutato."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Lo ha fatto lui, prima, e tu non te ne sei accorto. Ora guardami. Come hai osato arrivare fin quassù?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Quando te ne sei andata ho seguito altre cose. Sembravano promettere molto."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Dieci anni ti ho aspettato, Dante. Ripeti ad alta voce quello che hai detto. Poi c’è l’acqua, e dopo si sale."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "ascesa",
+  "luogo": "Sfera del fuoco",
+  "titolo": "Trasumanar",
+  "canti": [
+   1
+  ],
+  "brano": {
+   "canto": 1,
+   "da": 64,
+   "a": 72
+  },
+  "parafrasi": "Beatrice teneva gli occhi fissi alle sfere eterne, e io fissai i miei in lei, distogliendoli dal sole. Guardandola divenni dentro di me come Glauco, quando mangiò l’erba che lo rese compagno degli dei del mare. Andare oltre l’umano non si può dire a parole: basti l’esempio, a chi la grazia riserva di farne esperienza.",
+  "essenziale": "Dante sale senza accorgersene, guardando Beatrice che guarda il sole. Attraversa la sfera del fuoco e si stupisce di volare con il corpo. Lei gli spiega che per un’anima purificata salire è naturale, come per l’acqua scendere.",
+  "approfondimento": "“Trasumanar” è una parola inventata da Dante: da qui in poi il poema racconta qualcosa che la lingua non può contenere, e inventare parole diventa necessario. Beatrice descrive l’universo come un ordine in cui ogni cosa tende al proprio luogo, per «lo gran mar de l’essere». Non è la forza a portare in alto, ma l’assenza di impedimenti.",
+  "personaggi": [
+   {
+    "nome": "Beatrice",
+    "chi": "nuova guida fino all’Empireo"
+   },
+   {
+    "nome": "Glauco",
+    "chi": "pescatore del mito, diventato divinità marina"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "È aumentata la luce, come se qualcuno avesse aggiunto un altro sole."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Non sei più dove credi di essere. Un fulmine, cadendo, corre meno di te."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sto salendo? Con il corpo?"
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Ti stupiresti di un fiume che scende da un monte?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "No."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Allora non stupirti di questo. Sarebbe strano il contrario: che tu fossi rimasto a terra, senza niente che ti trattenga."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "luna",
+  "luogo": "Cielo della Luna",
+  "titolo": "Piccarda e la pace",
+  "canti": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "brano": {
+   "canto": 3,
+   "da": 79,
+   "a": 87
+  },
+  "parafrasi": "Anzi, è essenziale a questa beatitudine stare dentro la volontà di Dio, così che le nostre volontà diventano una sola. Il modo in cui siamo distribuiti di grado in grado in questo regno piace a tutto il regno, come al re che ci fa volere ciò che lui vuole. Nella sua volontà è la nostra pace: è il mare verso cui si muove tutto ciò che essa crea e che la natura produce.",
+  "essenziale": "Nel cielo più basso appaiono volti pallidi come riflessi nell’acqua: sono spiriti che non mantennero i voti perché costretti. Dante chiede a Piccarda se non desideri un posto più alto. Lei sorride e risponde di no.",
+  "approfondimento": "Come può esserci disuguaglianza senza invidia? La risposta di Piccarda è uno dei versi più citati della letteratura: «E ’n la sua volontade è nostra pace». Beatrice chiarisce poi un punto che regge tutta la cantica: i beati stanno tutti nell’Empireo. Si mostrano nei diversi cieli solo per farsi capire dalla mente umana, che «solo da sensato apprende».",
+  "personaggi": [
+   {
+    "nome": "Piccarda Donati",
+    "chi": "sorella di Forese, rapita dal convento per volontà del fratello Corso"
+   },
+   {
+    "nome": "Costanza d’Altavilla",
+    "chi": "madre di Federico II"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Le ho chiesto se vorrebbe stare più in alto. Ha riso di me, credo."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Ha riso con te. Hai misurato il cielo con una scala, e qui la scala non serve a contare chi è davanti."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ma questo è il cielo più lento. Qualcuno l’avrà pur messa qui."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Nessuno l’ha messa qui. È scesa a farsi vedere, perché tu impari per immagini. Il suo posto è dove sono tutti gli altri."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Virgilio me l’avrebbe spiegato con un esempio."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Allora eccone uno: due bicchieri, uno grande e uno piccolo, tutti e due pieni. Quale dei due ha sete?"
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "mercurio",
+  "luogo": "Cielo di Mercurio",
+  "titolo": "Giustiniano e l’aquila",
+  "canti": [
+   5,
+   6,
+   7
+  ],
+  "brano": {
+   "canto": 6,
+   "da": 1,
+   "a": 12
+  },
+  "parafrasi": "Dopo che Costantino rivolse l’aquila contro il corso del cielo, che essa aveva seguito dietro l’antico eroe che sposò Lavinia, per più di duecento anni l’uccello di Dio rimase ai confini dell’Europa, vicino ai monti da cui era uscito; e lì, passando di mano in mano, arrivò nella mia. Fui Cesare e sono Giustiniano, che per volontà dello Spirito tolsi dalle leggi il superfluo e l’inutile.",
+  "essenziale": "Un solo personaggio parla per un canto intero, caso unico nel poema: l’imperatore Giustiniano. Racconta la storia di Roma come il volo di un’aquila, da Enea a Carlo Magno.",
+  "approfondimento": "È il terzo canto sesto politico: dopo Firenze e l’Italia, l’Impero. Giustiniano rimprovera sia i guelfi, che si oppongono all’aquila, sia i ghibellini, che se ne servono per una parte. «Cesare fui e son Iustinïano»: il titolo è finito con la vita, il nome resta. In questo cielo stanno le anime che fecero il bene anche per desiderio di gloria.",
+  "personaggi": [
+   {
+    "nome": "Giustiniano",
+    "chi": "imperatore dal 527 al 565, promotore del Corpus iuris civilis"
+   },
+   {
+    "nome": "Romeo di Villanova",
+    "chi": "ministro del conte di Provenza, onesto e mal ricompensato"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Ha parlato lui solo, dall’inizio alla fine. Non l’ho interrotto."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Aveva mille anni di storia da raccontare. È stato perfino breve."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ha finito con un uomo che nessuno ricorda. Un ministro che rese ricco il suo signore e se ne andò vecchio e povero, chiedendo il pane."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Perché ti è rimasto in mente proprio lui?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Non so. Mi è sembrato che lo dicesse a me."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Forse. Qui nessuno parla per riempire il silenzio."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "venere",
+  "luogo": "Cielo di Venere",
+  "titolo": "Carlo Martello",
+  "canti": [
+   8,
+   9
+  ],
+  "brano": {
+   "canto": 8,
+   "da": 31,
+   "a": 39
+  },
+  "parafrasi": "Allora uno si avvicinò e cominciò da solo: “Siamo tutti pronti a farti piacere, perché tu abbia gioia di noi. Giriamo con i Principati nello stesso cerchio, con lo stesso moto e la stessa sete, quelli a cui tu nel mondo dicesti: Voi che intendendo il terzo ciel movete. Siamo così pieni d’amore che, per farti piacere, un po’ di quiete non ci sarà meno dolce”.",
+  "essenziale": "Tra gli spiriti che amarono intensamente, un giovane principe accoglie Dante citandogli l’inizio di una sua canzone. È Carlo Martello d’Angiò, conosciuto a Firenze e morto giovane.",
+  "approfondimento": "Dante gli chiede come possa da un padre generoso nascere un figlio avaro. La risposta è che le attitudini non si ereditano e servono tutte alla società: il male nasce quando si costringe chi è portato per la spada a farsi frate, e chi sa predicare a fare il re. In questo cielo c’è anche Cunizza da Romano, dalla vita amorosa movimentata, sorella dell’Ezzelino incontrato nel fiume di sangue.",
+  "personaggi": [
+   {
+    "nome": "Carlo Martello d’Angiò",
+    "chi": "re titolare d’Ungheria, morto nel 1295"
+   },
+   {
+    "nome": "Cunizza da Romano",
+    "chi": "sorella di Ezzelino III"
+   },
+   {
+    "nome": "Folchetto di Marsiglia",
+    "chi": "trovatore, poi vescovo"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Mi sono accorto di essere salito perché tu eri più bella."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "È un buon metodo. Usalo anche dopo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Il principe mi ha citato una mia canzone. Se fosse vissuto, mi avrebbe dimostrato la sua amicizia con ben altro che foglie."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E che cosa gli hai chiesto, avendo un re davanti?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Come può nascere un frutto amaro da un seme dolce."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E la risposta ti riguarda. Se costringete al convento chi è nato per la spada, non lamentatevi della strada storta."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "sole",
+  "luogo": "Cielo del Sole",
+  "titolo": "La danza dei sapienti",
+  "canti": [
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "brano": {
+   "canto": 11,
+   "da": 73,
+   "a": 81
+  },
+  "parafrasi": "Perché io non parli in modo troppo oscuro, intendi ormai per questi due amanti Francesco e la Povertà. La loro concordia e i volti lieti, l’amore, la meraviglia e lo sguardo dolce facevano nascere pensieri santi; tanto che il venerabile Bernardo si scalzò per primo, corse dietro a tanta pace e, correndo, gli sembrò di essere lento.",
+  "essenziale": "Dodici luci formano una corona attorno a Dante, poi se ne aggiunge una seconda. Sono teologi, filosofi e santi. Il domenicano Tommaso d’Aquino elogia san Francesco; il francescano Bonaventura elogia san Domenico.",
+  "approfondimento": "Lo scambio di cortesie è un messaggio: i due ordini, rivali sulla terra, in cielo si lodano a vicenda, mentre ciascuno critica la decadenza del proprio. Nella prima corona Tommaso sta accanto a Sigieri di Brabante, con cui aveva polemizzato aspramente: in Paradiso le dispute dei sapienti diventano una danza. La povertà di Francesco è raccontata come un matrimonio.",
+  "personaggi": [
+   {
+    "nome": "Tommaso d’Aquino",
+    "chi": "teologo domenicano, morto nel 1274"
+   },
+   {
+    "nome": "Bonaventura da Bagnoregio",
+    "chi": "teologo francescano, morto nel 1274"
+   },
+   {
+    "nome": "Salomone",
+    "chi": "il re sapiente, la luce più bella della corona"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Girano intorno a noi come le lancette di un orologio. E cantano."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Riconosci qualcuno?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Due che in vita si sono combattuti con ogni argomento possibile. Adesso stanno uno accanto all’altro."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Erano in disaccordo sulla strada. Ora sono arrivati."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E un domenicano ha lodato Francesco meglio di quanto avrebbe fatto un francescano."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "È più facile vedere il bene in casa d’altri, quando si smette di difendere la propria."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "marte",
+  "luogo": "Cielo di Marte",
+  "titolo": "La profezia dell’esilio",
+  "canti": [
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "brano": {
+   "canto": 17,
+   "da": 55,
+   "a": 63
+  },
+  "parafrasi": "Lascerai ogni cosa più caramente amata: è questa la prima freccia che scocca l’arco dell’esilio. Proverai com’è salato il pane degli altri, e com’è duro scendere e salire le scale altrui. E ciò che ti peserà di più sarà la compagnia malvagia e stolta con cui cadrai in questa valle.",
+  "essenziale": "Le anime di chi combatté per la fede formano una croce luminosa. Una scende verso Dante: è il trisavolo Cacciaguida, morto in crociata. Gli dice con chiarezza ciò che altri avevano solo accennato: sarà esiliato.",
+  "approfondimento": "Dopo le oscure profezie di Ciacco, Farinata e Brunetto, qui tutto è detto. Dante teme che raccontare ciò che ha visto gli creerà nemici; Cacciaguida lo esorta a dire la verità per intero, e chi ha la rogna si gratti. È l’investitura del poeta. Dante scrive questi versi quando mangia davvero da anni il pane altrui: non tornerà mai più a Firenze.",
+  "personaggi": [
+   {
+    "nome": "Cacciaguida",
+    "chi": "trisavolo di Dante, morto secondo il poema nella seconda crociata"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Me l’avevano detto in tanti, laggiù, a mezze frasi. Lui l’ha detto in chiaro. Dovrò lasciare tutto."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Volevi sapere."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Volevo sapere per non essere colto di sorpresa. Dice che una freccia prevista arriva più piano."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E poi gli hai fatto un’altra domanda."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Se devo scrivere tutto. Chi perde la casa ha bisogno di amici, e io con questi versi me ne farò pochi."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E lui ti ha detto di scriverlo lo stesso. Ora smetti di guardarmi: il paradiso non è solo nei miei occhi."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "giove",
+  "luogo": "Cielo di Giove",
+  "titolo": "L’aquila della giustizia",
+  "canti": [
+   18,
+   19,
+   20
+  ],
+  "brano": {
+   "canto": 19,
+   "da": 70,
+   "a": 78
+  },
+  "parafrasi": "Tu dicevi: “Un uomo nasce sulle rive dell’Indo, dove nessuno parla, legge o scrive di Cristo. Tutti i suoi desideri e atti sono buoni, per quanto può vedere la ragione umana, senza peccato né in opere né in parole. Muore non battezzato e senza fede: dov’è la giustizia che lo condanna? Dov’è la sua colpa, se non crede?”.",
+  "essenziale": "Le luci dei giusti compongono in cielo una frase latina, poi la figura di un’aquila che parla con una voce sola. L’aquila legge nella mente di Dante la domanda che lo tormenta dal Limbo.",
+  "approfondimento": "La domanda è formulata con piena onestà e la risposta non la dissolve: la vista umana è corta, e il giudizio di Dio non si misura con la spanna. Ma nel canto seguente arriva la sorpresa: sul ciglio dell’aquila ci sono due pagani, l’imperatore Traiano e il troiano Rifeo, un personaggio minore dell’Eneide. La porta non è chiusa del tutto. Virgilio, che quel personaggio lo aveva creato, resta fuori.",
+  "personaggi": [
+   {
+    "nome": "L’aquila",
+    "chi": "voce collettiva dei principi giusti"
+   },
+   {
+    "nome": "Rifeo",
+    "chi": "troiano dell’Eneide, salvato per la sua giustizia"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "La domanda non l’avevo nemmeno fatta. L’aquila me l’ha letta in fronte."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Te la porti dietro dal Limbo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Un uomo giusto che non ha mai sentito parlare di Cristo. Che colpa ha?"
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Ti ha risposto?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi ha detto che ho la vista corta. E poi mi ha mostrato un troiano, un personaggio di pochi versi dell’Eneide, qui, tra i beati."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E tu hai pensato a chi l’aveva scritto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Sì. Ho pensato solo a lui."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "saturno",
+  "luogo": "Cielo di Saturno",
+  "titolo": "La scala d’oro",
+  "canti": [
+   21,
+   22
+  ],
+  "brano": {
+   "canto": 21,
+   "da": 25,
+   "a": 33
+  },
+  "parafrasi": "Dentro il cristallo che, girando attorno al mondo, porta il nome del re sotto cui ogni malvagità fu morta, vidi una scala del colore dell’oro attraversato dalla luce, alta tanto che il mio sguardo non ne vedeva la fine. E vidi scendere per i gradini tanti splendori che pensai che ogni luce del cielo si riversasse da lì.",
+  "essenziale": "Nel cielo dei contemplativi non si canta e Beatrice non sorride: Dante non potrebbe sopportarlo. Una scala dorata sale a perdita d’occhio. Parlano Pier Damiani e san Benedetto.",
+  "approfondimento": "La scala è quella sognata da Giacobbe nella Genesi. Il silenzio è un crescendo al contrario: la bellezza aumenta a tal punto che va sospesa. Entrambi i santi denunciano la corruzione dei loro successori, e Benedetto osserva amaramente che la sua Regola serve ormai solo a consumare carta. Il cielo più alto dei pianeti guarda la terra con la severità più grande.",
+  "personaggi": [
+   {
+    "nome": "Pier Damiani",
+    "chi": "monaco, riformatore e cardinale dell’XI secolo"
+   },
+   {
+    "nome": "Benedetto da Norcia",
+    "chi": "fondatore del monachesimo occidentale"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Non sorridi."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Se lo facessi, faresti la fine di Semele. Diventeresti cenere."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E non si sente cantare nessuno."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Per lo stesso motivo. Non è che manchi qualcosa, è che tu non lo reggeresti."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Un vecchio monaco mi ha detto che la sua regola serve ormai a sporcare carta. Poi hanno gridato tutti insieme, e non ho capito le parole."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Se le avessi capite, sapresti già come andrà a finire per chi vive di quella carta. Sali. Io ti spingo solo con un cenno."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "stelle-fisse",
+  "luogo": "Stelle fisse",
+  "titolo": "La Terra vista dall’alto",
+  "canti": [
+   22,
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "brano": {
+   "canto": 22,
+   "da": 145,
+   "a": 154
+  },
+  "parafrasi": "Di lì mi apparve Giove, che tempera il padre e il figlio, e mi fu chiaro come cambiano posizione. Tutti e sette i pianeti mi mostrarono quanto sono grandi, quanto veloci e quanto distanti tra loro. L’aiuola che ci rende tanto feroci, mentre giravo con gli eterni Gemelli, mi apparve tutta, dai colli alle foci. Poi rivolsi gli occhi agli occhi belli.",
+  "essenziale": "Dante entra nella costellazione dei Gemelli, il suo segno, e si volta indietro: la Terra è così piccola che ne sorride. Poi tre apostoli lo esaminano su fede, speranza e carità.",
+  "approfondimento": "La Terra diventa «L’aiuola che ci fa tanto feroci»: un pezzetto di terreno per cui ci si uccide. L’idea viene dal Sogno di Scipione di Cicerone. L’esame segue le forme universitarie del tempo, con domande, definizioni e prove. San Pietro, san Giacomo e san Giovanni lo promuovono; Adamo gli racconta quanto rimase nell’Eden, poco più di sei ore.",
+  "personaggi": [
+   {
+    "nome": "Pietro, Giacomo e Giovanni",
+    "chi": "gli apostoli che interrogano Dante"
+   },
+   {
+    "nome": "Adamo",
+    "chi": "il primo uomo"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Beatrice",
+    "testo": "Prima di andare avanti, voltati. Guarda quanto mondo hai già sotto i piedi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "È quella? È tutta lì?"
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Tutta. Dai colli alle foci."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Mi viene da ridere. Ci ammazziamo per un’aia."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Ora preparati, che qui ti interrogano. Tre domande, e non le faccio io."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Come all’università. Ripassavo in silenzio, mentre il maestro parlava."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Sulla speranza ho già risposto io per te. Mi sembrava brutto fartelo dire da solo."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "primo-mobile",
+  "luogo": "Primo Mobile",
+  "titolo": "Il punto di luce",
+  "canti": [
+   27,
+   28,
+   29
+  ],
+  "brano": {
+   "canto": 28,
+   "da": 16,
+   "a": 27
+  },
+  "parafrasi": "Vidi un punto che irradiava una luce così acuta che l’occhio, abbagliato, deve chiudersi. La stella che da qui sembra più piccola parrebbe una luna, messa accanto a quel punto. Attorno, alla distanza a cui un alone circonda la luce che lo colora quando il vapore è più denso, girava un cerchio di fuoco così veloce da superare il moto più rapido che avvolge il mondo.",
+  "essenziale": "Il nono cielo dà movimento a tutti gli altri. Qui Dante vede Dio come un punto minuscolo e intensissimo, circondato dai nove cerchi degli angeli, tanto più veloci quanto più vicini al centro.",
+  "approfondimento": "È un rovesciamento: nel cosmo visibile la Terra è al centro e Dio all’esterno; qui Dio è il centro e il resto gli gira intorno. Alcuni matematici, tra cui Andreas Speiser e Mark Peterson, hanno notato che le due immagini insieme descrivono una ipersfera, cioè una superficie sferica a tre dimensioni. È una lettura moderna suggestiva: Dante non aveva quel concetto, ma cercava la stessa coerenza.",
+  "personaggi": [
+   {
+    "nome": "I nove cori angelici",
+    "chi": "dai Serafini agli Angeli, le intelligenze che muovono i cieli"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "L’ho visto prima riflesso nei tuoi occhi, e mi sono girato per controllare."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "E che cosa hai trovato?"
+   },
+   {
+    "voce": "Dante",
+    "testo": "Un punto. Così piccolo che la stella più piccola sembrerebbe una luna. Eppure non riuscivo a tenere gli occhi aperti."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Da quel punto dipende tutto il resto."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Ma nel mondo che conosco è il contrario: più si è lontani dal centro, più si è grandi e veloci."
+   },
+   {
+    "voce": "Beatrice",
+    "testo": "Stai misurando la buccia. Prova a misurare la forza, e vedrai che i conti tornano."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Beatrice",
+  "id": "rosa",
+  "luogo": "Empireo",
+  "titolo": "La candida rosa",
+  "canti": [
+   30,
+   31,
+   32
+  ],
+  "brano": {
+   "canto": 31,
+   "da": 1,
+   "a": 12
+  },
+  "parafrasi": "In forma di rosa bianca mi si mostrava la schiera santa che Cristo sposò con il suo sangue. L’altra schiera, quella degli angeli, che volando vede e canta la gloria di chi la innamora, scendeva nel grande fiore adorno di tanti petali e di lì risaliva dove il suo amore abita sempre, come uno sciame di api che ora entra nei fiori e ora torna all’alveare, dove il suo lavoro diventa dolce.",
+  "essenziale": "Fuori dallo spazio e dal tempo sta l’Empireo, fatto di sola luce. I beati siedono in un anfiteatro a forma di rosa. Dante si volta per chiedere qualcosa a Beatrice e al suo posto trova un vecchio: san Bernardo.",
+  "approfondimento": "L’Empireo è «luce intellettüal, piena d’amore». La scomparsa di Beatrice ripete quella di Virgilio, ma senza dolore: Dante la vede al suo posto, lontanissima e nitida, la ringrazia di averlo portato dalla schiavitù alla libertà, e lei gli sorride un’ultima volta. Bernardo, mistico della devozione a Maria, è la guida adatta all’ultimo passo, che non è più conoscenza ma contemplazione.",
+  "personaggi": [
+   {
+    "nome": "Beatrice",
+    "chi": "torna al suo seggio, nel terzo giro della rosa"
+   },
+   {
+    "nome": "Bernardo di Chiaravalle",
+    "chi": "abate cistercense e mistico, morto nel 1153"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Avevo una domanda per te. Mi sono voltato, e c’era un vecchio."
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Mi ha mandato lei. Guarda in alto, nel terzo giro."
+   },
+   {
+    "voce": "Dante",
+    "testo": "È lontanissima. Eppure la vedo come se fosse qui."
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Qui la distanza non toglie niente. Dille quello che devi."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Che da servo mi ha fatto libero. E che tenga in ordine quello che ha riparato."
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Ha sorriso. Poi si è girata verso la luce. Non è un addio, è la direzione."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "Bernardo",
+  "id": "preghiera",
+  "luogo": "San Bernardo",
+  "titolo": "La preghiera alla Vergine",
+  "canti": [
+   33
+  ],
+  "brano": {
+   "canto": 33,
+   "da": 1,
+   "a": 12
+  },
+  "parafrasi": "Vergine madre, figlia di tuo figlio, umile e alta più di ogni creatura, termine fissato da un disegno eterno: tu nobilitasti la natura umana al punto che il suo creatore non disdegnò di farsi sua creatura. Nel tuo grembo si riaccese l’amore per il cui calore, nella pace eterna, è sbocciato questo fiore. Qui per noi sei fiaccola ardente di carità, e tra i mortali sei fonte viva di speranza.",
+  "essenziale": "Bernardo chiede a Maria di ottenere per Dante la visione di Dio. La preghiera è costruita su contrari che si toccano: vergine e madre, figlia e madre, umile e alta.",
+  "approfondimento": "La struttura segue quella dell’inno antico: invocazione, lode, richiesta. In pochi versi Bernardo riassume l’intero viaggio: quest’uomo ha visto tutte le vite degli spiriti, dal fondo dell’universo fin qui. Anche Beatrice e tutti i beati congiungono le mani per sostenere la preghiera. Il cerchio si chiude: era stata Maria, all’inizio, a mettere in moto il soccorso.",
+  "personaggi": [
+   {
+    "nome": "Maria",
+    "chi": "al vertice della rosa"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Hai pregato per me come non ho mai saputo pregare per me stesso."
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Ho solo raccontato da dove vieni. Dal fondo dell’universo fin qui, una vita alla volta."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Beatrice ha giunto le mani."
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Lei e tutti gli altri. Per un uomo solo. Ricordatelo, quando ti sembrerà di esserlo."
+   },
+   {
+    "voce": "Dante",
+    "testo": "E adesso?"
+   },
+   {
+    "voce": "Bernardo",
+    "testo": "Adesso guarda in alto. No, vedo che lo stavi già facendo."
+   }
+  ]
+ },
+ {
+  "cantica": "paradiso",
+  "guida": "",
+  "id": "visione",
+  "luogo": "Visione di Dio",
+  "titolo": "L’amor che move il sole",
+  "canti": [
+   33
+  ],
+  "brano": {
+   "canto": 33,
+   "da": 133,
+   "a": 145
+  },
+  "parafrasi": "Come lo studioso di geometria che si concentra per misurare il cerchio e non trova il principio che gli manca, così ero io davanti a quella vista nuova: volevo capire come l’immagine umana si unisse al cerchio e vi trovasse posto. Le mie ali non bastavano; ma la mia mente fu colpita da un fulmine, e il desiderio si compì. Qui alla mia fantasia mancò la forza; ma già il mio desiderio e la mia volontà erano mossi, come una ruota che gira uniforme, dall’amore che muove il sole e le altre stelle.",
+  "essenziale": "Dante vede tutto l’universo legato in un solo volume, poi tre cerchi di tre colori e della stessa misura, e in uno di essi un volto umano. Un lampo gli fa capire. La memoria e le parole finiscono lì.",
+  "approfondimento": "Il paragone è con la quadratura del cerchio, problema che gli antichi non riuscivano a risolvere con riga e compasso; che sia impossibile fu dimostrato solo nel 1882. Dante non descrive la soluzione: dice che l’ha avuta e che non può ridirla. L’ultimo verso non parla di ciò che ha visto, ma di come si muove adesso, in accordo con tutto il resto.",
+  "personaggi": [
+   {
+    "nome": "Dante",
+    "chi": "solo, senza più bisogno di una guida"
+   }
+  ],
+  "pena": "",
+  "contrappasso": "",
+  "scena": [
+   {
+    "voce": "Dante",
+    "testo": "Di quello che ho visto mi è rimasto meno di quanto resti a un bambino che ancora prende il latte."
+   },
+   {
+    "voce": "Dante",
+    "testo": "È come quando ci si sveglia: il sogno se n’è andato, e la commozione no."
+   },
+   {
+    "voce": "Dante",
+    "testo": "C’erano tre cerchi, e in uno c’eravamo noi. Non so dire come. Ho fatto i conti, e i conti non bastavano."
+   },
+   {
+    "voce": "Dante",
+    "testo": "Poi un lampo. Da allora non spingo più: giro, come tutto il resto."
+   }
+  ]
+ }
+]

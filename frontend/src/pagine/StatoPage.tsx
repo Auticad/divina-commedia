@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useState, type FormEvent } from 'react'
-import { accedi, ErroreApi, esci, prendi } from '../api'
+import { useCallback, useEffect, useState } from 'react'
+import { ErroreApi, esci, prendi } from '../api'
+import Accesso from '../componenti/Accesso'
 
 interface Stato {
   postgres: string; pgvector: string
@@ -8,30 +9,6 @@ interface Stato {
   chiamateOggi: number; tettoGiorno: number
 }
 const NOME = { anthropic: 'Anthropic', openai: 'OpenAI' }
-
-function Accesso({ fatto }: { fatto: () => void }) {
-  const [utente, setUtente] = useState('admin')
-  const [password, setPassword] = useState('')
-  const [errore, setErrore] = useState<string | null>(null)
-  const [attesa, setAttesa] = useState(false)
-  async function invia(e: FormEvent) {
-    e.preventDefault()
-    setAttesa(true); setErrore(null)
-    try { await accedi(utente.trim(), password); fatto() } catch (x) { setErrore((x as Error).message) } finally { setAttesa(false) }
-  }
-  return (
-    <form className="accesso" onSubmit={invia}>
-      <p>Mappa e canti sono aperti. L’accesso serve per lo stato dell’app e, dalla fase 3, per la chat.</p>
-      {errore && <p className="alert alert-danger" role="alert">{errore}</p>}
-      <label className="form-label" htmlFor="utente">Utente</label>
-      <input id="utente" className="form-control mb-3" autoComplete="username" value={utente} onChange={(e) => setUtente(e.target.value)} required />
-      <label className="form-label" htmlFor="password">Password</label>
-      <input id="password" type="password" className="form-control" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required />
-      <p className="nota">La trovi nel file <code>secrets\admin_password</code> del progetto.</p>
-      <button className="btn btn-primary" disabled={attesa}>{attesa ? 'Accesso in corso' : 'Accedi'}</button>
-    </form>
-  )
-}
 
 export default function StatoPage() {
   const [stato, setStato] = useState<Stato | null>(null)
@@ -49,7 +26,7 @@ export default function StatoPage() {
     <main className="pagina testo">
       <h1>Stato</h1>
       {errore && <p role="alert">{errore}</p>}
-      {fuori && <Accesso fatto={carica} />}
+      {fuori && <Accesso fatto={carica} perche="Mappa e canti sono aperti. L’accesso serve per parlare con i personaggi e per vedere lo stato dell’app." />}
       {stato && !fuori && (
         <>
           <dl className="stato">
@@ -58,7 +35,7 @@ export default function StatoPage() {
             <div><dt>Passaggio a OpenAI</dt><dd>dal {new Date(`${stato.passaggioOpenai}T12:00:00`).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}, automatico {chiave(stato.chiaveOpenai)}</dd></div>
             <div><dt>Database</dt><dd>PostgreSQL {stato.postgres.split(' ')[0]}, pgvector {stato.pgvector}</dd></div>
           </dl>
-          <p className="nota">La chat arriva con la fase 3: per ora nessuna chiamata parte.</p>
+          <p className="nota">Parte una chiamata solo quando fai una domanda o proponi un tema, nella scheda Dialogo di una tappa. Il conteggio riparte a mezzanotte.</p>
           <button type="button" className="btn" onClick={() => void esci().then(() => { setStato(null); setFuori(true) })}>Esci</button>
         </>
       )}

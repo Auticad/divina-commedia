@@ -1,11 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { STATICA } from '../api'
 import { nomeCantica, romano, TAPPE } from '../contenuti/indice'
 import { DIALOGHI } from '../contenuti/dialoghi'
 import type { Battuta, Tappa } from '../contenuti/tipi'
 import { useTesto } from '../testo'
-import { useLettura, type Pezzo } from '../voce'
+import { useLettura, versiDaDire, type Pezzo } from '../voce'
 import Ascolta from './Ascolta'
+import Conversazione from './Conversazione'
 import Versi from './Versi'
 
 const SCHEDE = ['racconto', 'dialogo', 'versi', 'approfondisci'] as const
@@ -13,7 +15,7 @@ type Scheda = (typeof SCHEDE)[number]
 const NOMI: Record<Scheda, string> = { racconto: 'Racconto', versi: 'Versi', approfondisci: 'Approfondisci', dialogo: 'Dialogo' }
 
 /** I versi si leggono e si evidenziano a terzine. */
-export const terzine = (versi: string[]): Pezzo[] => Array.from({ length: Math.ceil(versi.length / 3) }, (_, k) => ({ voce: 'Dante', testo: versi.slice(k * 3, k * 3 + 3).join(' ') }))
+export const terzine = (versi: string[]): Pezzo[] => Array.from({ length: Math.ceil(versi.length / 3) }, (_, k) => ({ voce: 'Narratore', genere: 'versi', testo: versiDaDire(versi.slice(k * 3, k * 3 + 3)) }))
 
 function Brano({ t }: { t: Tappa }) {
   const { testo, errore } = useTesto(t.cantica)
@@ -59,7 +61,7 @@ function Approfondimento({ t }: { t: Tappa }) {
   )
 }
 
-function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
+function Scena({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
   const scena = DIALOGHI[t.id]
   const { qui, muta, avvia, ferma } = useLettura()
   const lista = useRef<HTMLUListElement>(null)
@@ -73,6 +75,21 @@ function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void })
       <p className="nota">Scena scritta per quest’app: non sono versi di Dante.</p>
       <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(scena)} ferma={ferma} nome="Avvia la scena" />
       <ul className="dialogo" ref={lista}>{scena.map((b, k) => <li key={k} className={`${b.voce.toLowerCase()}${k === qui ? ' detta' : ''}`}><strong>{b.voce}</strong><p>{b.testo}</p></li>)}</ul>
+    </>
+  )
+}
+
+/** La scena già scritta e, dove c'è il server, le domande ai personaggi. */
+function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
+  const [dal, setDal] = useState(false)
+  if (STATICA) return <Scena t={t} parla={parla} />
+  return (
+    <>
+      <div className="bivio">
+        <button type="button" aria-pressed={!dal} onClick={() => setDal(false)}>La scena</button>
+        <button type="button" aria-pressed={dal} onClick={() => setDal(true)}>{t.guida ? 'Parla con loro' : 'Parla con Dante'}</button>
+      </div>
+      {dal ? <Conversazione t={t} parla={parla} /> : <Scena t={t} parla={parla} />}
     </>
   )
 }

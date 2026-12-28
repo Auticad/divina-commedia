@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F5: prove e pubblicazione, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F5: prove e pubblicazione</h1>
+<p class="subtitle">Che cosa è stato provato, che cosa resta da provare e come pubblicare.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Tutte le fasi sono scritte. I test automatici sono superati e le prove nel browser sono state fatte con voci e fornitore simulati. Restano quattro controlli che si possono fare solo sul tuo PC e sul tuo iPhone, poi commit, push e attivazione di Pages.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Da provare tu</a></li>
+<li><a href="#s2">Pubblicare</a></li>
+<li><a href="#s3">Testi per GitHub</a></li>
+<li><a href="#s4">Che cosa è stato provato qui</a></li>
+<li><a href="#s5">Due difetti trovati nelle prove</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Da provare tu</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito atteso</th></tr></thead>
+<tbody>
+<tr><td>Ascolta una scena e un brano di versi</td><td>legge Elsa, lentamente; se vuoi, cambia il ritmo</td></tr>
+<tr><td>Una domanda a Virgilio nel Limbo</td><td>risposta coerente, versi con riferimento, contatore che scende di uno</td></tr>
+<tr><td>Un tema da far discutere</td><td>sei battute alternate, una sola chiamata</td></tr>
+<tr><td>L'app dall'iPhone</td><td>si apre e risponde</td></tr>
+</tbody>
+</table>
+
+<h2 id="s2">2. Pubblicare</h2>
+<ol>
+<li>Commit e push:</li>
+</ol>
+<span class="label">PowerShell</span>
+<pre><code><span class="f">cd</span> C:\dev\divina-commedia
+<span class="f">git</span> add -A
+<span class="f">git</span> status
+<span class="f">git</span> commit -m <span class="s">"Domande ai personaggi, voce, uso dal telefono"</span>
+<span class="f">git</span> push</code></pre>
+<ol start="2">
+<li>In <code>git status</code> non deve comparire nulla della cartella <code>secrets</code>.</li>
+<li>Su GitHub: Settings, Pages, Source: GitHub Actions. Basta una volta.</li>
+<li>In Actions attendi i segni verdi di CI e Pages. Se Pages era fallito prima di attivarlo, premi Re-run jobs.</li>
+<li>Apri <code>https://auticad.github.io/divina-commedia/</code> e controlla che non ci sia la voce Stato né Parla con loro.</li>
+</ol>
+
+<h2 id="s3">3. Testi per GitHub</h2>
+<p>Description:</p>
+<pre style="white-space:pre-wrap"><code>Il viaggio di Dante su una mappa 3D: 60 tappe, i 100 canti con ricerca, scene tra Dante e le sue guide, lettura ad alta voce. PWA, funziona senza rete.</code></pre>
+<p>Website: <code>https://auticad.github.io/divina-commedia/</code></p>
+<p>Topics:</p>
+<pre style="white-space:pre-wrap"><code>divina-commedia dante threejs react typescript vite pwa spring-boot java postgresql docker digital-humanities</code></pre>
+
+<h2 id="s4">4. Che cosa è stato provato qui</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>201 test dell'interfaccia</td><td>superati</td></tr>
+<tr><td>33 test del server con PostgreSQL e finti fornitori: tetto, tema, versi citati, accesso ricordato</td><td>superati</td></tr>
+<tr><td>Domanda, tema, dettatura, ascolto, eliminazione, uscita dal tema, nel browser</td><td>funzionano</td></tr>
+<tr><td>Voci online che arrivano in ritardo; rete che cade durante la lettura</td><td>sceglie Elsa; passa alla voce del sistema</td></tr>
+<tr><td>Riavvio del server con la pagina aperta e riaperta</td><td>l'accesso resta</td></tr>
+<tr><td>Mappa, scene e canti dopo le modifiche</td><td>funzionano come prima</td></tr>
+<tr><td>Versione pubblica</td><td>costruita, senza accesso né domande</td></tr>
+<tr><td>Risposte vere dei modelli, voci vere, iPhone, contenitori</td><td><strong>non provati qui</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="s5">5. Due difetti trovati nelle prove</h2>
+<p>Dopo un riavvio la prima domanda veniva rifiutata, perché il codice di sicurezza della pagina era cambiato senza che la pagina lo sapesse. E con il cursore nella casella della domanda le frecce cambiavano tappa. Entrambi corretti; il primo ha un test.</p>
+
+</div>
+</body>
+</html>

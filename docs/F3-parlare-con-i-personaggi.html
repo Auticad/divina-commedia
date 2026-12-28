@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F3: parlare con i personaggi, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F3: parlare con i personaggi</h1>
+<p class="subtitle">La voce corretta, le domande a Dante e alle sue guide, i dialoghi su un tema scelto da te.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Ora legge Elsa online, la stessa voce che usi per Udemy, con un ritmo lento e più lento ancora per i versi. Nella scheda Dialogo puoi fare una domanda a un personaggio o proporre un tema da discutere. Ogni richiesta usa una sola delle 20 chiamate al giorno. I versi citati vengono dal poema, non dal modello.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">La voce</a></li>
+<li><a href="#s2">Fare una domanda</a></li>
+<li><a href="#s3">Che cosa accade a ogni domanda</a></li>
+<li><a href="#s4">I versi non li scrive il modello</a></li>
+<li><a href="#s5">Limiti di tema</a></li>
+<li><a href="#s6">Dove modificare</a></li>
+</ol></nav>
+
+<h2 id="s1">1. La voce</h2>
+<p>Edge consegna subito le voci del sistema e solo dopo un momento quelle online. L'app prendeva la prima, quella metallica, e ne cambiava anche il tono per distinguere i personaggi.</p><table>
+<thead><tr><th>Prima</th><th>Adesso</th></tr></thead>
+<tbody>
+<tr><td>prima voce disponibile</td><td>aspetta fino a tre secondi Elsa online</td></tr>
+<tr><td>tono alterato per ogni personaggio</td><td>voce naturale, mai alterata</td></tr>
+<tr><td>velocità quasi normale</td><td>0,78 per i versi, 0,87 per i dialoghi, 0,92 per la prosa</td></tr>
+<tr><td>frasi spezzate a ogni punto e virgola</td><td>frasi intere, e una terzina letta di seguito</td></tr>
+<tr><td>nessuna pausa a fine verso</td><td>un respiro alla fine di ogni verso</td></tr>
+</tbody>
+</table>
+<p>Il pulsante accanto ad Ascolta apre voce e ritmo. La scelta vale per tutta l'app e resta su quel dispositivo.</p>
+<img src="img/voce.jpg" alt="Il pannello con la scelta della voce e del ritmo, aperto sopra i versi" width="397" height="574" style="max-width:397px">
+<div class="warn"><strong>Solo in Edge.</strong> Elsa online esiste in Edge, che è il browser aperto dall'icona. Chrome e l'iPhone usano la migliore voce italiana che hanno.</div>
+<p>Per cambiare i ritmi: la tabella <code>RITMI</code> in <code>frontend/src/voce.ts</code>.</p>
+
+<h2 id="s2">2. Fare una domanda</h2>
+<ol>
+<li>Apri una tappa, scheda Dialogo, poi Parla con loro.</li>
+<li>La prima volta accedi: utente <code>admin</code>, password nel file <code>secrets\admin_password</code>. L'accesso resta valido 30 giorni.</li>
+<li>Scegli il personaggio, oppure Falli discutere e proponi un tema.</li>
+<li>Scrivi, o premi Detta. Se detti, la risposta parte anche a voce.</li>
+</ol>
+<img src="img/chat.jpg" alt="Una risposta di Virgilio nel Limbo, con i versi citati e la frase in corso sulla mappa" width="1280" height="860">
+<p>Le risposte restano salvate nella tappa: rileggerle o riascoltarle non costa nulla. Il personaggio ricorda gli ultimi quattro scambi di quella tappa.</p>
+
+<h2 id="s3">3. Che cosa accade a ogni domanda</h2>
+<table>
+<thead><tr><th>Passo</th><th>Che cosa fa</th><th>Chiamate</th></tr></thead>
+<tbody>
+<tr><td>1. Controllo</td><td>lunghezza, personaggio presente, tentativi evidenti di aggirare le regole</td><td>0</td></tr>
+<tr><td>2. Contesto</td><td>note della tappa, canto intero, fino a quattro passi e tre tappe vicine, trovati per parole</td><td>0</td></tr>
+<tr><td>3. Tetto</td><td>prenota un posto; se i 20 sono finiti si ferma</td><td>0</td></tr>
+<tr><td>4. Risposta</td><td>il modello controlla il tema e risponde</td><td>1</td></tr>
+<tr><td>5. Verifica</td><td>battute, riferimenti e citazioni confrontati con il poema</td><td>0</td></tr>
+</tbody>
+</table>
+<p>Una richiesta rifiutata dal fornitore, per esempio per una chiave sbagliata, libera il posto. Una risposta fuori tema invece conta, perché è stata pagata.</p>
+
+<h2 id="s4">4. I versi non li scrive il modello</h2>
+<p>I modelli citano a memoria e sbagliano parole. Qui il modello può solo indicare il punto, per esempio <code>[Inferno 4, 34-42]</code>; il testo lo prende l'app.</p>
+<span class="label">Java</span>
+<pre><code><span class="c">// Lettore.java: vale solo un passo che il modello ha davvero ricevuto</span>
+<span class="k">if</span> (v != <span class="k">null</span> &amp;&amp; riferimenti &lt; MAX_RIFERIMENTI
+        &amp;&amp; forniti.<span class="f">stream</span>().<span class="f">anyMatch</span>(f -&gt; f.<span class="f">contiene</span>(v))) {
+    versi.<span class="f">add</span>(v);
+}</code></pre>
+<div class="warn"><strong>Che cosa resta non garantito.</strong> I versi sono autentici, ma il personaggio può interpretarli male o collegarli a sproposito. La pagina lo ricorda sopra le risposte.</div>
+
+<h2 id="s5">5. Limiti di tema</h2>
+<p>Si parla di Dante, della Commedia, delle sue fonti e della storia che serve a capirla. Il resto viene rifiutato con un messaggio.</p>
+<p>Il poema parla anche di suicidio, violenza e disperazione: le domande di studio sono ammesse. Se invece chi scrive parla di sé e sembra in pericolo, il personaggio smette di recitare e l'app indica il 112 e Telefono Amico. È un aiuto di base, affidato al giudizio del modello, e può non riconoscere ogni caso.</p>
+
+<h2 id="s6">6. Dove modificare</h2>
+<table>
+<thead><tr><th>Che cosa</th><th>File</th></tr></thead>
+<tbody>
+<tr><td>Istruzioni e carattere dei personaggi</td><td><code>backend/.../dialogo/Istruzioni.java</code></td></tr>
+<tr><td>Ricerca dei passi</td><td><code>backend/.../contenuti/Libro.java</code></td></tr>
+<tr><td>Chiamate ai fornitori</td><td><code>backend/.../ai/AiGateway.java</code></td></tr>
+<tr><td>Pagina delle domande</td><td><code>frontend/src/componenti/Conversazione.tsx</code></td></tr>
+</tbody>
+</table>
+<p>Se cambi una tappa o una scena, aggiorna la copia usata dal backend: <code>npm run esporta</code> nella cartella <code>frontend</code>. Un test avvisa se te ne dimentichi.</p>
+
+</div>
+</body>
+</html>

@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { cerca, piana, type Testo } from '../testo'
 import { DIALOGHI } from './dialoghi'
+import { pacchetto } from './pacchetto'
 import { CANTICHE, romano, TAPPE } from './indice'
 import type { Cantica } from './tipi'
 
@@ -69,6 +70,14 @@ describe('i dialoghi', () => {
     const attesi = t.guida === null ? ['Dante'] : ['Dante', id === 'rosa' ? 'Bernardo' : t.guida].sort()
     expect([...new Set(s.map((b) => b.voce))].sort()).toEqual(attesi)
     for (const b of s) { expect(b.testo.length, b.testo).toBeLessThanOrEqual(190); expect(b.testo).not.toMatch(/[«»"]/); expect(b.testo).toMatch(/[.?!]$/) }
+  })
+})
+
+describe('la copia nel backend', () => {
+  const copia = (f: string) => readFileSync(`../backend/src/main/resources/contenuti/${f}.json`, 'utf8')
+  it('è aggiornata (altrimenti: npm run esporta)', () => {
+    expect(copia('tappe') === pacchetto()).toBe(true)
+    for (const c of CANTICHE) expect(copia(c.id) === readFileSync(`public/testo/${c.id}.json`, 'utf8')).toBe(true)
   })
 })
 

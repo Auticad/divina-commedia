@@ -5,7 +5,8 @@ Il viaggio di Dante su uno spaccato 3D del suo mondo: l'Inferno sotto Gerusalemm
 - **60 tappe** dalla selva oscura alla visione di Dio. Per ognuna: racconto, versi con parafrasi, approfondimento, personaggi, pena e contrappasso.
 - **I 100 canti** completi, 14.233 versi, con ricerca.
 - **60 scene di dialogo** tra Dante e la sua guida, con le battute sulla mappa.
-- **Lettura ad alta voce** di scene, versi, spiegazioni e canti interi, con le voci del browser.
+- **Domande ai personaggi** e dialoghi su un tema scelto, scritti o dettati, con al massimo 20 chiamate al giorno (solo nell'app sul PC).
+- **Lettura ad alta voce** di scene, versi, spiegazioni e canti interi, con le voci del browser e un ritmo adatto ai versi.
 - Si installa come app e funziona senza rete.
 
 Parafrasi, spiegazioni e dialoghi sono scritti con l'aiuto dell'AI e non rivisti da uno specialista. Decisioni e fasi: [docs/progetto.md](docs/progetto.md).
@@ -23,9 +24,17 @@ Serve Docker Desktop.
 docker compose up -d --build
 ```
 
-Poi apri <http://localhost:8100>. Mappa e canti non chiedono accesso. Per la pagina Stato: utente `admin`, password nel file `secrets\admin_password`.
+Poi apri <http://localhost:8100>. Mappa e canti non chiedono accesso. Per le domande ai personaggi e la pagina Stato: utente `admin`, password nel file `secrets\admin_password`.
 
 Lo script copia le chiavi dalle variabili d'ambiente `ANTHROPIC_API_KEY` e `OPENAI_API_KEY` nella cartella `secrets\`, esclusa da Git.
+
+## Dal telefono
+
+A PC acceso e app avviata: doppio clic su `Divina-Commedia-iPhone.bat`. Rende l'app raggiungibile dai tuoi dispositivi con [Tailscale](https://tailscale.com), senza pubblicarla. Guida: `docs/F4-dal-telefono.html`.
+
+## Come risponde un personaggio
+
+Ogni domanda usa una sola chiamata. Il backend prepara il contesto (note della tappa, canto, passi trovati per parole), prenota un posto nel tetto e chiama il modello. Il modello indica i versi con il riferimento e il testo lo mette l'app, dal poema; i riferimenti a versi non forniti si scartano. Fino all'8 gennaio 2027 risponde Anthropic, poi OpenAI.
 
 ## Struttura
 
@@ -35,6 +44,7 @@ Lo script copia le chiavi dalle variabili d'ambiente `ANTHROPIC_API_KEY` e `OPEN
 | `frontend/src/contenuti/` | le 60 tappe e le 60 scene |
 | `frontend/public/testo/` | i 100 canti |
 | `backend/` | Java 21, Spring Boot 4.2, Spring Security, Flyway |
+| `backend/src/main/resources/contenuti/` | copia di tappe e canti per il backend: si aggiorna con `npm run esporta` |
 | `docs/` | progetto e guida di ogni fase |
 
 Database: PostgreSQL 17 con pgvector.

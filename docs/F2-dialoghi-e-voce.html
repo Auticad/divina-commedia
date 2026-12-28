@@ -92,16 +92,8 @@ td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
 <p>Lo stesso pulsante si trova in Racconto, Versi, Approfondisci e in testa a ogni canto. I versi si evidenziano a terzine.</p>
 
 <h2 id="s3">3. Le voci</h2>
-<p>Sono quelle italiane installate nel browser, quindi cambiano da un dispositivo all'altro. L'app sceglie prima le più naturali e distingue i personaggi.</p><table>
-<thead><tr><th>Che cosa trova</th><th>Che cosa fa</th></tr></thead>
-<tbody>
-<tr><td>Più voci maschili</td><td>una per Dante, una per Virgilio, una per san Bernardo</td></tr>
-<tr><td>Una sola voce</td><td>la stessa per tutti, con toni diversi</td></tr>
-<tr><td>Nessuna voce italiana</td><td>le battute scorrono in silenzio, con il tempo per leggerle, e la pagina lo dice</td></tr>
-</tbody>
-</table>
-<div class="warn"><strong>Riservatezza.</strong> Alcune voci, come quelle online di Edge e quelle di Google in Chrome, elaborano il testo sui server del produttore. Qui il testo è pubblico. Dalla fase 3 sarebbero lette anche le risposte alle tue domande: la voce resterà facoltativa.</div>
-<p>L'assegnazione è in <code>frontend/src/voce.ts</code>. Le voci maschili si riconoscono dal nome: se sul tuo PC Dante ha una voce femminile, basta aggiungere il nome mancante all'elenco <code>UOMINI</code>.</p>
+<p>Sono quelle italiane del browser, quindi cambiano da un dispositivo all'altro. La prima versione ne alterava il tono e sceglieva la voce sbagliata: la correzione è spiegata nella guida F3.</p>
+<div class="warn"><strong>Riservatezza.</strong> Le voci online di Edge e quelle di Google in Chrome elaborano il testo sui server del produttore. Vale anche per le risposte alle tue domande: la voce resta facoltativa.</div>
 
 <h2 id="s4">4. Correggere una scena</h2>
 <p>Le scene sono tutte in <code>frontend/src/contenuti/dialoghi.ts</code>. <code>D</code> è Dante, <code>V</code> Virgilio, <code>B</code> Beatrice, <code>S</code> san Bernardo.</p>

@@ -1,7 +1,12 @@
 package it.divinacommedia.security;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
 import java.time.Duration;
+import java.util.HexFormat;
+import java.util.UUID;
 
 import jakarta.servlet.DispatcherType;
 import jakarta.servlet.FilterChain;
@@ -22,7 +27,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.HttpStatusEntryPoint;
 import org.springframework.security.web.authentication.logout.HttpStatusReturningLogoutSuccessHandler;
-import org.springframework.security.web.authentication.www.BasicAuthenticationFilter;
+import org.springframework.security.web.authentication.rememberme.RememberMeAuthenticationFilter;
 import org.springframework.security.web.csrf.CookieCsrfTokenRepository;
 import org.springframework.security.web.csrf.CsrfToken;
 import org.springframework.security.web.csrf.CsrfTokenRequestAttributeHandler;
@@ -48,12 +53,13 @@ public class SecurityConfig {
     }
 
     @Bean
-    SecurityFilterChain filterChain(HttpSecurity http, RateLimiter loginLimiter) throws Exception {
+    SecurityFilterChain filterChain(HttpSecurity http, RateLimiter loginLimiter, AppUserDetailsService users, AppProperties props) throws Exception {
         http
                 .csrf(csrf -> csrf
                         .csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
                         .csrfTokenRequestHandler(new CsrfTokenRequestAttributeHandler()))
-                .addFilterAfter(new CsrfCookieFilter(), BasicAuthenticationFilter.class)
+                // dopo l'accesso ricordato: quel passaggio cambia il token, e la pagina deve ricevere quello nuovo
+                .addFilterAfter(new CsrfCookieFilter(), RememberMeAuthenticationFilter.class)
                 .addFilterBefore(new LoginRateLimitFilter(loginLimiter),
                         org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter.class)
                 .authorizeHttpRequests(auth -> auth
@@ -78,12 +84,29 @@ public class SecurityConfig {
                             res.setContentType(MediaType.APPLICATION_JSON_VALUE);
                             res.getWriter().write("{\"message\":\"Credenziali non valide\"}");
                         }))
-                .logout(l -> l.logoutUrl("/api/auth/logout")
+                // I contenitori si fermano quando chiudi la finestra e le sessioni si perdono: questo cookie firmato evita
+                // di riscrivere la password a ogni avvio. La chiave deriva dalla password: cambiarla annulla tutti gli accessi.
+                .rememberMe(r -> r.alwaysRemember(true).userDetailsService(users).key(rememberKey(props))
+                        .rememberMeCookieName("commedia-accesso").tokenValiditySeconds(30 * 24 * 3600))
+                .logout(l -> l.deleteCookies("commedia-accesso").logoutUrl("/api/auth/logout")
                         .logoutSuccessHandler(new HttpStatusReturningLogoutSuccessHandler(HttpStatus.NO_CONTENT)))
                 .exceptionHandling(e -> e.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
                 .httpBasic(b -> b.disable())
                 .sessionManagement(s -> s.sessionFixation(f -> f.changeSessionId()));
         return http.build();
+    }
+
+    private static String rememberKey(AppProperties props) {
+        String p = props.bootstrap().adminPassword();
+        if (p == null || p.isBlank()) {
+            return UUID.randomUUID().toString();
+        }
+        try {
+            byte[] h = MessageDigest.getInstance("SHA-256").digest(("accesso|" + p).getBytes(StandardCharsets.UTF_8));
+            return HexFormat.of().formatHex(h);
+        } catch (NoSuchAlgorithmException e) {
+            throw new IllegalStateException(e);
+        }
     }
 
     static String clientKey(HttpServletRequest req) {

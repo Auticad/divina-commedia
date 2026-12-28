@@ -100,15 +100,44 @@ a:hover { color: var(--inchiostro); }
 .partenza { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0; }
 .cantiche { list-style: none; margin: 0 0 1.2rem; padding: 0; display: flex; gap: 1.4rem; font-size: 1.2rem; }
 .dialogo { list-style: none; margin: 0; padding: 0; }
-.dialogo li { padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--carminio); margin-bottom: .9rem; }
+.dialogo > li { padding: .1rem 0 .1rem .9rem; border-left: 3px solid var(--carminio); margin-bottom: .9rem; }
 .dialogo .virgilio { border-color: #3f5f80; }
 .dialogo .beatrice { border-color: #3f7a52; }
 .dialogo .bernardo { border-color: var(--seppia); }
-.dialogo p { margin: 0; }
-.dialogo li.detta { background: var(--carta); border-left-width: 8px; padding-left: .6rem; }
+.dialogo > li > p { margin: 0; }
+.dialogo > li.detta { background: var(--carta); border-left-width: 8px; padding-left: .6rem; }
 .ascolta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .8rem; margin: .2rem 0 1rem; }
 .ascolta .btn { gap: .4rem; min-height: 42px; }
 .ascolta .nota { flex: 1 1 14rem; }
+
+.ascolta .tasto[aria-expanded='true'] { border-color: var(--seppia); background: var(--carta); }
+.regola { flex: 1 1 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .5rem .8rem; padding: .8rem .9rem; border: 1px solid var(--tblr-border-color); background: #f8f0d9; }
+.regola .form-select { background-color: #faf4e2; font-size: 1.05rem; color: var(--inchiostro); }
+.regola .spunta, .regola .nota { grid-column: 1 / -1; margin: 0; }
+.spunta input { width: 1.1rem; height: 1.1rem; margin-right: .35rem; accent-color: var(--carminio); vertical-align: -.1rem; }
+
+.bivio { display: flex; margin-bottom: 1rem; border: 1px solid var(--seppia); }
+.bivio button { flex: 1; min-height: 42px; border: 0; background: transparent; color: var(--inchiostro); }
+.bivio button + button { border-left: 1px solid var(--seppia); }
+.bivio button:hover { background: var(--carta); }
+.bivio button[aria-pressed='true'] { background: var(--inchiostro); color: #f6ecd2; }
+.domanda { padding-bottom: .4rem; }
+.chi { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; margin-bottom: .4rem; }
+.chi label { display: inline-flex; align-items: center; gap: .4rem; min-height: 38px; cursor: pointer; }
+.chi input { width: 1.1rem; height: 1.1rem; accent-color: var(--cantica); }
+.domanda textarea { font-size: 1.125rem; resize: vertical; }
+.azioni { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .7rem 0; }
+.azioni .btn { gap: .4rem; min-height: 42px; }
+.azioni .btn[aria-pressed='true'] { border-color: var(--carminio); color: var(--carminio); }
+.domanda .spunti { hyphens: none; margin-bottom: .5rem; color: var(--seppia); }
+.spunti button { display: block; border: 0; background: none; padding: .15rem .3rem .15rem 0; color: var(--inchiostro); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; text-align: left; }
+.scambio { border-top: 1px solid var(--tblr-border-color); padding-top: .9rem; }
+.scambio h3 { margin: 0 0 .6rem; color: var(--inchiostro); overflow-wrap: anywhere; }
+.scambio blockquote { margin: .5rem 0 .2rem; padding: 0; }
+.scambio blockquote .versi { margin-bottom: .2rem; font-style: italic; }
+.scambio blockquote .versi .numero { font-style: normal; }
+.scambio blockquote a { display: inline-block; padding-left: 2.9rem; margin-bottom: .4rem; }
+.scambio .aiuto { font-size: 1.2rem; }
 
 .versi { list-style: none; margin: 0 0 1rem; padding: 0; line-height: 1.55; }
 .versi li { position: relative; padding-left: 3.6rem; text-indent: -1rem; }

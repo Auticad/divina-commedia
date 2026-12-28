@@ -19,7 +19,9 @@ public record AppProperties(@NotNull Ai ai, @NotNull Limits limits, @NotNull Boo
      * Le chiavi restano nel backend: l'interfaccia sa solo se ci sono.
      */
     public record Ai(@Pattern(regexp = "auto|anthropic|openai") String provider, @NotNull LocalDate anthropicUntil,
-                     String anthropicApiKey, String openaiApiKey, @NotBlank String anthropicModel, @NotBlank String openaiModel) {
+                     String anthropicApiKey, String openaiApiKey, @NotBlank String anthropicModel, @NotBlank String openaiModel,
+                     @NotBlank String anthropicBaseUrl, @NotBlank String openaiBaseUrl, String anthropicThinking,
+                     String openaiReasoningEffort) {
 
         @Override
         public String toString() {
