@@ -1,0 +1,104 @@
+import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { nomeCantica, romano, TAPPE } from '../contenuti/indice'
+import { DIALOGHI } from '../contenuti/dialoghi'
+import type { Battuta, Tappa } from '../contenuti/tipi'
+import { useTesto } from '../testo'
+import { useLettura, type Pezzo } from '../voce'
+import Ascolta from './Ascolta'
+import Versi from './Versi'
+
+const SCHEDE = ['racconto', 'dialogo', 'versi', 'approfondisci'] as const
+type Scheda = (typeof SCHEDE)[number]
+const NOMI: Record<Scheda, string> = { racconto: 'Racconto', versi: 'Versi', approfondisci: 'Approfondisci', dialogo: 'Dialogo' }
+
+/** I versi si leggono e si evidenziano a terzine. */
+export const terzine = (versi: string[]): Pezzo[] => Array.from({ length: Math.ceil(versi.length / 3) }, (_, k) => ({ voce: 'Dante', testo: versi.slice(k * 3, k * 3 + 3).join(' ') }))
+
+function Brano({ t }: { t: Tappa }) {
+  const { testo, errore } = useTesto(t.cantica)
+  const { qui, muta, avvia, ferma } = useLettura()
+  const { canto, da, a } = t.brano
+  if (errore) return <p role="alert">{errore}</p>
+  if (!testo) return <p role="status">Apro il libro…</p>
+  const versi = testo[canto - 1].slice(da - 1, a)
+  return (
+    <>
+      <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(terzine(versi))} ferma={ferma} nome="Ascolta i versi" />
+      <h3>{nomeCantica(t.cantica)} {romano(canto)}, {da}-{a}</h3>
+      <Versi versi={versi} da={da} evidenzia={qui === null ? undefined : [da + qui * 3, da + qui * 3 + 2]} />
+      <h3>In italiano di oggi</h3>
+      <p>{t.parafrasi}</p>
+      <Link to={`/canti/${t.cantica}/${canto}?v=${da}-${a}`}>Leggi il canto intero</Link>
+    </>
+  )
+}
+
+function Racconto({ t }: { t: Tappa }) {
+  const { qui, muta, avvia, ferma } = useLettura()
+  const pezzi: Pezzo[] = [t.essenziale, t.pena, t.contrappasso].filter((x) => x !== undefined).map((testo) => ({ voce: 'Narratore', testo }))
+  return (
+    <>
+      <p className="essenziale">{t.essenziale}</p>
+      <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(pezzi)} ferma={ferma} />
+      {t.pena && <><h3>{t.cantica === 'inferno' ? 'La pena' : 'L’espiazione'}</h3><p>{t.pena}</p></>}
+      {t.contrappasso && <><h3>Il contrappasso</h3><p>{t.contrappasso}</p></>}
+      <h3>Chi si incontra</h3>
+      <dl className="personaggi">{t.personaggi.map((p) => <div key={p.nome}><dt>{p.nome}</dt><dd>{p.chi}</dd></div>)}</dl>
+    </>
+  )
+}
+
+function Approfondimento({ t }: { t: Tappa }) {
+  const { qui, muta, avvia, ferma } = useLettura()
+  return (
+    <>
+      <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia([{ voce: 'Narratore', testo: t.approfondimento }])} ferma={ferma} />
+      <p>{t.approfondimento}</p>
+    </>
+  )
+}
+
+function Dialogo({ t, parla }: { t: Tappa; parla: (b: Battuta | null) => void }) {
+  const scena = DIALOGHI[t.id]
+  const { qui, muta, avvia, ferma } = useLettura()
+  const lista = useRef<HTMLUListElement>(null)
+  useEffect(() => {
+    parla(qui === null ? null : scena[qui])
+    if (qui !== null) lista.current?.children[qui]?.scrollIntoView({ block: 'nearest' })
+  }, [qui, scena, parla])
+  useEffect(() => () => parla(null), [parla])
+  return (
+    <>
+      <p className="nota">Scena scritta per quest’app: non sono versi di Dante.</p>
+      <Ascolta attiva={qui !== null} muta={muta} avvia={() => void avvia(scena)} ferma={ferma} nome="Avvia la scena" />
+      <ul className="dialogo" ref={lista}>{scena.map((b, k) => <li key={k} className={`${b.voce.toLowerCase()}${k === qui ? ' detta' : ''}`}><strong>{b.voce}</strong><p>{b.testo}</p></li>)}</ul>
+    </>
+  )
+}
+
+export default function Pannello({ i, vai, parla }: { i: number; vai: (i: number) => void; parla: (b: Battuta | null) => void }) {
+  const t = TAPPE[i]
+  const [attiva, setScheda] = useState<Scheda>('racconto')
+  const cima = useRef<HTMLDivElement>(null)
+  useEffect(() => { cima.current?.scrollTo(0, 0) }, [i, attiva])
+  const canti = t.canti.length === 1 ? `Canto ${romano(t.canti[0])}` : `Canti ${romano(t.canti[0])}-${romano(t.canti.at(-1)!)}`
+  return (
+    <div className={`pannello ${t.cantica}`}>
+      <div className="capo">
+        <h1>{t.titolo}</h1>
+        <p>{t.luogo}. {nomeCantica(t.cantica)}, {canti.toLowerCase().replace(/[ivxl]+/g, (m, k: number) => (k > 4 ? m.toUpperCase() : m))}</p>
+        <div className="schede" role="tablist" aria-label="Contenuti della tappa">
+          {SCHEDE.map((s) => <button key={s} type="button" role="tab" id={`tab-${s}`} aria-selected={s === attiva} aria-controls="foglio" onClick={() => setScheda(s)}>{NOMI[s]}</button>)}
+        </div>
+      </div>
+      <div className="foglio" id="foglio" role="tabpanel" aria-labelledby={`tab-${attiva}`} tabIndex={0} ref={cima}>
+        {attiva === 'racconto' && <Racconto key={t.id} t={t} />}
+        {attiva === 'dialogo' && <Dialogo key={t.id} t={t} parla={parla} />}
+        {attiva === 'versi' && <Brano key={t.id} t={t} />}
+        {attiva === 'approfondisci' && <Approfondimento key={t.id} t={t} />}
+        {i < TAPPE.length - 1 && <button type="button" className="avanti" onClick={() => vai(i + 1)}>Prosegui: {TAPPE[i + 1].luogo}</button>}
+      </div>
+    </div>
+  )
+}

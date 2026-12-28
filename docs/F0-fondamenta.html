@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F0: fondamenta e avvio, Divina Commedia</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html, body { background: #fff; }
+body { margin: 0; color: #1c1c1c; font: 16px/1.62 "IBM Plex Sans", "Segoe UI", Arial, sans-serif; }
+.page { max-width: 860px; margin: 0 auto; padding: 40px 28px 72px; }
+.cover { border-bottom: 3px solid #e6a817; padding-bottom: 20px; margin-bottom: 24px; }
+.kicker, .meta { font-size: 13px; color: #5f5f5f; margin: 0; }
+h1 { font-size: 36px; line-height: 1.15; margin: 10px 0; color: #e6a817; }
+.subtitle { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 25px; line-height: 1.25; color: #e6a817; margin: 46px 0 14px; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin: 4px 0; }
+a { color: #8a6200; }
+img { display: block; width: 100%; height: auto; border: 1px solid #e7e2d6; margin: 0 0 18px; }
+.summary, .toc { background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 20px; margin: 0 0 24px; }
+.summary p { margin: 0; }
+.toc ol { margin: 4px 0 0; padding-left: 22px; }
+.toc a { color: #1c1c1c; text-decoration: none; }
+code { font-family: "IBM Plex Mono", Consolas, monospace; font-size: .88em; background: #f0ede8; color: #8b4513; padding: 1px 5px; border-radius: 3px; }
+.label { display: inline-block; background: #f5edd8; color: #5c4a14; font: 12px "IBM Plex Mono", Consolas, monospace; padding: 3px 10px; border-left: 3px solid #e6a817; }
+pre { margin: 0 0 18px; background: #fffdf0; border-left: 3px solid #e6a817; padding: 14px 16px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; }
+pre code { background: none; color: #000; padding: 0; font-size: inherit; }
+pre .k { color: #b8860b; font-weight: 600; }
+pre .s { color: #2e7d32; }
+pre .n { color: #b85c00; }
+pre .v { color: #6a1b9a; font-style: italic; }
+pre .c { color: #6a6a6a; font-style: italic; }
+pre .f { color: #1565c0; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 18px; font-size: 14.5px; }
+thead th { background: #e6a817; color: #1c1c1c; text-align: left; padding: 8px 10px; }
+td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
+.warn { background: #fff8e1; border-left: 3px solid #e6a817; padding: 12px 16px; margin: 0 0 18px; }
+.ok { background: #e8f5e9; border-left: 3px solid #2e7d32; padding: 12px 16px; margin: 0 0 18px; }
+@media print {
+  @page { size: A4; margin: 14mm 0; }
+  body { font-size: 11pt; }
+  .page { max-width: none; padding: 0 12mm; }
+  pre { white-space: pre-wrap; }
+  pre, table, img, .warn, .ok, .summary, .toc { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="cover">
+<p class="kicker">Divina Commedia</p>
+<h1>F0: fondamenta e avvio</h1>
+<p class="subtitle">Testo del poema, database, accesso, app installabile e pubblicazione.</p>
+<p class="meta">28 dicembre 2026</p>
+</header>
+
+<div class="summary"><p><strong>In sintesi.</strong> Con un doppio clic parte un'app in tre contenitori, raggiungibile solo dal tuo PC. Mappa e canti sono aperti; la password serve per la pagina Stato e poi per la chat. In questa fase nessuna chiamata a pagamento parte.</p></div>
+
+<nav class="toc"><strong>Indice</strong>
+<ol>
+<li><a href="#s1">Avviare l'app</a></li>
+<li><a href="#s2">Come è fatta</a></li>
+<li><a href="#s3">Il testo del poema</a></li>
+<li><a href="#s4">Chi risponde e quante volte</a></li>
+<li><a href="#s5">Pubblicare</a></li>
+<li><a href="#s6">Che cosa è stato provato</a></li>
+<li><a href="#s7">Se qualcosa non va</a></li>
+</ol></nav>
+
+<h2 id="s1">1. Avviare l'app</h2>
+<ol>
+<li>Fai doppio clic su <code>Crea icona sul Desktop.bat</code>. Serve una volta sola.</li>
+<li>Apri l'icona Divina Commedia sul Desktop. Accende Docker se è spento, prepara le chiavi e apre l'app in una finestra. La prima volta servono alcuni minuti.</li>
+<li>Quando chiudi la finestra i contenitori si fermano. I dati restano.</li>
+</ol>
+<h3>Gli stessi passi a mano</h3>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\divina-commedia
+.\scripts\init-secrets.ps1
+<span class="k">docker</span> compose up <span class="f">-d --build</span>   <span class="c"># accende</span>
+<span class="k">docker</span> compose stop            <span class="c"># spegne, i dati restano</span></code></pre>
+<p>L'indirizzo è <code>http://localhost:8100</code>. Per la pagina Stato l'utente è <code>admin</code>, la password è nel file <code>secrets\admin_password</code>.</p>
+<div class="warn"><strong>Attenzione.</strong> <code>docker compose down -v</code> cancella anche il database.</div>
+
+<h2 id="s2">2. Come è fatta</h2>
+<pre><code>browser → frontend (nginx, porta 8100) → backend (Spring Boot) → postgres (pgvector)</code></pre><table>
+<thead><tr><th>Contenitore</th><th>Compito</th></tr></thead>
+<tbody>
+<tr><td><code>frontend</code></td><td>Mappa, tappe, canti. Inoltra <code>/api</code> al backend. Porta aperta solo su <code>127.0.0.1</code>.</td></tr>
+<tr><td><code>backend</code></td><td>Accesso, stato, scelta del fornitore, tetto giornaliero.</td></tr>
+<tr><td><code>postgres</code></td><td>PostgreSQL 17 con pgvector, per la ricerca nei canti della fase 3.</td></tr>
+<tr><td><code>pgadmin</code></td><td>Facoltativo: <code>docker compose --profile strumenti up -d</code>, poi <code>http://localhost:5058</code>.</td></tr>
+</tbody>
+</table>
+<p>La stessa interfaccia produce due versioni. Quella per Docker parla con il backend. Quella per GitHub Pages non ha server: niente Stato e, in futuro, niente chat dal vivo.</p>
+<span class="label">bash</span>
+<pre><code><span class="k">npm</span> run build         <span class="c"># per Docker, cartella dist</span>
+<span class="k">npm</span> run build:pages   <span class="c"># per GitHub Pages, cartella dist-pages</span></code></pre>
+
+<h2 id="s3">3. Il testo del poema</h2>
+<p>I 14.233 versi vengono dall'edizione digitale del Project Gutenberg. Lo script <code>scripts/prepara-testo.py</code> li confronta uno per uno con quelli di Wikisource.</p><table>
+<thead><tr><th>Controllo</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>Canti e versi per cantica</td><td>34, 33, 33 canti; 4.720, 4.755, 4.758 versi. Uguali nelle due fonti.</td></tr>
+<tr><td>Versi diversi</td><td>41</td></tr>
+<tr><td>Corretti nella base</td><td>16: refusi e parole troncate, per esempio <code>ch’attiende</code> al posto di <code>ch’attende</code>.</td></tr>
+<tr><td>Lezioni conservate</td><td>25: varianti di grafia o di edizione. La scelta è mia e non è stata verificata su un'edizione critica a stampa.</td></tr>
+</tbody>
+</table>
+
+<h2 id="s4">4. Chi risponde e quante volte</h2>
+<p>Fino all'8 gennaio 2027 compreso risponderà Anthropic, dal 9 gennaio OpenAI. Il cambio è automatico e segue l'ora italiana.</p>
+<span class="label">.env, solo se vuoi cambiare</span>
+<pre><code><span class="v">AI_PROVIDER</span>=<span class="s">auto</span>              <span class="c"># oppure anthropic, openai</span>
+<span class="v">ANTHROPIC_UNTIL</span>=<span class="s">2027-01-08</span>
+<span class="v">DAILY_MAX_CALLS</span>=<span class="n">20</span></code></pre>
+<p>Il posto si prenota prima di chiamare: con due richieste nello stesso istante il limite regge. Una chiamata che non raggiunge il fornitore libera il posto.</p>
+<div class="ok">Il tetto è già scritto e provato con 40 richieste contemporanee: ne passano 20. Entrerà in funzione con la chat, nella fase 3.</div>
+
+<h2 id="s5">5. Pubblicare</h2>
+<p>Commit e push restano a te. Crea su GitHub un repository vuoto e pubblico, <code>divina-commedia</code>.</p>
+<span class="label">PowerShell</span>
+<pre><code><span class="k">cd</span> C:\dev\divina-commedia
+<span class="k">git</span> init <span class="f">-b</span> main
+<span class="k">git</span> add .
+<span class="k">git</span> status                      <span class="c"># la cartella secrets non deve comparire</span>
+<span class="k">git</span> commit <span class="f">-m</span> <span class="s">"Divina Commedia: mappa, tappe e canti"</span>
+<span class="k">git</span> remote add origin https://github.com/Auticad/divina-commedia.git
+<span class="k">git</span> push <span class="f">-u</span> origin main</code></pre>
+<p>Poi, nel repository: Settings, Pages, Source: GitHub Actions. Se il primo passaggio di Pages è fallito perché l'impostazione mancava, rilancialo da Actions. L'indirizzo sarà <code>https://auticad.github.io/divina-commedia/</code>.</p>
+<h3>Installarla sul telefono</h3>
+<p>Apri quell'indirizzo in Safari, poi Condividi, Aggiungi alla schermata Home. Dopo la prima apertura funziona anche senza rete.</p>
+
+<h2 id="s6">6. Che cosa è stato provato</h2>
+<table>
+<thead><tr><th>Prova</th><th>Esito</th></tr></thead>
+<tbody>
+<tr><td>12 test del backend su HTTP reale, con PostgreSQL 16 e pgvector</td><td>superati</td></tr>
+<tr><td>Test dell'interfaccia su testo, citazioni, tappe e percorso</td><td>superati</td></tr>
+<tr><td>Accesso, errore di password, stato e uscita in un browser</td><td>funzionano</td></tr>
+<tr><td>Apertura e lettura di un canto senza rete</td><td>funzionano</td></tr>
+<tr><td>Versione per Pages in una sottocartella</td><td>funziona</td></tr>
+<tr><td>Configurazione di Docker Compose</td><td>valida</td></tr>
+<tr><td>Avvio sul PC</td><td>l'app si apre, confermato il 28 dicembre 2026</td></tr>
+<tr><td>Pubblicazione su Pages e installazione su iPhone</td><td><strong>da provare</strong></td></tr>
+</tbody>
+</table>
+
+<h2 id="s7">7. Se qualcosa non va</h2>
+<table>
+<thead><tr><th>Sintomo</th><th>Rimedio</th></tr></thead>
+<tbody>
+<tr><td>La porta 8100 è occupata</td><td>Scrivi <code>FRONTEND_PORT=8101</code> nel file <code>.env</code>. L'icona legge il nuovo valore.</td></tr>
+<tr><td>Una chiave risulta mancante</td><td>Imposta la variabile d'ambiente, riesegui <code>init-secrets.ps1</code>, poi <code>docker compose up -d --force-recreate backend</code>.</td></tr>
+<tr><td>La password non funziona</td><td>Vale quella del primo avvio: cambiare il file dopo non cambia l'utente già creato.</td></tr>
+<tr><td>Altro errore</td><td><code>docker compose logs backend --tail 50</code></td></tr>
+</tbody>
+</table>
+
+</div>
+</body>
+</html>

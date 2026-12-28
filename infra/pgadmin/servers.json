@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Divina Commedia",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "divinacommedia",
+      "Username": "divinacommedia",
+      "SSLMode": "prefer",
+      "Comment": "La password è nel file secrets/db_password"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: divina-commedia
+  config:
+    # Segreti di Docker: ogni file in /run/secrets/ diventa una proprietà (nome file = nome proprietà).
+    import: "optional:configtree:/run/secrets/"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/divinacommedia}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASSWORD:postgres}
+
+server:
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 8h
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${COOKIE_SECURE:false}
+  shutdown: graceful
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+app:
+  ai:
+    # auto = Anthropic fino alla data indicata compresa, poi OpenAI. Oppure: anthropic, openai.
+    provider: ${AI_PROVIDER:auto}
+    anthropic-until: ${ANTHROPIC_UNTIL:2027-01-08}
+    anthropic-api-key: ${ANTHROPIC_API_KEY:}
+    openai-api-key: ${OPENAI_API_KEY:}
+    anthropic-model: ${ANTHROPIC_CHAT_MODEL:claude-haiku-5-5}
+    openai-model: ${OPENAI_CHAT_MODEL:gpt-6-luna}
+  limits:
+    daily-max-calls: ${DAILY_MAX_CALLS:20}
+  bootstrap:
+    admin-username: admin
+    admin-password: ${APP_ADMIN_PASSWORD:}
+  security:
+    login-max-attempts: 5
+    login-window-minutes: 10

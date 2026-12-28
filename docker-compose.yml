@@ -1,0 +1,110 @@
+# Divina Commedia: tutto in Docker, uso locale.
+# Avvio consigliato su Windows: doppio clic su Divina-Commedia.bat
+# A mano:  .\scripts\init-secrets.ps1   (solo la prima volta)   poi   docker compose up -d --build
+# Le porte sono pubblicate solo su 127.0.0.1: l'app non è raggiungibile dalla rete locale.
+
+name: divina-commedia
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: divinacommedia
+      POSTGRES_USER: divinacommedia
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U divinacommedia -d divinacommedia"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    networks: [backend]
+
+  backend:
+    build:
+      context: ./backend
+    restart: unless-stopped
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/divinacommedia
+      DB_USER: divinacommedia
+      AI_PROVIDER: ${AI_PROVIDER:-auto}
+      ANTHROPIC_UNTIL: ${ANTHROPIC_UNTIL:-2027-01-08}
+      ANTHROPIC_CHAT_MODEL: ${ANTHROPIC_CHAT_MODEL:-claude-haiku-5-5}
+      OPENAI_CHAT_MODEL: ${OPENAI_CHAT_MODEL:-gpt-6-luna}
+      DAILY_MAX_CALLS: ${DAILY_MAX_CALLS:-20}
+      TZ: Europe/Rome
+      JAVA_TOOL_OPTIONS: -XX:MaxRAMPercentage=70
+    secrets:
+      # Spring li legge da /run/secrets: il nome del file è il nome della proprietà
+      - source: db_password
+        target: spring.datasource.password
+      - source: admin_password
+        target: app.bootstrap.admin-password
+      - source: anthropic_api_key
+        target: app.ai.anthropic-api-key
+      - source: openai_api_key
+        target: app.ai.openai-api-key
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/actuator/health/readiness"]
+      interval: 10s
+      timeout: 3s
+      retries: 12
+      start_period: 40s
+    networks: [backend, frontend]
+
+  frontend:
+    build:
+      context: ./frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8100}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks: [frontend]
+
+  # Facoltativo, per guardare le tabelle:  docker compose --profile strumenti up -d
+  pgadmin:
+    image: dpage/pgadmin4:9
+    profiles: [strumenti]
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD_FILE: /run/secrets/pgadmin_password
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    secrets:
+      - pgadmin_password
+    volumes:
+      - ./infra/pgadmin/servers.json:/pgadmin4/servers.json:ro
+    ports:
+      - "127.0.0.1:${PGADMIN_PORT:-5058}:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks: [backend]
+
+networks:
+  backend:
+  frontend:
+
+volumes:
+  pgdata:
+
+secrets:
+  db_password:
+    file: ./secrets/db_password
+  admin_password:
+    file: ./secrets/admin_password
+  anthropic_api_key:
+    file: ./secrets/anthropic_api_key
+  openai_api_key:
+    file: ./secrets/openai_api_key
+  pgadmin_password:
+    file: ./secrets/pgadmin_password

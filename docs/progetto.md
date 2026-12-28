@@ -1,0 +1,52 @@
+# Divina Commedia: progetto e decisioni
+
+Approvato il 28 dicembre 2026.
+
+## Scopo
+
+Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio, leggere i versi nel punto in cui accadono e capirli. L'app funziona se chi la usa sa dire dove si trova Dante, che cosa vede e perché.
+
+## Decisioni
+
+| Tema | Scelta | Di chi |
+|---|---|---|
+| Percorso | tutte e tre le cantiche; guide Virgilio, Beatrice, san Bernardo | Pietro |
+| Dialoghi | tra i personaggi a ogni tappa (scritti), su un tema a scelta (generati), con chi legge, e con voce | Pietro |
+| Chat fuori dal PC | dal telefono via Tailscale, a PC acceso; il sito pubblico mostra solo testi già scritti | Pietro |
+| Aspetto | atlante antico: carta, inchiostro, tratteggio | Pietro |
+| Chiamate | 20 al giorno; Anthropic, poi OpenAI | Pietro |
+| Pubblicazione | GitHub Pages e PWA | Pietro |
+| Passaggio a OpenAI | automatico il 9 gennaio 2027, quando scade il credito Anthropic | proposta |
+| Conteggio | si contano le chiamate vere; uno scambio intero tra i personaggi ne usa una | proposta |
+| Accesso | mappa e canti aperti; password solo per stato e chat | proposta |
+| Tappe | 60: 30 Inferno, 17 Purgatorio, 13 Paradiso | proposta |
+
+## Regole
+
+1. **Dante e non Dante.** I versi sono sempre riconoscibili. Nelle spiegazioni, ciò che sta tra «virgolette basse» è citazione letterale: un test lo controlla nel testo del poema.
+2. **Dialoghi.** Sono scene scritte per l'app o generate, e la pagina lo dice. Nelle scene non si usano virgolette basse: un test lo controlla.
+3. **Testo.** 14.233 versi da due edizioni digitali confrontate. Differivano in 41 versi: 16 corretti nella base, 25 lezioni conservate. L'elenco è in `scripts/prepara-testo.py`.
+4. **Mappa.** Uno schema, non una scala reale. Il percorso infernale gira sempre a sinistra senza chiudere il cerchio (Inf. XIV, 124-127) e al centro della Terra la carta si capovolge (Inf. XXXIV, 76-111).
+5. **Chiavi.** Solo nel backend. Mai nel sito pubblico, mai nei log.
+
+## Strade valutate
+
+- **Un solo frontend per le due versioni (scelta).** La versione pubblica è la stessa app senza server. Niente doppioni.
+- **Base di best-philosophers per il backend (scelta).** Accesso, sicurezza e avvio con un clic sono già collaudati. Si copia solo ciò che serve.
+- **Contenuti nel database.** Scartata: il sito pubblico non ha un database, e i testi andrebbero esportati ogni volta.
+- **Modelli 3D pronti.** Scartata: pesano, hanno licenze da verificare e stonano con lo stile da incisione. Qui la geometria è calcolata.
+
+## Fasi
+
+| Fase | Contenuto | Si chiude quando | Stato |
+|---|---|---|---|
+| F0 | struttura, testo dei canti, database, accesso, avvio, PWA, Pages | l'app parte sul PC | avviata sul PC; Pages da pubblicare |
+| F1 | spaccato 3D, 60 tappe, canti e ricerca | il formato è approvato | approvata il 28 dicembre 2026 |
+| F2 | dialoghi scritti per tutte le tappe, lettura ad alta voce | ogni tappa ha la sua scena | scritta, da ascoltare sul PC |
+| F3 | chat con i personaggi e dialoghi su un tema, dettatura | la ventunesima chiamata non parte; i versi citati esistono | |
+| F4 | uso dal telefono con Tailscale | la chat risponde dall'iPhone | |
+| F5 | prove finali e pubblicazione | il push è di Pietro | |
+
+## Correzioni
+
+- 28 dicembre 2026: ingrandendo la mappa si poteva solo ruotare. Ora il trascinamento sposta, lo zoom va verso il puntatore e ogni tappa resta cliccabile, con il nome o con un punto.
