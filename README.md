@@ -28,7 +28,7 @@ docker compose up -d --build
 
 Poi apri <http://localhost:8100>. Mappa e canti non chiedono accesso. Per le domande ai personaggi e la pagina Stato: utente `admin`, password nel file `secrets\admin_password`.
 
-Lo script copia le chiavi dalle variabili d'ambiente `ANTHROPIC_API_KEY` e `OPENAI_API_KEY` nella cartella `secrets\`, esclusa da Git.
+Le chiavi si leggono dalle variabili d'ambiente `OPENAI_API_KEY` e `APP_ANTHROPIC_API_KEY`; nella cartella `secrets\`, esclusa da Git, restano solo le password.
 
 ## Dal telefono
 
