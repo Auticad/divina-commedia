@@ -23,7 +23,7 @@ Uno strumento di studio e divulgazione: seguire il viaggio di Dante nello spazio
 | Una chiamata per domanda | controllo di tema, risposta e riferimenti insieme; nessun nuovo tentativo automatico | proposta |
 | Ricerca | per parole, non per significato: gli embedding costerebbero una seconda chiamata a domanda | proposta |
 | Accesso ricordato | 30 giorni, perché i contenitori si fermano quando chiudi la finestra | proposta |
-| Telefono | Tailscale sulla porta 8443, accanto al Motore V8 che usa la 443 | proposta |
+| Telefono | Tailscale sulla porta 8444, accanto al Motore V8 che usa la 8443 | proposta |
 | Tappe | 60: 30 Inferno, 17 Purgatorio, 13 Paradiso | proposta |
 
 ## Regole

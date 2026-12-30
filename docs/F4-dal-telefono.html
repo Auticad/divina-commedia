@@ -72,16 +72,16 @@ td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
 <ol>
 <li>Avvia Divina Commedia e lasciala aperta.</li>
 <li>Doppio clic su <code>Divina-Commedia-iPhone.bat</code>.</li>
-<li>Leggi l'indirizzo che finisce con <code>.ts.net:8443</code>.</li>
+<li>Leggi l'indirizzo che finisce con <code>.ts.net:8444</code>.</li>
 </ol>
 <span class="label">Che cosa esegue</span>
-<pre><code><span class="f">tailscale</span> serve --bg --https=<span class="n">8443</span> <span class="n">8100</span></code></pre>
-<p>Se la porta 8443 è già occupata da un'altra app, il file si ferma senza cambiare nulla.</p>
+<pre><code><span class="f">tailscale</span> serve --bg --https=<span class="n">8444</span> <span class="n">8100</span></code></pre>
+<p>Se la porta 8444 è già occupata da un'altra app, il file si ferma senza cambiare nulla.</p>
 
 <h2 id="s2">2. Sull'iPhone</h2>
 <ol>
 <li>Controlla che Tailscale sia attivo.</li>
-<li>Apri in Safari l'indirizzo completo, con <code>:8443</code> alla fine.</li>
+<li>Apri in Safari l'indirizzo completo, con <code>:8444</code> alla fine.</li>
 <li>Tocca Condividi, poi Aggiungi alla schermata Home.</li>
 <li>Apri una tappa, scheda Chat, e accedi una volta con la password del PC.</li>
 </ol><table>
@@ -103,10 +103,10 @@ td { padding: 8px 10px; border-bottom: 1px solid #e7e2d6; vertical-align: top; }
 <table>
 <thead><tr><th>Sintomo</th><th>Rimedio</th></tr></thead>
 <tbody>
-<tr><td>La pagina non si apre</td><td>Tailscale attivo su entrambi, indirizzo con <code>:8443</code></td></tr>
+<tr><td>La pagina non si apre</td><td>Tailscale attivo su entrambi, indirizzo con <code>:8444</code></td></tr>
 <tr><td>Errore 502</td><td>l'app sul PC è chiusa: avviala</td></tr>
 <tr><td>Comando rifiutato</td><td>apri il Prompt dei comandi come amministratore e rilancia il file da lì</td></tr>
-<tr><td>Togliere l'accesso</td><td><code>tailscale serve --https=8443 off</code></td></tr>
+<tr><td>Togliere l'accesso</td><td><code>tailscale serve --https=8444 off</code></td></tr>
 </tbody>
 </table>
 <div class="warn"><strong>Non usare il comando funnel.</strong> Pubblicherebbe l'app su internet, con la tua chiave dietro una sola password.</div>
